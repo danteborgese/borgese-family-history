@@ -197,8 +197,8 @@
         "sourceIds": ["src-nana-call"]
       },
       {
-        "label": "Connecticut cousins",
-        "value": "Nana said first cousins of this grandfather settled in Connecticut. She still knew cousins named Joe and Fran. They may be living, so their pages are names only, and they are not tied to a parent on the tree.",
+        "label": "Cousins Joe and Fran",
+        "value": "Nana named cousins Joe and Fran on this side of the family. They may be living, so their pages are names only, and they are not tied to a parent on the tree.",
         "confidence": "family-story",
         "sourceIds": ["src-nana-video"]
       }
@@ -379,7 +379,7 @@
       "place": "Castelnuovo Belbo, Piedmont, Italy. The calendar year was not given.",
       "confidence": "family-story",
       "sourceIds": ["src-nana-video"],
-      "note": "Nana places the stay in the Depression, about 10 or 11 months long, when she was a small child. She remembers a funeral. She does not give the year. Please do not turn that into a fake year."
+      "note": "Nana places the stay in the Depression, about 10 or 11 months long. She remembers a funeral. She does not give the year. Please do not turn that into a fake year."
     },
     "facts": [
       {
@@ -491,7 +491,7 @@
       },
       {
         "label": "Her children",
-        "value": "Two children, names not remembered. A son stayed in the town and later inherited almost everything on the father's side. Nana thinks a daughter did not walk well. She said she was a small child when she knew this, and does not remember much. Those children do not have cards, because we do not have names.",
+        "value": "Two children, names not remembered. A son stayed in the town and later inherited almost everything on the father's side. Nana thinks a daughter did not walk well. She does not remember much. Those children do not have cards, because we do not have names.",
         "confidence": "family-story",
         "sourceIds": ["src-nana-call"]
       }
@@ -1375,7 +1375,7 @@
     "living": true,
     "confidence": "family-story",
     "sourceIds": ["src-nana-video"],
-    "blurb": "Maybe living. Name only. A Connecticut cousin on the Mariotti side. Last name not given."
+    "blurb": "Maybe living. Name only. A cousin on the Mariotti side. Last name not given."
   },
   {
     "id": "fran-cousin",
@@ -1384,6 +1384,6 @@
     "living": true,
     "confidence": "family-story",
     "sourceIds": ["src-nana-video"],
-    "blurb": "Maybe living. Name only. A Connecticut cousin on the Mariotti side. Last name not given."
+    "blurb": "Maybe living. Name only. A cousin on the Mariotti side. Last name not given."
   }
 ]

@@ -2,7 +2,7 @@
 
 A private family book: a tree, a fan chart, people, a timeline, and the records we have so far.
 
-This repository stays private. Do not turn on GitHub Pages. Do not make the repository public. Do not deploy this site anywhere the public can open it. Dante has to say yes before any of that.
+Dante approved a shareable GitHub Pages copy, hidden from search. Every page sends `noindex, nofollow`, and `robots.txt` disallows the whole site. There is no sitemap and no analytics. Do not add tracking.
 
 The pages are plain HTML, CSS, and JavaScript. There is no build step and no analytics. To look at the site on your own computer:
 
