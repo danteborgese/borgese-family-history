@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Fan chart · Borgese family</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the fan</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Borgese family</a>
+    <nav aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="tree.html">Tree</a>
+      <a href="fan.html" aria-current="page">Fan</a>
+      <a href="people.html">People</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="crest.html">Crest</a>
+      <a href="how.html">How we know</a>
+    </nav>
+  </header>
+  <main id="content">
+    <div class="wide">
+      <p class="eyebrow">Ancestors</p>
+      <h1>Fan chart</h1>
+      <p class="lede">Pick a person. Parents sit in the first ring, grandparents outside them. An empty slice is someone we do not know yet. Tap a name.</p>
+      <div class="legend">
+        <span class="pill pill-confirmed">Confirmed</span>
+        <span class="pill pill-likely">Likely</span>
+        <span class="pill pill-family-story">Family story</span>
+        <span class="pill pill-living">Living — name only</span>
+      </div>
+      <div class="toolbar">
+        <label>Start from <select id="who" aria-label="Choose the person at the center"></select></label>
+        <button type="button" id="zoom-in">Bigger</button>
+        <button type="button" id="zoom-out">Smaller</button>
+        <button type="button" id="zoom-fit">See the whole fan</button>
+      </div>
+      <p class="hint">Drag to move. Pinch or use the buttons to zoom. The list under the chart is the same people, in reading order.</p>
+      <div class="viewport" id="fan-view" tabindex="0" aria-label="Fan chart. Drag to move.">
+        <div class="pan-content"></div>
+      </div>
+      <h2>The same chart as a list</h2>
+      <div id="fan-list" class="person-list"></div>
+    </div>
+  </main>
+  <footer class="site-footer">A family link, hidden from search engines. No tracking.</footer>
+  <script type="module" src="js/fan.js"></script>
+</body>
+</html>

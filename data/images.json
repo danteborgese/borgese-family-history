@@ -1,0 +1,47 @@
+[
+  {
+    "id": "img-draft",
+    "file": "assets/records/paul-borgese-1942-draft-card.jpg",
+    "alt": "World War II draft registration card for Paul Borgese, 1942. It shows the name Paul Borgese, age 46, and a birth date of December 15, 1895, in Italy.",
+    "title": "World War II draft card, Paul Borgese",
+    "date": "1942",
+    "caption": "World War II draft registration card for Paul Borgese, 1942. He is 46, born December 15, 1895, in Italy. The form is for men born from April 28, 1877 through February 16, 1897. The person who will always know his address is Josie Borgese. His employer is Thomas Borgese, 205 Wright Street, Newark, New Jersey. FamilySearch image XRYT-TN5. A thin edge of the FamilySearch viewer remains in the photo. A suggested match on that site was a different Paul Borgese and is not part of this record, so it is not shown.",
+    "sourceId": "src-draft-1942"
+  },
+  {
+    "id": "img-petition",
+    "file": "assets/records/paul-borgese-1938-naturalization-petition.jpg",
+    "alt": "1938 petition for naturalization of Paul Borgese, showing his birth in Misilmeri on December 15, 1895, his marriage to Josephine, and their son Thomas.",
+    "title": "Naturalization petition, Paul Borgese",
+    "date": "1938",
+    "caption": "Petition for naturalization of Paul Borgese, U.S. District Court for the Southern District of New York, 1938. Witnesses signed in November 1938. It says he was born in Misilmeri, Italy, on December 15, 1895; that he was a baker; that he married Josephine on April 24, 1927; that she was born in New York on January 18, 1904; that their son Thomas was born January 21, 1929; and that he arrived at New York on February 3, 1921, on the ship Sofia, under the name Paolo Borgese. FamilySearch 7QDK-TMN2, film M1972, image 418 of 1,348. The research notes give certificate number 318254.",
+    "sourceId": "src-petition-1938"
+  },
+  {
+    "id": "img-transcript",
+    "file": "assets/records/paul-borgese-1938-petition-transcript.jpg",
+    "alt": "A partial machine-made transcript of Paul Borgese's 1938 naturalization petition. It is not a separate record and it misreads some words.",
+    "title": "Machine transcript of the 1938 petition",
+    "date": "1938, machine reading",
+    "caption": "A computer's reading of the same 1938 petition, from the FamilySearch page. It is not a second record, and the screenshot cuts off before the end. It misreads handwriting. It turns 77 2nd Avenue into 772nd Avenue. When this transcript and the petition photograph disagree, we follow the photograph and the research notes, not the machine.",
+    "sourceId": "src-petition-transcript"
+  },
+  {
+    "id": "img-misilmeri-1884",
+    "file": "assets/records/misilmeri-1884-births-index-borgese.jpg",
+    "alt": "Handwritten 1884 Misilmeri birth index listing several children with the surname Borgese. This is a search page, not a birth record for Paul Borgese's family.",
+    "title": "Misilmeri birth index, about 1884",
+    "date": "about 1884",
+    "caption": "Birth index for Misilmeri, about 1884, Tribunale records, FamilySearch film 1915961. Borgese children on this page include Rosalia, Rosario, Antonino, Stefano, and Vincenzo. This index has no father's column, and the birth acts were not opened. No one on this page is identified as a child of Tommaso Borgese and Angela Portanova. It is here to show a search, not a family birth.",
+    "sourceId": "src-misilmeri-index"
+  },
+  {
+    "id": "img-misilmeri-1892",
+    "file": "assets/records/misilmeri-1892-births-index-borgese.jpg",
+    "alt": "1892 Misilmeri annual birth index with Borgese entries. The fathers listed do not include Tommaso.",
+    "title": "Misilmeri birth index, 1892",
+    "date": "1892",
+    "caption": "Annual birth index for Misilmeri, 1892, FamilySearch film 1915961. Borgese fathers named here include Domenico, Giuseppe, Giovanni, Giusto, Sebastiano, Giosafat, and Antonino. Tommaso is not among them. This is a search page, not a birth record for our family. Other years in the same volume were not all read.",
+    "sourceId": "src-misilmeri-index"
+  }
+]
