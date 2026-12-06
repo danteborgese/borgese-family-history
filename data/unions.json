@@ -1,0 +1,181 @@
+[
+  {
+    "id": "union-lucia",
+    "partners": ["lucia-cherry", "della-costanza-husband"],
+    "children": [{"id": "maria-della-costanza", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]}],
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-video", "src-nana-call"],
+    "label": "Married. His first name is not remembered."
+  },
+  {
+    "id": "union-maria-enrico",
+    "partners": ["enrico-mariotti", "maria-della-costanza"],
+    "children": [
+      {"id": "guido-mariotti", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]},
+      {"id": "elisa-mariotti", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]},
+      {"id": "tersilla-mariotti", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]},
+      {"id": "raphael-mariotti", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-video", "src-nana-call"],
+    "label": "Married",
+    "orderNote": "In the 2024 video Nana called Guido the oldest and her mother, Elisa, the next, then a younger sister and a youngest brother. She did not say the sister's and brother's names in that sentence. Left to right here is not a proven birth order."
+  },
+  {
+    "id": "union-angelo-palmarina",
+    "partners": ["angelo-saracco", "palmarina-soave"],
+    "children": [
+      {"id": "pierino-saracco", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]},
+      {"id": "saracco-sister-oldest", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]},
+      {"id": "giovanni-saracco", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-video"]},
+      {"id": "pasqualina-saracco", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "dina-saracco", "confidence": "family-story", "sourceIds": ["src-nana-call"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-video", "src-nana-call"],
+    "label": "Married",
+    "orderNote": "Nana told the sisters' birth order two ways. In a 2024 video: one older sister and two younger. On December 5, 2026: two older sisters and one younger. These cards are not in a proven birth order. The brother Peter was older than Giovanni in both tellings."
+  },
+  {
+    "id": "union-giovanni-elisa",
+    "partners": ["giovanni-saracco", "elisa-mariotti"],
+    "children": [
+      {"id": "gloria-borgese", "confidence": "family-story", "sourceIds": ["src-nana-call"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call", "src-nana-video"],
+    "label": "Married"
+  },
+  {
+    "id": "union-tommaso-angela",
+    "partners": ["tommaso-borgese", "angela-portanova"],
+    "children": [
+      {"id": "giovanni-borgese-misilmeri", "confidence": "likely", "sourceIds": ["src-ship-1905", "src-ship-1912"]},
+      {"id": "paul-sibling-unknown", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "paul-borgese", "confidence": "confirmed", "sourceIds": ["src-marriage-1927", "src-ellis-1921"]}
+    ],
+    "confidence": "confirmed",
+    "sourceIds": ["src-marriage-1927", "src-ellis-1921"],
+    "label": "Parents of Paul, named on his marriage record",
+    "orderNote": "Paul is their son on his marriage record and on his passenger list. Giovanni of Misilmeri is a likely brother, from ship lists, not a proven one. The unnamed brother or sister is only there because Nana said Paul had a niece."
+  },
+  {
+    "id": "union-paul-sibling",
+    "partners": ["paul-sibling-unknown"],
+    "children": [
+      {"id": "borgese-ocello", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-nana-chat"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call"],
+    "label": "Parent of Paul's niece. The other parent is not known."
+  },
+  {
+    "id": "union-ocello",
+    "partners": ["borgese-ocello", "giuseppe-ocello"],
+    "children": [
+      {"id": "rosalia-ocello", "confidence": "family-story", "sourceIds": ["src-nana-chat", "src-nana-call"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-chat"],
+    "label": "Married"
+  },
+  {
+    "id": "union-rosalia",
+    "partners": ["rosalia-ocello", "mimmo-tubiolo"],
+    "children": [],
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-chat"],
+    "label": "Married"
+  },
+  {
+    "id": "union-rose",
+    "partners": ["rose-farrinella"],
+    "children": [
+      {"id": "josephine-farinella", "confidence": "likely", "sourceIds": ["src-census-1950"]},
+      {"id": "francis-farinella", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "nympha-farinella", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "mary-farinella", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "florence-farinella", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "anthony-farinella", "confidence": "likely", "sourceIds": ["src-nana-call", "src-petition-1938"]},
+      {"id": "farinella-brother-1", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "farinella-brother-2", "confidence": "family-story", "sourceIds": ["src-nana-call"]}
+    ],
+    "confidence": "likely",
+    "sourceIds": ["src-census-1950", "src-nana-call"],
+    "label": "Josephine's mother is likely Rose. Her father is not on this tree yet.",
+    "orderNote": "The 1950 census makes Rose likely Josephine's mother, because Paul is Rose's son-in-law. The brothers and sisters are Nana's list. She said she might have to fill in a blank. It is not proved that Rose was the mother of each of them. A father named Francesco appears only on an unsourced tree and an unchecked hint, so he has no card."
+  },
+  {
+    "id": "union-paul-josephine",
+    "partners": ["paul-borgese", "josephine-farinella"],
+    "children": [
+      {"id": "thomas-borgese", "confidence": "confirmed", "sourceIds": ["src-petition-1938", "src-numident-tom"]}
+    ],
+    "confidence": "confirmed",
+    "sourceIds": ["src-marriage-1927", "src-petition-1938", "src-numident-tom"],
+    "label": "Married April 24, 1927, in Manhattan"
+  },
+  {
+    "id": "union-tom-gloria",
+    "partners": ["thomas-borgese", "gloria-borgese"],
+    "children": [
+      {"id": "paul-borgese-son", "confidence": "family-story", "sourceIds": ["src-nana-call"]},
+      {"id": "andrew-borgese", "confidence": "family-story", "sourceIds": ["src-brother-tree", "src-nana-video"]}
+    ],
+    "confidence": "likely",
+    "sourceIds": ["src-marriage-1958", "src-nana-call"],
+    "label": "Married"
+  },
+  {
+    "id": "union-michael-agnes",
+    "partners": ["michael-callagy", "agnes-couch"],
+    "children": [
+      {"id": "walter-callagy", "confidence": "family-story", "sourceIds": ["src-brother-tree"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree"],
+    "label": "On a relative's tree. No sources attached."
+  },
+  {
+    "id": "union-walter-annette",
+    "partners": ["walter-callagy", "annette-amato"],
+    "children": [
+      {"id": "suzanne-callagy", "confidence": "family-story", "sourceIds": ["src-brother-tree"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree"],
+    "label": "On a relative's tree. No sources attached."
+  },
+  {
+    "id": "union-lawrence",
+    "partners": ["lawrence-collins"],
+    "children": [
+      {"id": "joseph-collins", "confidence": "family-story", "sourceIds": ["src-brother-tree"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree"],
+    "label": "The tree names Lawrence as Joseph's father. Joseph's mother is not named clearly enough for a card."
+  },
+  {
+    "id": "union-joseph-suzanne",
+    "partners": ["joseph-collins", "suzanne-callagy"],
+    "children": [
+      {"id": "jeanne-collins", "confidence": "family-story", "sourceIds": ["src-brother-tree"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree"],
+    "label": "Married"
+  },
+  {
+    "id": "union-andrew-jeanne",
+    "partners": ["andrew-borgese", "jeanne-collins"],
+    "children": [
+      {"id": "gio-borgese", "confidence": "family-story", "sourceIds": ["src-brother-tree", "src-nana-call"]},
+      {"id": "dante-borgese", "confidence": "family-story", "sourceIds": ["src-nana-call", "src-brother-tree", "src-nana-video"]}
+    ],
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree", "src-nana-video"],
+    "label": "Married",
+    "orderNote": "The brother's tree lists Gio as the child of Andrew and Jeanne, and the video notes call Andrew Dante's father. Nana calls Gio Dante's brother. Dante also mentioned someone named Joan, who is not identified and has no card."
+  }
+]

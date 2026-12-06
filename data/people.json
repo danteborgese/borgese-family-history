@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "lucia-cherry",
+    "displayName": "Lucia Cherry",
+    "alsoKnownAs": ["Lucia", "Luccia", "Luchia Cherry"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's great-grandmother, on her mother's side. Nana spelled the first name L-U-C-I-A. She started the last name as C-E and was cut off, so Cherry may not be the full spelling.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Who she was",
+        "value": "Nana said Lucia was her mother's grandmother, so Nana's great-grandmother. She was born into a wealthy family and educated in that family.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Married name",
+        "value": "On the December 5, 2026 call, Nana said she knew nothing about Lucia's husband. In the 2024 video she said she still did not know his first name, but that his last name was Della Costanza. That would make Lucia's married name Lucia Cherry Della Costanza. It fits her daughter's maiden name. It is new detail, not a hard contradiction.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      },
+      {
+        "label": "After the marriage",
+        "value": "Nana said the family disowned Lucia because she married a poor man. Nana assumed, and said she did not know for sure, that he worked on the estate. Lucia then worked as a governess, because she had been educated.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Her child",
+        "value": "As far as Nana knows, Lucia and her husband had one child, Maria, who was Nana's grandmother.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      },
+      {
+        "label": "A brother, maybe a priest",
+        "value": "Nana's mother, as a little girl, met a bearded man dressed like a cleric. Nana thinks he was Lucia's brother, and she assumes he was a second son who became a priest. She said no one told her that. His name is not known. The Cherry family's firstborn, who would have received the estate, is also unnamed.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Place",
+        "value": "Nana thinks the Cherry estate was near Pesaro, in a town she called Cattolica (she also said Catolica). She does not have birth or death dates for Lucia.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "Where Nana's knowledge of Lucia comes from.",
+        "quote": "I am telling you, I don't go-- I don't have any recollection at all. And all I'm telling you and what I have told you is what my mother tell-- told me... that was her grandmother. Right, that was my mother's grandmother.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "Disowned for marrying a poor man. The idea that he worked on the estate is Nana's assumption.",
+        "quote": "And then she was disowned by the family because she married a poor man. And I assume, but I don't know for sure, that the poor man was a worker on the estate.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "She became a governess.",
+        "quote": "Lucia was able to get a job as a governess because she herself had been educated and was able to do that with some other family.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "della-costanza-husband",
+    "displayName": "Della Costanza",
+    "alsoKnownAs": ["Lucia's husband"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Lucia Cherry's husband. First name not remembered. Nana gave the last name Della Costanza in the 2024 video.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Name",
+        "value": "First name unknown. In the 2024 video Nana said his last name was Della Costanza. On the December 5, 2026 call she had said she knew nothing at all about him.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      },
+      {
+        "label": "Work",
+        "value": "Not known. Nana assumed he may have been a worker on the estate. She said that was a guess.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "maria-della-costanza",
+    "displayName": "Maria Della Costanza",
+    "alsoKnownAs": ["Maria Mariotti", "Maria Della Costanza Mariotti"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's grandmother. Maiden name Della Costanza, married name Mariotti. Nana settled on those names after trying several similar ones.",
+    "birth": {
+      "date": "About 1883",
+      "place": "Cattolica, near Pesaro, is the birthplace Nana gave. It is not from a birth record.",
+      "confidence": "family-story",
+      "sourceIds": ["src-nana-call"],
+      "note": "Nana said Maria died in 1959 at 76. She first said 78, then corrected it to 76. About 1883 is that age counted backward. It is not a recorded birthday."
+    },
+    "death": {
+      "date": "1959",
+      "place": "Place not given.",
+      "confidence": "family-story",
+      "sourceIds": ["src-nana-call"],
+      "note": "Nana first said Maria was 78, then said she was 76 when she died, in 1959. Both numbers are kept. 76 is the one Nana corrected to.",
+      "alternates": [
+        {
+          "date": "1959, at 78",
+          "detail": "Nana said 78 first, then changed it to 76.",
+          "confidence": "family-story",
+          "sourceIds": ["src-nana-call"]
+        }
+      ]
+    },
+    "facts": [
+      {
+        "label": "Names she tried",
+        "value": "On the December 5 call the maiden name also came out as Adela Costanza, Ella Cristanza, and Bella Costanza. She settled on Della Costanza, and the married name Mariotti. The 2024 video uses the same pair: Maria Della Costanza who became Maria Mariotti.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Husband",
+        "value": "Enrico, called Henry in the 2024 video. She said Maria became Maria Mariotti because she married Enrico. See his page for the surname mix-up on the later call.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      },
+      {
+        "label": "Children",
+        "value": "Four children: Guido, Tersilla, Raphael, and Elisa. Elisa was Nana's mother. In the 2024 video Nana called Guido the oldest and Elisa the next. She did not give a full oldest-to-youngest list by name.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "A grudge she kept quiet",
+        "value": "Nana spoke with this grandmother. She could tell Maria felt her husband had not been treated fairly by his family, and that he got nothing from them. Maria did not make a big deal of it.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "Her age at death. She corrected herself.",
+        "quote": "Wait a while, she was 76 years old when she died, and she died in 1959.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "How Nana knew Maria felt the estate had been unfair.",
+        "quote": "My grandmother was not-- was-- she held a little bit of a grudge, I'll put it that way. She wasn't-- she never made any big deal with it, but I knew from how she acted when I spoke, because I spoke with my grandmother, that her husband was not treated fairly in that, you know? he didn't get anything from his family.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "Nana told a man at a restaurant called Osteria that her grandmother was born in Cattolica. She took his reaction to mean it was a wealthy place.",
+        "quote": "I said that my grandmother was born in Cattolica. That would have been that would have been Luccia Cherry's daughter.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "enrico-mariotti",
+    "displayName": "Enrico Mariotti",
+    "alsoKnownAs": ["Henry Mariotti", "Enrico"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's grandfather, Maria's husband. The 2024 video calls him Enrico Mariotti and also Henry. A surname mix-up on the 2026 call is noted here and is not treated as his name.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Name",
+        "value": "In the 2024 video Nana calls him Enrico (the captions hear \"enrio\") Mariotti, and says Henry would be the English name. She wondered aloud if the Marriott hotel name was related, and said she has no idea. On December 5, 2026 she answered \"Enrico\" when asked for Maria's husband's first name. Dante then said \"Enrico Della Costanza.\" She did not repeat that surname. The story she attached is the Mariotti grandfather who left the estate. We use Enrico Mariotti, and we do not treat Enrico Della Costanza as a name she spoke.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      },
+      {
+        "label": "The estate",
+        "value": "Nana said his family came from Pescara and were landowners. He had one sister. As a son he would have inherited, but he wanted to leave for the United States and did not want to stay on the land. His parents left the estate to the daughter. She married the son of the family on the next land, and the parents liked that the two estates would be joined. At first they were not on speaking terms. Before his last departure he made peace with his parents.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Three crossings",
+        "value": "He came to the United States alone, leaving his wife and children. After several years he went back and brought his oldest son, Guido, who Nana thinks was an early teenager. Later he came again and the whole family moved. His parents and his sister stayed in Italy. The years of the trips were not given. A word in the December 5 transcript, \"Persia,\" is not used as a place. It may have been Pesaro or Pescara. In the 2024 video she places her mother's people at Pesaro, on the Adriatic.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Another town name",
+        "value": "Nana also said the Mariotti family was in Piazzola. She did not say which Piazzola. The name is kept as she said it.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "label": "Connecticut cousins",
+        "value": "Nana said first cousins of this grandfather settled in Connecticut. She still knew cousins named Joe and Fran. They may be living, so their pages are names only, and they are not tied to a parent on the tree.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "Why he did not inherit, as Nana told it on the December 5 call.",
+        "quote": "His family came from Pescara, and they too were landowners. And my grandfather had only one sister, just the brother and the sister, and he would have inherited the the the family assets. but he did not.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "The three trips. \"Persia\" in this same call is not treated as a country.",
+        "quote": "He alone came to the United States. After several years, he came back and he took his oldest son with him, who was an early teenager, I think. And then he came back again another time, and all the family went back, came back to the United States.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "guido-mariotti",
+    "displayName": "Guido Mariotti",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Son of Enrico and Maria. Nana called him the oldest. Enrico took him to the United States first, as a young teenager.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Place in the family",
+        "value": "One of the four children of Maria and Enrico. In the 2024 video Nana called him the oldest, and the son his father brought over first.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "elisa-mariotti",
+    "displayName": "Elisa Mariotti",
+    "alsoKnownAs": ["Elisa Saracco", "Lisa", "Nani"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's mother. Maiden name Mariotti, married name Saracco. People called her Lisa. Dante has called her Nani. A likely obituary index line is the only record found so far.",
+    "birth": {
+      "date": "About 1907",
+      "place": "Nana says her mother came from Pesaro, on the Adriatic, a good distance from Piedmont and nearer Florence than her father's town. A birth record has not been found.",
+      "confidence": "family-story",
+      "sourceIds": ["src-nana-call", "src-nana-video"],
+      "note": "Nana says Elisa came to the United States at 15. The sailing Nana read from her papers left Genoa on August 25, 1922. Age 15 in 1922 gives a birth about 1907. That is arithmetic from a story, not a birth certificate. The brother's tree also lists her as born in Pesaro, with no source attached."
+    },
+    "death": {
+      "date": "August 31, 2010",
+      "place": "The index does not give a place. The paper is the Falmouth Enterprise, page 2.",
+      "confidence": "likely",
+      "sourceIds": ["src-falmouth-elisa"],
+      "note": "The index line reads: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. The obituary itself has not been read. The two names match Nana's account, and the paper is local to where the family later lived. If she was about 15 in 1922, she would have been very old in 2010. That age is not printed in the index, so it is not stated as fact."
+    },
+    "facts": [
+      {
+        "label": "Work in Italy",
+        "value": "After sixth grade, her mother sent her to a tailor as an apprentice in men's clothing. Nana said she started at 12, was very good at suits, jackets, and vests, and mostly made jackets. She did this for about three years, then came to the United States at 15.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      },
+      {
+        "label": "The 1922 sailing",
+        "value": "Looking at a paper at home, Nana read a departure of August 25, 1922, from Genoa, on the SS Giuseppe Verdi. She described the paper as a list or manifest of alien passengers for the United States immigration office at the port of arrival. She guessed they arrived two or three days later. A crossing from Italy took much longer than that. See the timeline. Her own line on a manifest has not been found in a database yet. The paper is still the best next photograph to take. She did not list every name on it during the call. In the 2024 video she did not name the ship. She said she met a friend on the boat, and that friend later introduced her to Giovanni.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video", "src-ship-verdi"]
+      },
+      {
+        "label": "School and work in New York",
+        "value": "Nana said Elisa had to stay in school until 16, so she went for one year, then worked full time and kept going to night school to learn English. She was a seamstress from age 12 until she retired at 78.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      },
+      {
+        "label": "Marriage",
+        "value": "Nana said her mother was married in 1925, and that she was already in this country. In that sentence she did not name the groom. Separately, she said Elisa married Giovanni Saracco, who was known as John. Both statements are kept. Nana also said Giovanni was about four years older than Elisa.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Homes, as Nana remembers them",
+        "value": "Early on, a tenement on the west side of Manhattan. Around a childhood trip to Italy they stored the furniture and did not go back there. Then a small apartment in Astoria, Queens: two bedrooms, a living room, a kitchen, one bathroom. Later a house in Forest Hills. No street numbers were given. Nana also said her father worked summers at a friend's boarding house and restaurant in West End, New Jersey.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      },
+      {
+        "label": "The year in Castelnuovo Belbo",
+        "value": "Nana remembers a stay of about 10 or 11 months in Castelnuovo Belbo during the Depression. Angelo, her father's father, died while they were there. Palmarina wanted the child dressed in black. Elisa refused. Nana says the warmth never really came back, including with Giovanni's sisters. Elisa later called the trip the biggest mistake she made, because the family had wanted Giovanni to marry someone from the town.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      },
+      {
+        "label": "Luck and a feast day",
+        "value": "Nana said her mother would not walk under a ladder, disliked the number 13, and kept a horseshoe with the ends up over the Astoria apartment door, so the luck would not run out. Nana also said her mother remembered August 15 from childhood in Italy: people went outside, rubbed the morning dew on their hands, and made the sign of the cross. Nana called that day Ascension Day. On the church calendar, August 15 is the Assumption of Mary. Ascension is a different feast, forty days after Easter. Her words are kept, and the calendar difference is noted so a reader is not confused.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "She read the ship date from a paper in the back bedroom.",
+        "quote": "This what I was looking at is called a list or manifest of alien passengers for the United States Immigration Office at port of arrival. So that was then it was the SS Giuseppe Verdi. That was the name of the boat.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "Her guess of the arrival. It is her estimate, not a date printed as the arrival.",
+        "quote": "That's the sailing of the boat that brought them. Then they must have arrived here maybe two two days or three later.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "After she retired she still loved New York. Auto-captions from the 2024 video, about 12:08. \"Sachs\" and \"Lorden Taylor\" are likely Saks and Lord and Taylor.",
+        "quote": "The people aren't wearing anything fashionable anymore all they ever wear are jeans.",
+        "sourceIds": ["src-nana-video"],
+        "when": "about 12:08",
+        "url": "https://www.youtube.com/watch?v=DiidqfQx7TU&t=728s"
+      },
+      {
+        "context": "She later called the Italy trip a mistake. Auto-captions, about 50:23.",
+        "quote": "That was the biggest mistake she ever made to go back to Italy, because she felt that it just changed part of the relationship with her husband, that the family did not welcome her.",
+        "captionNote": "Auto-captions stumble. The written notes of the video give this sense, with a few missing words where the caption broke.",
+        "sourceIds": ["src-nana-video"],
+        "when": "about 50:23",
+        "url": "https://www.youtube.com/watch?v=DiidqfQx7TU&t=3023s"
+      }
+    ]
+  },
+  {
+    "id": "tersilla-mariotti",
+    "displayName": "Tersilla Mariotti",
+    "alsoKnownAs": ["Pina", "Tersilla"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's aunt, sister of Elisa. Always called Pina. That was not her given name. Dante once said Priscilla; Nana said Tersilla.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Name",
+        "value": "Nana said Tersilla. Dante had said Priscilla. In the 2024 video she said the real name was Tersilla (the caption hears \"terilla\") and that everyone called her Pina. Her married name was not remembered. Nana said it might come back.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "raphael-mariotti",
+    "displayName": "Raphael Mariotti",
+    "alsoKnownAs": ["Pino", "Raphael"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's uncle, brother of Elisa. Always called Pino. Dante first said Rafael; Nana said Raphael. A different man, Peter Saracco, was also called Pino.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Name",
+        "value": "Nana said Raphael, and that no one called him Raphael; he was Pino. The video caption also hears \"Peno,\" which we do not treat as a separate name.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "angelo-saracco",
+    "displayName": "Angelo Saracco",
+    "alsoKnownAs": ["Angelo Soracco", "Angelo Soraco"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's father's father. She called him an outsider in Castelnuovo Belbo. He owned a cafe there, and vineyards he did not work himself. The transcript of the call also heard Ferraco and Sirocco; Nana spelled the family name S-A-R-A-C-C-O.",
+    "birth": null,
+    "death": {
+      "date": "During a family stay in Castelnuovo Belbo",
+      "place": "Castelnuovo Belbo, Piedmont, Italy. The calendar year was not given.",
+      "confidence": "family-story",
+      "sourceIds": ["src-nana-video"],
+      "note": "Nana places the stay in the Depression, about 10 or 11 months long, when she was a small child. She remembers a funeral. She does not give the year. Please do not turn that into a fake year."
+    },
+    "facts": [
+      {
+        "label": "Outsider",
+        "value": "Nana said he did not come from the town. No one knew where he came from. He had either a brother or a cousin in Turin (Torino). He visited them and took only Nana's father. They came back with good things the family in Castelnuovo Belbo did not have. She asked Dante to look for Angelo's origins. A search of the Antenati name index did not find a matching Angelo Saracco in Castelnuovo Belbo. That miss does not prove anything, because many registers are not in the index.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "label": "Cafe and vineyards",
+        "value": "The grandparents' house was near the Catholic church. If you left the church and walked to one side, the first house was theirs. Across the street Angelo owned a cafe, and that is where he worked. He also owned vineyards. He hired young men to work them. He did not work the vines himself. Nana did not name the church. The house had an upstairs balcony. Her mother's album had a family photograph taken there.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      },
+      {
+        "label": "Wife",
+        "value": "Palmarina Soave. On the December 5 call Nana started to give his wife's maiden name (\"so obvious\") and never finished it. In the 2024 video she spelled Soave, S-O-A-V-E, and said the first name was Palmarina. The cemetery name \"Solave\" from the December 5 call fits a mishearing of Soave.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "She wanted his origins looked up.",
+        "quote": "He did not come from the town. He was an outsider, and no one knew where he came from.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "The town name, as she translated it.",
+        "quote": "That was the town was called Castelnuovo Belbo. It's Newcastle, Castelnuovo Belbo. That is Newcastle by the stream.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "palmarina-soave",
+    "displayName": "Palmarina Soave",
+    "alsoKnownAs": ["Palmarina Saracco", "Soave"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Angelo Saracco's wife, and Nana's father's mother. Nana spelled Soave herself in the 2024 video. The same name was already on a relative's tree, with no source attached. The video is her own spelling.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Name",
+        "value": "Maiden name Soave, S-O-A-V-E. First name Palmarina. The December 5 transcript has \"Solave\" as a name that filled the cemetery in Castelnuovo Belbo. That is kept as a likely mishearing of Soave, not as a second family. Captions also hear palmarino and palarino; we follow the spelling she gave, Soave, and the first name Palmarina.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call", "src-brother-tree"]
+      },
+      {
+        "label": "The black dress",
+        "value": "When Angelo died during the family's stay, Palmarina wanted Elisa to dress their little girl in black. Elisa refused. Nana says they still spoke, but the warmth did not come back, and that coolness reached Giovanni's sisters too.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "Auto-captions, about 44:17. She is spelling the maiden name.",
+        "quote": "Her maiden name was Soave, S-O-A-V, Soave.",
+        "sourceIds": ["src-nana-video"],
+        "when": "about 44:17",
+        "url": "https://www.youtube.com/watch?v=DiidqfQx7TU&t=2657s",
+        "captionNote": "Auto-captions, about 44:17. The notes hear her spell S-O-A-V and say Soave. A caption can miss a letter, so the soundtrack is still the last word."
+      }
+    ]
+  },
+  {
+    "id": "pierino-saracco",
+    "displayName": "Pierino Saracco",
+    "alsoKnownAs": ["Peter Saracco", "Pino"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Giovanni's older brother. He went to Argentina, not the United States. Also called Pino. That is a second Pino in the family, not Raphael.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Argentina",
+        "value": "Nana said the older brother emigrated to Argentina, married, had two children whose names she did not give, and owned a factory that made cardboard boxes. He became quite wealthy. They wrote letters, not often. In the 2024 video she said Buenos Aires (the caption hears \"Buenos Iris\"). On the December 5 call she described the Argentina brother and, later, listed Pierino, \"by the name Peter.\" She did not say in one sentence that Pierino was that brother. The identification is likely from the way she listed the five. A Pierino Saracco marriage found online in Antignano, with different parents, is not this man and is not used.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "The brother who did not come to the United States.",
+        "quote": "His brother was older than he, and his brother emigrated to Argentina. He did not emigrate to the United States.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "saracco-sister-oldest",
+    "displayName": "Saracco sister",
+    "alsoKnownAs": ["The sister who returned to Italy"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Giovanni's sister who came to the United States before he did, then went home to Castelnuovo Belbo and built a house. Her given name and married name were not remembered. Whether she was his only older sister is in dispute. See the conflict on Giovanni's page.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "What Nana remembers",
+        "value": "She immigrated before Giovanni, worked, was married, and returned home. On the December 5 call Nana said \"several years\" and a lovely home. In the 2024 video she said about a couple of years, in Castelnuovo Belbo in Piedmont, and a big house with land and a big balcony, not far from the parents. She still could not remember the given name.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Her children",
+        "value": "Two children, names not remembered. A son stayed in the town and later inherited almost everything on the father's side. Nana thinks a daughter did not walk well. She said she was a small child when she knew this, and does not remember much. Those children do not have cards, because we do not have names.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "The house they built after working in the United States.",
+        "quote": "She immigrated to the United States before my father did, and she worked several years, was married, and then returned home.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "giovanni-saracco",
+    "displayName": "Giovanni Saracco",
+    "alsoKnownAs": ["John Saracco", "Johnny", "Jovani"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana's father. Giovanni in Italy, John after he came to the United States. One of five children of Angelo Saracco and Palmarina Soave: two boys and three girls. No arrival record has been tied to him yet.",
+    "birth": {
+      "date": "About 1902 or 1903",
+      "place": "Castelnuovo Belbo is the family town Nana names, in Piedmont, near France. A birth act has not been found. The day is not known.",
+      "confidence": "family-story",
+      "sourceIds": ["src-nana-video", "src-nana-call"],
+      "note": "Two of Nana's estimates point to about 1902 or 1903. She said he died in 1969 at 66, and she said he was about four years older than Elisa, who came at about 15 in 1922. A relative's tree lists June 4, 1903. No story and no record gives that day, so it is not used. Another Giovanni Saracco, born February 24, 1891, died in Florida in 1986. That man is not used. Nana's father died in 1969."
+    },
+    "death": {
+      "date": "1969",
+      "place": "Nana could not recall the hospital's name. She said it was a well-known hospital in New York City.",
+      "confidence": "family-story",
+      "sourceIds": ["src-nana-video"],
+      "note": "He retired at 65. A couple of weeks later he had a stroke, spent about four months in rehabilitation, and walked out with a cane. Doctors had spoken of a nursing home. Almost a year to the day he had a second stroke. He lived five days after that. He was 66. Nana said he died in 1969."
+    },
+    "facts": [
+      {
+        "label": "John, from Johnny",
+        "value": "Nana believes that at Ellis Island he said Johnny, because Johnny is short for Giovanni, and that clerks wrote John. She said \"he must\" and \"they must have heard.\" That explanation is her assumption, not a record. No ship list for him has been tied to this family. She does not know the year he arrived. In the 2024 video she thinks he went to Canada first, to a cousin, and then to New York. She marked that as something she thinks, not something she saw. No city and no cousin's name.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "How he met Elisa",
+        "value": "Nana said Elisa met him through a friend from the ship, who also went to night school in New York. The friend's name was not given. Nana thinks Giovanni had been in the country about five years when they met. That is her estimate. She also said she does not know exactly.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"]
+      },
+      {
+        "label": "Work",
+        "value": "He worked as a waiter and often was not home until about midnight. Nana's earliest memory of a workplace is a nightclub called Leon and Eddie's, a well-known New York nightclub. She named Martha Raye and Milton Berle as people who appeared there. From talk she overheard, she believes that in the early years of the marriage, and maybe before she was born, he worked in speakeasies, where drinks were served in cups during Prohibition. He spent summers working at resorts in West End, New Jersey, at a friend's boarding house and restaurant. He liked to hunt. Nana said he never owned a gun, went with friends, and once shot a deer. His hands shook, he put the gun down, and he did not hunt with a gun again. The head was kept. She thinks the trips were in the Adirondacks. The caption hears \"Adera,\" which is not certain.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video"]
+      },
+      {
+        "label": "Conflict: his sisters' birth order",
+        "value": "There were five children, three girls and two boys. That part matches in both tellings. The order of the sisters does not. In the 2024 video Nana said he had an older sister, an older brother, and two younger sisters. On December 5, 2026 she said the three sisters were two older and one younger. The older brother is Peter / Pierino in both. The sister who came to America first and then built the house in Italy is the one she treats as the oldest sister. Pasqualina and Dina are named only on the December 5 call. Dina is the youngest on that call. We do not pick a winner.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-video", "src-nana-call"],
+        "conflict": true
+      },
+      {
+        "label": "The town",
+        "value": "Castelnuovo Belbo, in Piedmont. Nana translated it as Newcastle by the stream. She said her father was near France, just south of France. Civil birth records for this town after 1866 were not online at the Archivio di Stato when they were checked on December 5, 2026. His birth act, if it is there, is still at the town.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "How she thinks John got his American name. She frames it as a guess.",
+        "quote": "When he came to this country, he must at the Ellis Island, you know, when you were registered there, they must have asked him what his name was, and he said Johnny, Johnny, because in Italian, Johnny is short for Giovanni. So they must have heard Johnny and they put down John.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "How she remembers her father, in the 2024 video. Auto-captions, about 26:15.",
+        "quote": "My father was so loving my father was very gentle and very loving and and he never scolded me.",
+        "sourceIds": ["src-nana-video"],
+        "when": "about 26:15",
+        "url": "https://www.youtube.com/watch?v=DiidqfQx7TU&t=1575s",
+        "captionNote": "This sentence is from the 2024 video captions, about 26:15, not from the December call."
+      },
+      {
+        "context": "His death, in the 2024 video captions, about 34:01. The repeated word is the caption, not a second date.",
+        "quote": "He died in in um 1969.",
+        "sourceIds": ["src-nana-video"],
+        "when": "about 34:01",
+        "url": "https://www.youtube.com/watch?v=DiidqfQx7TU&t=2041s"
+      }
+    ]
+  },
+  {
+    "id": "pasqualina-saracco",
+    "displayName": "Pasqualina Saracco",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Giovanni's sister. Named on the December 5 call. Married name not remembered. The 2024 video does not repeat this given name.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "What is known",
+        "value": "Nana named her on the December 5 call and could not remember her married name. She hoped it would come back. The 2024 video says the two sisters other than the one who returned to Italy came later, married people from their hometown, and Nana thinks they arrived already married and stayed to raise families. The video does not attach those details to the name Pasqualina specifically.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "dina-saracco",
+    "displayName": "Dina Saracco",
+    "alsoKnownAs": ["Dina Ronga", "Dina Romga"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "The youngest Saracco sister on the December 5 call. Married name spelled two ways in that call.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Married name, two spellings",
+        "value": "Nana spelled the married name R-O-M-G-A, then later R-O-N-G-A. Both are kept. Ronga is the later spelling. She called Dina the youngest. The 2024 video's \"two younger sisters\" would fit a youngest Dina, but that video does not say this name. See the birth-order conflict on Giovanni's page.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"],
+        "conflict": true
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "tommaso-borgese",
+    "displayName": "Tommaso Borgese",
+    "alsoKnownAs": ["Thomas Borgese"],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Paul Borgese's father, named on Paul's 1927 marriage record and on Paul's 1921 passenger list. Not the same man as Paul and Josephine's son Tom, and not the Thomas Borgese who employed Paul in Newark in 1942. That employer has not been identified.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Named as Paul's father",
+        "value": "The 1927 Manhattan marriage record lists Paolo Borgese's parents as Tommaso Borgese and Angela Portanova. The February 3, 1921 passenger list for Paolo says his father was Tommaso.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-marriage-1927", "src-ellis-1921"]
+      },
+      {
+        "label": "Not found in two Misilmeri indexes",
+        "value": "Birth indexes for Misilmeri were read for about 1884 and for 1892. Borgese was a common name there. No child of Tommaso Borgese and Angela Portanova turned up in those two indexes. Other years were not all checked. This is not proof that Paul was not born in Misilmeri. Paul's own 1895 birth act was not found online. The photos are the indexes that were read.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-misilmeri-index"],
+        "imageIds": ["img-misilmeri-1884", "img-misilmeri-1892"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "angela-portanova",
+    "displayName": "Angela Portanova",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Paul Borgese's mother, named on his 1927 New York marriage record. The 1921 passenger list names his father and does not name her.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Named as Paul's mother",
+        "value": "The Manhattan marriage record of April 24, 1927 lists Paolo's parents as Tommaso Borgese and Angela Portanova. No birth, death, or marriage act for her has been found. Antenati does not have Misilmeri marriages for the years when she and Tommaso most likely married.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-marriage-1927"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "giovanni-borgese-misilmeri",
+    "displayName": "Giovanni Borgese",
+    "alsoKnownAs": ["John Borgese"],
+    "living": false,
+    "confidence": "likely",
+    "summary": "A likely brother of Paul, from two passenger lists. Same town, and a father named Tommaso. Not proven. Not Nana's father Giovanni Saracco, and not Dante's brother Gio.",
+    "birth": {
+      "date": "About 1886",
+      "place": "The lists say he lived in Misilmeri. They do not say the birth town in so many words.",
+      "confidence": "likely",
+      "sourceIds": ["src-ship-1905", "src-ship-1912"],
+      "note": "He is 19 on a list dated June 12, 1905, and 26 on a list dated July 12, 1912. Both ages point to about 1886. The two lists are likely the same man. The images were not opened."
+    },
+    "death": null,
+    "facts": [
+      {
+        "label": "1905 arrival",
+        "value": "Giovanni Borgese, 19, residence Misilmeri, arrived June 12, 1905, on the Equita from Naples. A brother Antonino is named. We do not give Antonino a card. The list does not say Antonino was Paul's brother.",
+        "confidence": "likely",
+        "sourceIds": ["src-ship-1905"]
+      },
+      {
+        "label": "1912 arrival",
+        "value": "Giovanni Borgese, 26, single, residence Misilmeri, arrived July 12, 1912, on the San Giorgio from Palermo. Father Tommaso Borgese. A cousin, Giovanni Pisa, is named.",
+        "confidence": "likely",
+        "sourceIds": ["src-ship-1912"]
+      },
+      {
+        "label": "Why he is only likely",
+        "value": "The match is the shared father's name and the town Misilmeri, plus ages that agree with each other. No record yet says this Giovanni and Paul were brothers. A Giovanni Borgese born in 1886 in Italy appears in Buffalo censuses. His birthplace on those censuses was not checked, so that man is not added.",
+        "confidence": "likely",
+        "sourceIds": ["src-ship-1905", "src-ship-1912"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "paul-sibling-unknown",
+    "displayName": "Paul's brother or sister",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Nana said Rosalia's mother was Paul Borgese's niece, so Paul had a brother or a sister. She did not know which, and she did not remember the name.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Why this card exists",
+        "value": "Nana said Rosalia's mother was Paul's niece, \"so another of the generation beyond her must have been a sister or a brother, and I don't know which.\" The niece's first name was also not remembered. Later that day Nana said the niece's maiden name was Borgese and her married name was Ocello. People in that younger generation may be living, so their pages are names only.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-chat"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "paul-borgese",
+    "displayName": "Paul Borgese",
+    "alsoKnownAs": ["Paolo Borgese"],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Tom Borgese's father. Born in Misilmeri, Sicily. Baker in New York. Not the same person as Tom and Gloria's son, who is also named Paul and is living.",
+    "birth": {
+      "date": "December 15, 1895",
+      "place": "Misilmeri, Palermo, Italy",
+      "confidence": "confirmed",
+      "sourceIds": ["src-petition-1938", "src-draft-1942"],
+      "imageIds": ["img-petition", "img-draft"],
+      "note": "The 1938 petition says Misilmeri, December 15, 1895. The 1942 draft card says December 15, 1895, Italy.",
+      "alternates": [
+        {
+          "date": "About 1896",
+          "detail": "The April 24, 1927 marriage record says Paolo was 31, which points to about 1896, and it spells the town Miselmeri.",
+          "confidence": "confirmed",
+          "sourceIds": ["src-marriage-1927"]
+        },
+        {
+          "date": "About 1897 or 1898",
+          "detail": "The 1940 census lists him as 42, and the 1950 census as 53. Those ages point a year or two later than December 15, 1895. The records that give a full date say December 15, 1895.",
+          "confidence": "confirmed",
+          "sourceIds": ["src-census-1940", "src-census-1950"]
+        }
+      ]
+    },
+    "death": {
+      "date": "January 1979",
+      "place": "Last residence in the index: zip 07601, Hackensack, New Jersey. The day is not given.",
+      "confidence": "likely",
+      "sourceIds": ["src-ssdi-paul", "src-ssdi-paul-sorted"],
+      "note": "The death index is for a Paul Borgese born December 15, 1895, the same day as the petition and the draft card, with a Social Security number issued in New York. The index does not name a wife or a son. A first look, before the petition was in hand, called this only possible. With the shared birth date it is likely, and it is still not a death certificate that names the family."
+    },
+    "facts": [
+      {
+        "label": "Arrival",
+        "value": "He arrived in New York on February 3, 1921, on the ship Sofia, under the name Paolo Borgese. He had sailed from Palermo. The passenger list says he was 25, single, from Misilmeri, and names his father Tommaso and a cousin, Carlo Mirto. The petition says the same arrival.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-ellis-1921", "src-petition-1938"],
+        "imageIds": ["img-petition"]
+      },
+      {
+        "label": "Marriage",
+        "value": "He married Josephine (Giuseppina) Farinella on April 24, 1927, in Manhattan, certificate 10984. On that record he is 31 and she is 33. The petition also says April 24, 1927, and calls her Josephine. The petition's date for her birth does not match her age on the marriage record. Both are shown on her page.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-marriage-1927", "src-petition-1938"],
+        "imageIds": ["img-petition"]
+      },
+      {
+        "label": "Work and home in the records",
+        "value": "The petition calls him a baker and gives his home as 77 Second Avenue, New York. The 1942 draft card gives the same residence, 77 East Second Avenue, a mailing address at 41-47 74th Street, Jackson Heights, and no telephone. The person who would always know his address is Josie Borgese, at the same Second Avenue address. His employer is Thomas Borgese, 205 Wright Street, Newark, New Jersey. That Thomas has not been identified. He is not added as a relative. In 1940 the census places Paul, Josephine, and Thomas in Manhattan, in the same house since 1935. In 1950 Paul is a son-in-law in the Queens household of Rose Farrinella.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-petition-1938", "src-draft-1942", "src-census-1940", "src-census-1950"],
+        "imageIds": ["img-petition", "img-draft"]
+      },
+      {
+        "label": "Son Thomas",
+        "value": "The petition names one son, Thomas, born January 21, 1929, in New York. A Social Security record for Thomas also gives January 11, 1929. Both dates are on Thomas's page. We do not add another child. A machine transcript of the petition misreads words and is not used to add people.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-petition-1938", "src-numident-tom"],
+        "imageIds": ["img-petition"]
+      },
+      {
+        "label": "Witness",
+        "value": "Anthony Farinella witnessed the 1938 petition. Nana named an Anthony among Josephine's brothers. The witness is likely that brother. The petition photograph also shows a second witness. The research notes name Anthony and do not describe the second man as family, so he is not given a card.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-petition-1938", "src-nana-call"],
+        "imageIds": ["img-petition"]
+      },
+      {
+        "label": "A second index card",
+        "value": "FamilySearch has another naturalization index entry, certificate 2574569. It was not opened. We do not treat it as a second naturalization or as a different fact about his life.",
+        "confidence": "likely",
+        "sourceIds": ["src-nat-index-2"]
+      },
+      {
+        "label": "What Nana knew",
+        "value": "Nana said Paul was born in Italy and that she did not know when he came. She said his side was Sicilian, both mother and father, and that when people came from Italy who were connected to him, there was little talk with the Farinellas. \"There was no history there.\" She once met her husband's grandmother and said she was a pleasant person. She did not say whether that grandmother was Paul's mother or Josephine's.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-video"]
+      },
+      {
+        "label": "Niece's family",
+        "value": "Nana said a niece of Paul, first name not remembered, maiden name Borgese, married Giuseppe Ocello. Their daughter is Rosalia, whose married name is Tubiolo. Her husband is Mimmo Tubiolo. Those people may be living, so the site shows their names only and does not tell the story of their travels.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call", "src-nana-chat"]
+      }
+    ],
+    "stories": [
+      {
+        "context": "How little was said about his family in Italy.",
+        "quote": "He was born in Italy. I don't know anything about when he came.",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "context": "Sicily and the north, as Nana put the two sides of the family.",
+        "quote": "Yes, my husband's side was Sicilian. All, mother and father, both were Sicilian. And mine was all northern Italy.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "rose-farrinella",
+    "displayName": "Rose Farrinella",
+    "alsoKnownAs": ["Rosa Leone"],
+    "living": false,
+    "confidence": "likely",
+    "summary": "In the 1950 census, Paul Borgese is a son-in-law in her household, so she is likely Josephine's mother. A relative's tree calls Josephine's mother Rosa Leone. That surname is not on the census line we have, and it is not confirmed.",
+    "birth": {
+      "date": "About 1880",
+      "place": "Italy. The census does not name the town.",
+      "confidence": "confirmed",
+      "sourceIds": ["src-census-1950"],
+      "note": "The 1950 census says Rose Farrinella was 70 and born in Italy. About 1880 comes from that age. The day is not given."
+    },
+    "death": null,
+    "facts": [
+      {
+        "label": "The 1950 household",
+        "value": "Rose Farrinella, 70, born in Italy, is the head of a household in Queens. Paul Borgese, 53, is listed as her son-in-law. Josephine, 46, and Thomas Jr., 21, are in the same household. The spelling on the census is Farrinella.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-census-1950"]
+      },
+      {
+        "label": "Leone and Francesco",
+        "value": "Giovanni Borgese's family tree names Josephine's mother as Rosa Leone and her father as Francesco Farinella. No source is attached. A birth-index hint for a Giuseppa Farinella born January 18, 1904, to Francesco Farinella and Rosa Leone, was still unchecked. Francesco is not given a card until that record is opened. Leone is shown here only as the name on that tree.",
+        "confidence": "family-story",
+        "sourceIds": ["src-brother-tree"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "josephine-farinella",
+    "displayName": "Josephine Farinella",
+    "alsoKnownAs": ["Giuseppina Farinella", "Josie Borgese", "Josephine Borgese"],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Paul's wife and Tom's mother. The records agree she was born in New York. They do not agree on the year. No death date in the records we used is safe to attach to her.",
+    "birth": {
+      "date": "January 18, 1904",
+      "place": "New York",
+      "confidence": "confirmed",
+      "sourceIds": ["src-petition-1938"],
+      "imageIds": ["img-petition"],
+      "note": "Paul's 1938 petition says Josephine was born in New York on January 18, 1904. The research notes also point to a New York City birth index for that same day. Census ages in 1940 (36) and 1950 (46) fit 1904 better than 1894.",
+      "alternates": [
+        {
+          "date": "About 1894",
+          "detail": "The April 24, 1927 marriage record says the bride, Giuseppina Farinella, was 33, born in New York City. Age 33 in 1927 points to about 1894, not 1904. Both records are kept.",
+          "confidence": "confirmed",
+          "sourceIds": ["src-marriage-1927"]
+        }
+      ]
+    },
+    "death": null,
+    "facts": [
+      {
+        "label": "Two birth years",
+        "value": "Petition: January 18, 1904, New York. Marriage record: age 33 on April 24, 1927, so about 1894, New York City. Show both. Do not average them.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-petition-1938", "src-marriage-1927"],
+        "imageIds": ["img-petition"],
+        "conflict": true
+      },
+      {
+        "label": "Marriage and son",
+        "value": "She married Paolo Borgese on April 24, 1927, in Manhattan. Their son Thomas was born in January 1929. See his page for the January 11 and January 21 conflict. The draft card calls her Josie Borgese.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-marriage-1927", "src-petition-1938", "src-draft-1942", "src-numident-tom"],
+        "imageIds": ["img-petition", "img-draft"]
+      },
+      {
+        "label": "Nana's account",
+        "value": "Nana said Josephine Farinella was Tom's mother and was born in this country. She spelled only the ending, N-E-L-L-A. She said Josephine was one of eight children, three boys and five girls, and that she might have to fill in a blank. The daughters she named: Josephine, Francis, Nympha, Mary, and Florence. The son she named: Anthony. Two sons were not named. She said both of Tom's parents' families were Sicilian. She did not know a Sicilian town for the Farinellas.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      },
+      {
+        "label": "Death",
+        "value": "Several women named Josephine Farinella appear in death indexes. None is linked to Paul in the notes, so none is used. She was born in 1904 or about 1894, so these pages are about a life that is over. The date of her death is simply not in the records we trusted.",
+        "confidence": "likely",
+        "sourceIds": ["src-petition-1938", "src-marriage-1927"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "francis-farinella",
+    "displayName": "Francis Farinella",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Named by Nana as one of Josephine's sisters. Nana said she might need to fill in a blank, so this list may not be complete or exact. The name is kept as she said it. It may have been Frances.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Nana's list",
+        "value": "One of five daughters Nana named: Josephine, Francis, Nympha, Mary, and Florence. She said she knew them and might still have to fill in a blank.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "nympha-farinella",
+    "displayName": "Nympha Farinella",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Named by Nana as one of Josephine's sisters.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Nana's list",
+        "value": "Nana included Nympha among Josephine's sisters and warned that she might need to correct the list later.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "mary-farinella",
+    "displayName": "Mary Farinella",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Named by Nana as one of Josephine's sisters.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Nana's list",
+        "value": "Nana included Mary among the five Farinella daughters.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "florence-farinella",
+    "displayName": "Florence Farinella",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "Named by Nana as one of Josephine's sisters. A relative's tree has an unchecked hint for a Florence Sidoti. That married name is not used.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Nana's list",
+        "value": "Nana included Florence among the five daughters. No record opened for this site gives her a married name.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "anthony-farinella",
+    "displayName": "Anthony Farinella",
+    "alsoKnownAs": ["Antonio Farinella"],
+    "living": false,
+    "confidence": "likely",
+    "summary": "Nana named an Anthony as one of Josephine's brothers. A man of this name witnessed Paul Borgese's 1938 naturalization petition. The witness is likely the brother. That is not proven by a record that says \"brother.\"",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Witness",
+        "value": "Anthony Farinella signed the affidavit of witnesses on Paul's 1938 petition.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-petition-1938"],
+        "imageIds": ["img-petition"]
+      },
+      {
+        "label": "Nana's brother",
+        "value": "Nana named Anthony as one of the three Farinella sons and could not recall the other two. Linking the witness to that brother is likely, because the name and the family fit. It is not a record that states the relationship.",
+        "confidence": "likely",
+        "sourceIds": ["src-nana-call", "src-petition-1938"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "farinella-brother-1",
+    "displayName": "A Farinella brother",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "One of two Farinella sons whose names Nana could not recall. She said there were three boys. She named only Anthony.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Not named",
+        "value": "Nana said she knew the other boys and could not bring the names back. This card holds a place. It is not a person we can search for yet.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "farinella-brother-2",
+    "displayName": "Another Farinella brother",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "The second Farinella son whose name Nana could not recall.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Not named",
+        "value": "Same as his brother: one of the eight, name not remembered. The two cards are not in age order.",
+        "confidence": "family-story",
+        "sourceIds": ["src-nana-call"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "thomas-borgese",
+    "displayName": "Tom Borgese",
+    "alsoKnownAs": ["Thomas Borgese", "Thomas Anthony Borgese", "Thomas A. Borgese", "Tommaso Borgese"],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Son of Paul Borgese and Josephine Farinella. Nana's husband. Born in New York City in January 1929. The day, the death date, and the death place are each told two ways in the records.",
+    "birth": {
+      "date": "January 21, 1929",
+      "place": "New York City",
+      "confidence": "confirmed",
+      "sourceIds": ["src-petition-1938", "src-numident-tom", "src-numident-tom-sorted"],
+      "imageIds": ["img-petition"],
+      "note": "Paul's 1938 petition says Thomas was born January 21, 1929. The Social Security death index side of the same file also shows January 21, 1929. A Find a Grave search listing, not the opened memorial, shows January 21, 1929.",
+      "alternates": [
+        {
+          "date": "January 11, 1929",
+          "detail": "The Social Security NUMIDENT, as read on FamilySearch, gives January 11, 1929. The sortedbyname transcription of the same Social Security file shows both January 11 and January 21. Both days are real lines in the records. We do not pick one.",
+          "confidence": "confirmed",
+          "sourceIds": ["src-numident-tom", "src-numident-tom-sorted"]
+        }
+      ]
+    },
+    "death": {
+      "date": "June 8, 2005",
+      "place": "Howard Beach, Queens, New York (zip 11414), in the Social Security file and in an obituary list. A Find a Grave search listing places him at Woods Hole, Massachusetts.",
+      "confidence": "confirmed",
+      "sourceIds": ["src-numident-tom", "src-numident-tom-sorted", "src-aps-obit"],
+      "note": "Social Security and the American Physiological Society list say June 8, 2005. The Chapman Funeral Home page title says June 6, 2005, and the obituary text was not opened. Place is also in conflict: Howard Beach, and Woods Hole. He had worked in Woods Hole, and the 2005 Social Security paperwork was handled from the Falmouth, Massachusetts office. Do not collapse these into one place.",
+      "alternates": [
+        {
+          "date": "June 6, 2005",
+          "detail": "The Chapman Funeral Home page title says June 6, 2005. No obituary paragraph was available to check.",
+          "confidence": "likely",
+          "sourceIds": ["src-chapman"]
+        }
+      ]
+    },
+    "facts": [
+      {
+        "label": "Parents",
+        "value": "His Social Security record names his father as Paul Borgese and his mother as Josephine Farinella. That matches the 1938 petition and Nana's account. The record is his, not a record that Josephine was his wife. She was his mother.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-numident-tom", "src-numident-tom-sorted", "src-petition-1938"],
+        "imageIds": ["img-petition"]
+      },
+      {
+        "label": "Two birth days",
+        "value": "January 21, 1929, on the petition, and January 11, 1929, on the NUMIDENT. The sortedbyname transcription shows both. Census ages fit a 1929 birth: he is 11 in 1940 and 21 in 1950.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-petition-1938", "src-numident-tom", "src-census-1940", "src-census-1950"],
+        "imageIds": ["img-petition"],
+        "conflict": true
+      },
+      {
+        "label": "Army",
+        "value": "The same Social Security transcription says he entered the U.S. Army on April 25, 1951, and was released on February 2, 1952.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-numident-tom-sorted"]
+      },
+      {
+        "label": "Marriage license",
+        "value": "A 1958 Queens marriage-license index lists the groom as Thomas Borgese and the bride as Gloria Babacco, license 5106. Babacco is almost certainly a clerk's slip for Saracco, Nana's maiden name. The certificate has not been seen, so this is likely, not confirmed. Nana is living, so the story of their courtship is not written out here beyond this record.",
+        "confidence": "likely",
+        "sourceIds": ["src-marriage-1958", "src-nana-call"]
+      },
+      {
+        "label": "Work",
+        "value": "He worked at Lehman College in the City University of New York and came to the Marine Biological Laboratory in Woods Hole. The laboratory's historical page has entries from 1958 to 2001.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-mbl"]
+      },
+      {
+        "label": "Two death dates and two places",
+        "value": "June 8, 2005, in Social Security and in the physiology society's obituary list, with Howard Beach, New York. June 6, 2005, in a funeral-home page title. Woods Hole, Massachusetts, on a Find a Grave search listing that was not opened. His Social Security applications are dated April 1944 and June 14, 2005, both marked at the Falmouth, Massachusetts office.",
+        "confidence": "confirmed",
+        "sourceIds": ["src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
+        "conflict": true
+      }
+    ],
+    "stories": [
+      {
+        "context": "Nana's name for him. Dante had said Thomas. She answered with the name she used.",
+        "quote": "Now, Tom.",
+        "sourceIds": ["src-nana-call"]
+      }
+    ]
+  },
+  {
+    "id": "michael-callagy",
+    "displayName": "Michael Callagy",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "On Giovanni Borgese's family tree, the father of Walter Callagy. No dates were written down. Hints that were not confirmed are not used.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Only the tree",
+        "value": "The tree lists Michael Callagy and Agnes J. Cauch or Couch as Walter's parents. No source is attached. A hint with a birth year and a marriage date was explicitly not confirmed, so those details are not shown.",
+        "confidence": "family-story",
+        "sourceIds": ["src-brother-tree"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "agnes-couch",
+    "displayName": "Agnes Couch",
+    "alsoKnownAs": ["Agnes J. Cauch", "Agnes J. Couch"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "On the same unsourced tree, Walter Callagy's mother. The tree spells the surname Cauch or Couch.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Spelling",
+        "value": "The tree says Agnes J. Cauch/Couch. Both spellings are kept. No dates were attached in the list that was read.",
+        "confidence": "family-story",
+        "sourceIds": ["src-brother-tree"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "walter-callagy",
+    "displayName": "Walter Callagy",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "On the unsourced tree, Suzanne Callagy's father and Annette Amato's husband. His own dates were not in the tree list. An unchecked hint is not used.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Only the tree",
+        "value": "He is the husband of Annette Amato and the father of Suzanne Madeleine Callagy on Giovanni's tree. No source is attached. A pending hint gave him a birthday and a marriage date. Those were not confirmed, so they are not shown.",
+        "confidence": "family-story",
+        "sourceIds": ["src-brother-tree"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "annette-amato",
+    "displayName": "Annette Amato",
+    "alsoKnownAs": ["Annette F. Amato"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "On the unsourced tree, Walter Callagy's wife and Suzanne's mother. The tree itself gives years. No record was attached.",
+    "birth": {
+      "date": "November 24, 1907",
+      "place": "New Jersey, as written on the tree.",
+      "confidence": "family-story",
+      "sourceIds": ["src-brother-tree"],
+      "note": "These dates are typed on a relative's tree. No record is attached. They are family story until a record is opened."
+    },
+    "death": {
+      "date": "June 1986",
+      "place": "Not given on the tree list.",
+      "confidence": "family-story",
+      "sourceIds": ["src-brother-tree"]
+    },
+    "facts": [
+      {
+        "label": "Parents on the tree",
+        "value": "The tree names her parents only as an Amato and a Porter (one hint says Harry Francis Amato and Bertha Cecile Porte). Given names were not settled in the list that was read, and the hints were not confirmed, so those parents do not have cards.",
+        "confidence": "family-story",
+        "sourceIds": ["src-brother-tree"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "suzanne-callagy",
+    "displayName": "Suzanne Madeleine Callagy",
+    "alsoKnownAs": ["Suzanne Callagy"],
+    "living": false,
+    "confidence": "family-story",
+    "summary": "On the unsourced tree, Jeanne Marie Collins's mother, and the daughter of Walter Callagy and Annette Amato. The tree says she has died. It gives no dates.",
+    "birth": null,
+    "death": {
+      "date": "Year not recorded",
+      "place": "Not recorded.",
+      "confidence": "family-story",
+      "sourceIds": ["src-brother-tree"],
+      "note": "The tree marks her deceased and does not give a date or a place."
+    },
+    "facts": [
+      {
+        "label": "Only the tree",
+        "value": "She is listed as the wife of Joseph Collins and the mother of Jeanne Marie Collins. No source is attached. A newspaper hint about an engagement was not confirmed, so it is not shown. Joseph may be living, so his page is a name only.",
+        "confidence": "family-story",
+        "sourceIds": ["src-brother-tree"]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "gloria-borgese",
+    "displayName": "Gloria Borgese",
+    "alsoKnownAs": ["Gloria Saracco", "Nana"],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call"],
+    "blurb": "Living. Name only."
+  },
+  {
+    "id": "paul-borgese-son",
+    "displayName": "Paul Borgese",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call"],
+    "blurb": "Living. Name only. Not the same person as Tom's father, Paul Borgese."
+  },
+  {
+    "id": "andrew-borgese",
+    "displayName": "Andrew Borgese",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree", "src-nana-video"],
+    "blurb": "Living. Name only."
+  },
+  {
+    "id": "jeanne-collins",
+    "displayName": "Jeanne Marie Collins",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree"],
+    "blurb": "Living. Name only."
+  },
+  {
+    "id": "dante-borgese",
+    "displayName": "Dante Borgese",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call", "src-brother-tree"],
+    "blurb": "Living. Name only."
+  },
+  {
+    "id": "gio-borgese",
+    "displayName": "Gio Borgese",
+    "alsoKnownAs": ["Giovanni Borgese"],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call", "src-brother-tree"],
+    "blurb": "Living. Name only. Dante's brother. Not Giovanni Saracco, and not the Giovanni Borgese on the Misilmeri ship lists."
+  },
+  {
+    "id": "joseph-collins",
+    "displayName": "Joseph Collins",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree"],
+    "blurb": "Living, or maybe living. Name only."
+  },
+  {
+    "id": "lawrence-collins",
+    "displayName": "Lawrence James Collins",
+    "alsoKnownAs": ["Laurence J. Collins"],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-brother-tree"],
+    "blurb": "Maybe living. Name only. The tree does not give years, so none are shown."
+  },
+  {
+    "id": "borgese-ocello",
+    "displayName": "Borgese Ocello",
+    "alsoKnownAs": ["Paul's niece"],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call", "src-nana-chat"],
+    "blurb": "Maybe living. Name only. First name not remembered. Maiden name Borgese, married name Ocello."
+  },
+  {
+    "id": "giuseppe-ocello",
+    "displayName": "Giuseppe Ocello",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-chat"],
+    "blurb": "Maybe living. Name only."
+  },
+  {
+    "id": "rosalia-ocello",
+    "displayName": "Rosalia Ocello",
+    "alsoKnownAs": ["Rosalia Tubiolo", "Rosalía", "Rosalie"],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call", "src-nana-chat"],
+    "blurb": "Likely living. Name only."
+  },
+  {
+    "id": "mimmo-tubiolo",
+    "displayName": "Mimmo Tubiolo",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-chat"],
+    "blurb": "Maybe living. Name only. Nana said Mimmo is a nickname."
+  },
+  {
+    "id": "lucci",
+    "displayName": "Lucci",
+    "alsoKnownAs": ["Luchi"],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-call", "src-nana-video"],
+    "blurb": "Likely living. Name only. Likely a grandchild. Which parent is not named."
+  },
+  {
+    "id": "joe-cousin",
+    "displayName": "Joe",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-video"],
+    "blurb": "Maybe living. Name only. A Connecticut cousin on the Mariotti side. Last name not given."
+  },
+  {
+    "id": "fran-cousin",
+    "displayName": "Fran",
+    "alsoKnownAs": [],
+    "living": true,
+    "confidence": "family-story",
+    "sourceIds": ["src-nana-video"],
+    "blurb": "Maybe living. Name only. A Connecticut cousin on the Mariotti side. Last name not given."
+  }
+]
