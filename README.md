@@ -30,7 +30,7 @@ Living people, and anyone who might be living, are names only. The person page h
    - `id`: short and stable, like `maria-della-costanza`. Do not change an id later. Pages link to it.
    - `displayName`, and `alsoKnownAs` if needed.
    - `living`: `true` if the person is alive or might be. Then stop. Do not add `birth`, `death`, `facts`, or `stories`.
-   - If they are not living: `confidence` (`confirmed`, `likely`, or `family-story`), a plain `summary`, and `birth` / `death` only when a source gives them. Use `null` when the year is unknown. Do not guess a year.
+   - If they are not living: `confidence` (`confirmed`, `likely`, `possible`, or `family-story`), a plain `summary`, and `birth` / `death` only when a source gives them. Use `null` when the year is unknown. Do not guess a year. `possible` is for a record that might name the person when the image was not opened, or a reading that is uncertain. It is weaker than `likely`.
    - Each fact needs `label`, `value`, `confidence`, and `sourceIds`. Add `imageIds` when a scan shows that fact. Set `conflict` to true when two versions are both kept.
 2. Connect them in `data/unions.json`.
    - A union is a couple, or one parent when the other is unknown.

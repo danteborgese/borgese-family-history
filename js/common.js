@@ -26,6 +26,7 @@ export function pill(confidence) {
   const labels = {
     confirmed: "Confirmed",
     likely: "Likely",
+    possible: "Possible",
     "family-story": "Family story",
     history: "History",
     living: "Living"
@@ -33,6 +34,7 @@ export function pill(confidence) {
   const tips = {
     confirmed: "A record says this.",
     likely: "Records point to this. It is not fully proved.",
+    possible: "A record might name this person. The image was not opened, or the reading is uncertain. Weaker than Likely.",
     "family-story": "Told by Nana or written in a relative's tree. Not proved by a record we have opened.",
     history: "Well-known history, to show the times. Not a family fact.",
     living: "This person is living, or may be. We show a name only."

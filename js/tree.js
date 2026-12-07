@@ -517,7 +517,7 @@ function drawCard(card, data) {
   if (!model.living) {
     const dot = document.createElement("span");
     dot.className = `dot dot-${model.marker}`;
-    dot.title = model.marker === "confirmed" ? "Confirmed" : model.marker === "likely" ? "Likely" : "Family story";
+    dot.title = { confirmed: "Confirmed", likely: "Likely", possible: "Possible", "family-story": "Family story" }[model.marker] || "Family story";
     a.appendChild(dot);
     a.appendChild(yearLine(person.birth, "b."));
     a.appendChild(yearLine(person.death, "d."));

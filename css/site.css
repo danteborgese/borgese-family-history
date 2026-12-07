@@ -171,6 +171,7 @@ h3 { font-size: 1.35rem; margin: 1.2rem 0 0.4rem; }
 }
 .pill-confirmed { background: var(--confirmed-bg); color: var(--olive); }
 .pill-likely { background: var(--likely-bg); color: var(--gold); }
+.pill-possible { background: #e7eef2; color: #3d4f5f; border: 1px dashed #8aa0b0; }
 .pill-family-story { background: var(--story-bg); color: var(--plum); }
 .pill-context, .pill-history { background: var(--history-bg); color: var(--history); }
 .pill-living { background: var(--living-bg); color: var(--ink-soft); border: 1px dashed #c4b49a; }
@@ -650,6 +651,7 @@ input[type="search"] { width: min(100%, 28rem); }
 .dot { width: 9px; height: 9px; border-radius: 50%; position: absolute; top: 8px; right: 8px; }
 .dot-confirmed { background: #1e6b45; }
 .dot-likely { background: #c48a12; }
+.dot-possible { background: #5c6b7a; }
 .dot-family-story { background: #6b3a68; }
 .chart-plus {
   position: absolute;

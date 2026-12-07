@@ -59,11 +59,21 @@
         ]
       },
       {
+        "label": "Named on a 1922 passenger list",
+        "value": "On the Giuseppe Verdi list of September 8, 1922, the relative left behind is the grandmother, Lucia Della Costanza of Pesaro. The image was partly read. Nana's story that Lucia's married name was Della Costanza matches this line. A birth date and a death date for Lucia are still not in a record we have.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-verdi-1922",
+          "src-nana-video"
+        ]
+      },
+      {
         "label": "Place",
-        "value": "Nana thinks the Cherry estate was near Pesaro, in a town she called Cattolica (she also said Catolica). She does not have birth or death dates for Lucia.",
+        "value": "Nana thinks the Cherry estate was near Pesaro, in a town she called Cattolica (she also said Catolica). She does not have birth or death dates for Lucia. The 1922 passenger list places a Lucia Della Costanza in Pesaro. It does not say Cattolica.",
         "confidence": "family-story",
         "sourceIds": [
-          "src-nana-call"
+          "src-nana-call",
+          "src-verdi-1922"
         ]
       }
     ],
@@ -190,6 +200,14 @@
         ]
       },
       {
+        "label": "On the 1922 ship with Elisa",
+        "value": "The passenger-list image for the SS Giuseppe Verdi, arrived New York on September 8, 1922, shows Maria Della Costanza travelling with her daughter Elisa. The relative left behind in Pesaro is named as the grandmother, Lucia Della Costanza. The image was partly read.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-verdi-1922"
+        ]
+      },
+      {
         "label": "A grudge she kept quiet",
         "value": "Nana spoke with this grandmother. She could tell Maria felt her husband had not been treated fairly by his family, and that he got nothing from them. Maria did not make a big deal of it.",
         "confidence": "family-story",
@@ -230,9 +248,27 @@
       "Enrico"
     ],
     "living": false,
-    "confidence": "family-story",
-    "summary": "Nana's grandfather, Maria's husband. The 2024 video calls him Enrico Mariotti and also Henry. A surname mix-up on the 2026 call is noted here and is not treated as his name.",
-    "birth": null,
+    "confidence": "likely",
+    "summary": "Nana's grandfather, Maria's husband. The 2024 video calls him Enrico Mariotti and also Henry. A 1921 declaration-of-intention index gives a birthday and a spouse named Maria. The image was not opened. A surname mix-up on the 2026 call is noted here and is not treated as his name.",
+    "birth": {
+      "date": "March 21, 1878",
+      "place": "Pesaro, Italy. The 1921 index spells it Pasaro.",
+      "confidence": "likely",
+      "sourceIds": [
+        "src-enrico-declaration-1921"
+      ],
+      "note": "Declaration of intention, New York County, 1921, certificate 265029. The index says he was 43 and names a spouse Maria. The image was not opened. A New York City death record that has not been opened lists an Enrico Mariotti born May 21, 1878. The day of the month does not match. Both days are kept.",
+      "alternates": [
+        {
+          "date": "May 21, 1878",
+          "detail": "Possible. A New York City death record, not yet opened, lists an Enrico Mariotti who died May 12, 1939, in Queens, born May 21, 1878. It may be a different man. No link was supplied with the note.",
+          "confidence": "possible",
+          "sourceIds": [
+            "src-enrico-death-1939"
+          ]
+        }
+      ]
+    },
     "death": null,
     "facts": [
       {
@@ -276,6 +312,34 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-video"
+        ]
+      },
+      {
+        "label": "1921 declaration",
+        "value": "A New York County naturalization index for 1921, certificate 265029, says Enrico Mariotti was 43, born March 21, 1878, and that his spouse was Maria. The index spells the birthplace Pasaro. The image was not opened, so this stays likely.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-enrico-declaration-1921"
+        ]
+      },
+      {
+        "label": "Manhattan in 1930",
+        "value": "The 1930 census index lists an Enrico Marriotti household in Manhattan. He is 51. The index spells the surname Marriotti. A birth on March 21, 1878 would make him 52 by census day in April 1930. The census image was not opened. Both the age 51 and the 1878 birthday are kept.",
+        "confidence": "likely",
+        "conflict": true,
+        "sourceIds": [
+          "src-census-1930-enrico",
+          "src-enrico-declaration-1921"
+        ]
+      },
+      {
+        "label": "A death record not yet opened",
+        "value": "Possible. A New York City death record lists an Enrico Mariotti who died May 12, 1939, in Queens, born May 21, 1878. It has not been opened, and no link was supplied. His 1921 declaration index says he was born March 21, 1878. The days do not match. This may be a different man.",
+        "confidence": "possible",
+        "conflict": true,
+        "sourceIds": [
+          "src-enrico-death-1939",
+          "src-enrico-declaration-1921"
         ]
       }
     ],
@@ -328,26 +392,40 @@
       "Noni"
     ],
     "living": false,
-    "confidence": "family-story",
-    "summary": "Nana's mother. Maiden name Mariotti, married name Saracco. People called her Lisa. Dante has called her Nani. On December 6, 2026 he said the family called her Noni. A likely obituary index line is the only record found so far.",
+    "confidence": "confirmed",
+    "summary": "Nana's mother. Maiden name Mariotti, married name Saracco. People called her Lisa. Dante has called her Nani, and on December 6, 2026 he said the family called her Noni. Her naturalization petition, which was read, gives a birthday, an arrival, and a marriage. The Italian birth act is still at the town hall in Pesaro. A request for it is pending.",
     "birth": {
-      "date": "About 1907",
-      "place": "Nana says her mother came from Pesaro, on the Adriatic, a good distance from Piedmont and nearer Florence than her father's town. A birth record has not been found.",
-      "confidence": "family-story",
+      "date": "May 31, 1907",
+      "place": "Pesaro, Italy",
+      "confidence": "confirmed",
       "sourceIds": [
-        "src-nana-call",
-        "src-nana-video"
+        "src-elisa-petition-1942",
+        "src-ssdi-elisa",
+        "src-john-petition-1937",
+        "src-marriage-1925-saracco",
+        "src-cattolica-1906",
+        "src-cattolica-1907"
       ],
-      "note": "Nana says Elisa came to the United States at 15. The sailing Nana read from her papers left Genoa on August 25, 1922. Age 15 in 1922 gives a birth about 1907. That is arithmetic from a story, not a birth certificate. The brother's tree also lists her as born in Pesaro, with no source attached."
+      "note": "This is her sworn statement on naturalization petition 350284, about 1942, when she said she was 35. The Social Security Death Index gives the same date, under the spelling Elise Saracco. John's 1937 petition index and the 1925 marriage index also say Pesaro. The Italian birth act itself is not yet in hand. It is held by the Comune di Pesaro, and a request is pending. Family story said Cattolica; no record says so, and Cattolica's 1906 and 1907 birth indexes have no Mariotti. Nana's older guess, that age 15 in 1922 means about 1907, matches the day the petition gives. That guess was arithmetic from a story, not the petition."
     },
     "death": {
-      "date": "August 31, 2010",
-      "place": "The index does not give a place. The paper is the Falmouth Enterprise, page 2.",
+      "date": "August 28, 2010",
+      "place": "last residence in the Social Security Death Index: Barnstable County, Massachusetts, ZIP 02543. The index spells the name Elise Saracco.",
       "confidence": "likely",
       "sourceIds": [
-        "src-falmouth-elisa"
+        "src-ssdi-elisa"
       ],
-      "note": "The index line reads: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. The obituary itself has not been read. The two names match Nana's account, and the paper is local to where the family later lived. If she was about 15 in 1922, she would have been very old in 2010. That age is not printed in the index, so it is not stated as fact."
+      "note": "The Social Security Death Index is an index, not a death certificate we read. It gives the same birthday as her petition. The Falmouth Enterprise obituary index gives a different day. Both stay. August 31 is probably the day the paper came out, not a second death. The obituary itself has not been read.",
+      "alternates": [
+        {
+          "date": "August 31, 2010",
+          "detail": "The Falmouth Enterprise obituary index: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. This line was already on the site. The article has not been read.",
+          "confidence": "likely",
+          "sourceIds": [
+            "src-falmouth-elisa"
+          ]
+        }
+      ]
     },
     "facts": [
       {
@@ -367,13 +445,54 @@
         ]
       },
       {
-        "label": "The 1922 sailing",
-        "value": "Looking at a paper at home, Nana read a departure of August 25, 1922, from Genoa, on the SS Giuseppe Verdi. She described the paper as a list or manifest of alien passengers for the United States immigration office at the port of arrival. She guessed they arrived two or three days later. A crossing from Italy took much longer than that. See the timeline. Her own line on a manifest has not been found in a database yet. The paper is still the best next photograph to take. She did not list every name on it during the call. In the 2024 video she did not name the ship. She said she met a friend on the boat, and that friend later introduced her to Giovanni.",
-        "confidence": "family-story",
+        "label": "Arrival in New York",
+        "value": "She arrived in New York on September 8, 1922, on the SS Giuseppe Verdi from Genoa. She was 15. Her last residence was Pesaro. Her petition says this, and the passenger-list index and image say the same arrival. The image, partly read, shows her travelling with her mother, Maria Della Costanza. The relative left behind is her grandmother, Lucia Della Costanza of Pesaro. The next lines were read as Mariotti \"Versilia(?)\" and \"Rafaela(?)\". Those two readings are uncertain. Looking at a paper at home, Nana read a departure from Genoa on August 25, 1922, on the same ship, and she guessed they arrived two or three days later. A crossing took longer than that. Both stay: September 8 is the arrival on the list and on her petition. August 25 is the sailing date she read from a paper that has not been photographed. In the 2024 video she did not name the ship. She said she met a friend on the boat, and that friend later introduced her to Giovanni.",
+        "confidence": "confirmed",
+        "conflict": true,
         "sourceIds": [
+          "src-elisa-petition-1942",
+          "src-verdi-1922",
           "src-nana-call",
           "src-nana-video",
           "src-ship-verdi"
+        ]
+      },
+      {
+        "label": "Parents on the marriage index",
+        "value": "The 1925 marriage index names her parents as Enrico Mariotti and Maria Costanzra. Costanzra is the spelling on the index. The certificate image was not available, so this stays likely. It matches the family story that her parents were Enrico Mariotti and Maria Della Costanza.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-marriage-1925-saracco",
+          "src-nana-call",
+          "src-nana-video"
+        ]
+      },
+      {
+        "label": "Dressmaker",
+        "value": "Her petition says she was a dressmaker at 25-38 Astoria Avenue, Long Island City. That is a historic address for Elisa, who has died. The 1950 census index also says she was a dressmaker, and that she was 42. The 1940 census index places Elisa and John Saracco in Queens.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-elisa-petition-1942",
+          "src-census-1950-saracco",
+          "src-census-1940-saracco"
+        ]
+      },
+      {
+        "label": "Naturalized",
+        "value": "She was naturalized on petition 350284 in the U.S. District Court for the Eastern District of New York, in Brooklyn, about 1942. The petition says she was 35. She is also named as the spouse on John Saracco's naturalization petition of September 27, 1937. That 1937 line is an index. Her own petition image was read.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-elisa-petition-1942",
+          "src-john-petition-1937"
+        ]
+      },
+      {
+        "label": "Two trips in 1934",
+        "value": "Passenger-list indexes for 1934 name Elisa Saracco Mariotti, age 27, on two ships: the Rex and the Conte di Savoia. The images were not opened, so the trips stay likely.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-elisa-rex-1934",
+          "src-elisa-savoia-1934"
         ]
       },
       {
@@ -386,9 +505,11 @@
       },
       {
         "label": "Marriage",
-        "value": "Nana said her mother was married in 1925, and that she was already in this country. In that sentence she did not name the groom. Separately, she said Elisa married Giovanni Saracco, who was known as John. Both statements are kept. Nana also said Giovanni was about four years older than Elisa.",
-        "confidence": "family-story",
+        "value": "She married Giovanni Saracco on August 30, 1925, in Manhattan. She was 18. The city marriage index gives that day and certificate 22020. The certificate image was not available. Her petition gives the same marriage. Nana said her mother was married in 1925 and was already in this country, and, in another sentence, that Elisa married Giovanni, known as John. She also said Giovanni was about four years older than Elisa.",
+        "confidence": "confirmed",
         "sourceIds": [
+          "src-marriage-1925-saracco",
+          "src-elisa-petition-1942",
           "src-nana-call",
           "src-nana-video"
         ]
@@ -469,11 +590,12 @@
     "facts": [
       {
         "label": "Name",
-        "value": "Nana said Tersilla. Dante had said Priscilla. In the 2024 video she said the real name was Tersilla (the caption hears \"terilla\") and that everyone called her Pina. Her married name was not remembered. Nana said it might come back.",
+        "value": "Nana said Tersilla. Dante had said Priscilla. In the 2024 video she said the real name was Tersilla (the caption hears \"terilla\") and that everyone called her Pina. Her married name was not remembered. Nana said it might come back. A 1930 census index lists a Tessie, age 21, in Enrico Marriotti's household. The index does not say Tessie is Tersilla, so Tessie has her own card and is not treated as another name for Tersilla.",
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-call",
-          "src-nana-video"
+          "src-nana-video",
+          "src-census-1930-enrico"
         ]
       }
     ],
@@ -494,11 +616,100 @@
     "facts": [
       {
         "label": "Name",
-        "value": "Nana said Raphael, and that no one called him Raphael; he was Pino. The video caption also hears \"Peno,\" which we do not treat as a separate name.",
+        "value": "Nana said Raphael, and that no one called him Raphael; he was Pino. The video caption also hears \"Peno,\" which we do not treat as a separate name. A 1930 census index lists a Ralph, age 19, in Enrico Marriotti's household. The index does not say Ralph is Raphael, so Ralph has his own card.",
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-call",
-          "src-nana-video"
+          "src-nana-video",
+          "src-census-1930-enrico"
+        ]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "tessie-1930",
+    "displayName": "Tessie",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "possible",
+    "summary": "Possible. The 1930 census index lists a Tessie, age 21, in Enrico Marriotti's household in Manhattan. The image was not opened. Nana named a sister Tersilla. The index does not say they are the same person.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "1930 census index",
+        "value": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Tessie is 21. The surname on the index is spelled Marriotti. The image was not opened. This is not proof she is Tersilla, called Pina.",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-census-1930-enrico"
+        ]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "ralph-1930",
+    "displayName": "Ralph",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "possible",
+    "summary": "Possible. The 1930 census index lists a Ralph, age 19, in Enrico Marriotti's household in Manhattan. The image was not opened. Nana named a brother Raphael, called Pino. The index does not say they are the same person.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "1930 census index",
+        "value": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Ralph is 19. The surname on the index is spelled Marriotti. The image was not opened. This is not proof he is Raphael.",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-census-1930-enrico"
+        ]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "versilia-1922",
+    "displayName": "Versilia",
+    "alsoKnownAs": [
+      "Versilia(?)"
+    ],
+    "living": false,
+    "confidence": "possible",
+    "summary": "Possible. On the 1922 Giuseppe Verdi image, a line after Elisa and Maria was read as Mariotti \"Versilia(?)\". The reading is uncertain. The image was only partly read.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "An uncertain line on the 1922 list",
+        "value": "Possible. The partly read image of the September 8, 1922 Giuseppe Verdi list has a Mariotti line read as \"Versilia(?)\". The question mark is the uncertainty in the reading. No age was copied from that line.",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-verdi-1922"
+        ]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "rafaela-1922",
+    "displayName": "Rafaela",
+    "alsoKnownAs": [
+      "Rafaela(?)"
+    ],
+    "living": false,
+    "confidence": "possible",
+    "summary": "Possible. On the 1922 Giuseppe Verdi image, a line was read as \"Rafaela(?)\". The reading is uncertain. The image was only partly read.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "An uncertain line on the 1922 list",
+        "value": "Possible. The partly read image of the September 8, 1922 Giuseppe Verdi list has a line read as \"Rafaela(?)\". The question mark is the uncertainty in the reading. No age was copied from that line.",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-verdi-1922"
         ]
       }
     ],
@@ -695,17 +906,18 @@
       "Jovani"
     ],
     "living": false,
-    "confidence": "family-story",
-    "summary": "Nana's father. Giovanni in Italy, John after he came to the United States. One of five children of Angelo Saracco and Palmarina Soave: two boys and three girls. No arrival record has been tied to him yet.",
+    "confidence": "likely",
+    "summary": "Nana's father. Giovanni in Italy, John after he came to the United States. One of five children of Angelo Saracco and Palmarina Soave: two boys and three girls. Elisa's petition and his own 1937 petition index name Castelnuovo Belbo. No arrival record has been tied to him yet.",
     "birth": {
-      "date": "About 1902 or 1903",
-      "place": "Castelnuovo Belbo is the family town Nana names, in Piedmont, near France. A birth act has not been found. The day is not known.",
-      "confidence": "family-story",
+      "date": "June 4, 1903",
+      "place": "Castelnuovo Belbo, Italy",
+      "confidence": "likely",
       "sourceIds": [
-        "src-nana-video",
-        "src-nana-call"
+        "src-elisa-petition-1942",
+        "src-john-petition-1937",
+        "src-marriage-1925-saracco"
       ],
-      "note": "Two of Nana's estimates point to about 1902 or 1903. She said he died in 1969 at 66, and she said he was about four years older than Elisa, who came at about 15 in 1922. A relative's tree lists June 4, 1903. No story and no record gives that day, so it is not used. Another Giovanni Saracco, born February 24, 1891, died in Florida in 1986. That man is not used. Nana's father died in 1969."
+      "note": "Elisa's petition gives June 4, 1903. The reading of the day is unclear, so the date stays likely, not confirmed. John's 1937 petition index and Elisa's petition say Castelnuovo Belbo. The 1925 marriage index spells the town Castelimaro Belbo. Both spellings are kept. Beside that date, Nana's estimates still stand: he died in 1969 at 66, and he was about four years older than Elisa, which points to about 1902 or 1903. Those estimates fit this date and do not prove the day. Another Giovanni Saracco, born February 24, 1891, died in Florida in 1986. That man is not used. Nana's father died in 1969, by her account."
     },
     "death": {
       "date": "1969",
@@ -755,10 +967,33 @@
       },
       {
         "label": "The town",
-        "value": "Castelnuovo Belbo, in Piedmont. Nana translated it as Newcastle by the stream. She said her father was near France, just south of France. Civil birth records for this town after 1866 were not online at the Archivio di Stato when they were checked on December 5, 2026. His birth act, if it is there, is still at the town.",
-        "confidence": "family-story",
+        "value": "Castelnuovo Belbo, in Piedmont. Nana translated it as Newcastle by the stream. She said her father was near France, just south of France. Elisa's petition and John's 1937 petition index say he was born in Castelnuovo Belbo. The 1925 marriage index spells it Castelimaro Belbo. Both spellings are kept. Civil birth records for this town after 1866 were not online at the Archivio di Stato when they were checked on December 5, 2026. His birth act, if it is there, is still at the town.",
+        "confidence": "confirmed",
+        "conflict": true,
         "sourceIds": [
+          "src-elisa-petition-1942",
+          "src-john-petition-1937",
+          "src-marriage-1925-saracco",
           "src-nana-call",
+          "src-nana-video"
+        ]
+      },
+      {
+        "label": "Parents on the marriage index",
+        "value": "The 1925 marriage index says he was 22 and names his parents as Angelo Saracco and Palmarina Soave. The certificate image was not available, so this stays likely. It matches the family story.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-marriage-1925-saracco",
+          "src-nana-call",
+          "src-nana-video"
+        ]
+      },
+      {
+        "label": "Waiter in 1950",
+        "value": "The 1950 census index says John Saracco was 46 and a waiter, in Queens Village, in the household with Elisa. The image was not opened, so this stays likely. Nana's memory that he worked as a waiter is on this page as a family story.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-census-1950-saracco",
           "src-nana-video"
         ]
       }
