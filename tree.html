@@ -22,34 +22,23 @@
     </nav>
   </header>
   <main id="content">
-    <div class="wide">
-      <p class="eyebrow">Classic tree</p>
-      <h1>The whole family</h1>
-      <p class="lede">Older people are toward the top. Children are below them. A solid line is a record. A dashed line is likely, or it is a family story. Tap any card.</p>
-      <div class="legend" aria-hidden="true">
+    <div class="wrap ft-page">
+      <p class="eyebrow">Family tree</p>
+      <h1>How we are connected</h1>
+      <p class="lede">Older people are above. A box around two names means they are a couple. The line goes down to their child. The names are counted from Dante and Gio.</p>
+      <div class="legend">
         <span class="pill pill-confirmed">Confirmed</span>
         <span class="pill pill-likely">Likely</span>
         <span class="pill pill-family-story">Family story</span>
         <span class="pill pill-living">Living — name only</span>
       </div>
-      <div class="toolbar">
-        <label>Jump to <select id="jump" aria-label="Jump to a person"></select></label>
-        <button type="button" id="zoom-in">Bigger</button>
-        <button type="button" id="zoom-out">Smaller</button>
-        <button type="button" id="zoom-fit">See everyone</button>
-        <button type="button" id="zoom-read">Reading size</button>
-      </div>
-      <p class="hint">Drag to move. Pinch, or use the buttons, to zoom. On a phone, start at reading size if the type feels small.</p>
-      <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move.">
-        <div class="pan-content"></div>
-      </div>
-      <h2>About the order</h2>
-      <ul class="order-notes" id="order-notes"></ul>
-      <h2>Named, but not on a branch yet</h2>
-      <p class="quiet">We know these names. We do not know which parent to draw the line to. Living people are names only.</p>
-      <div class="card-grid" id="unplaced"></div>
-      <h2>The same tree as a list</h2>
-      <p class="quiet">Use this if the chart is hard to see or to move.</p>
+      <nav class="ft-jumps" aria-label="Parts of the tree">
+        <a href="#side-borgese">Borgese side</a>
+        <a href="#side-nana">Nana's side</a>
+        <a href="#side-meet">Where they meet</a>
+      </nav>
+      <div class="ft-sides" id="tree-root"></div>
+      <h2>Read it as a list</h2>
       <div id="tree-list" class="person-list"></div>
     </div>
   </main>

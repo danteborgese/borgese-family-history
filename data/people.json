@@ -238,10 +238,10 @@
   {
     "id": "elisa-mariotti",
     "displayName": "Elisa Mariotti",
-    "alsoKnownAs": ["Elisa Saracco", "Lisa", "Nani"],
+    "alsoKnownAs": ["Elisa Saracco", "Lisa", "Nani", "Noni"],
     "living": false,
     "confidence": "family-story",
-    "summary": "Nana's mother. Maiden name Mariotti, married name Saracco. People called her Lisa. Dante has called her Nani. A likely obituary index line is the only record found so far.",
+    "summary": "Nana's mother. Maiden name Mariotti, married name Saracco. People called her Lisa. Dante has called her Nani. On December 6, 2026 he said the family called her Noni. A likely obituary index line is the only record found so far.",
     "birth": {
       "date": "About 1907",
       "place": "Nana says her mother came from Pesaro, on the Adriatic, a good distance from Piedmont and nearer Florence than her father's town. A birth record has not been found.",
@@ -257,6 +257,12 @@
       "note": "The index line reads: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. The obituary itself has not been read. The two names match Nana's account, and the paper is local to where the family later lived. If she was about 15 in 1922, she would have been very old in 2010. That age is not printed in the index, so it is not stated as fact."
     },
     "facts": [
+      {
+        "label": "Noni",
+        "value": "Dante says the family called her Noni.",
+        "confidence": "family-story",
+        "sourceIds": ["src-dante-dec6"]
+      },
       {
         "label": "Work in Italy",
         "value": "After sixth grade, her mother sent her to a tailor as an apprentice in men's clothing. Nana said she started at 12, was very good at suits, jackets, and vests, and mostly made jackets. She did this for about three years, then came to the United States at 15.",

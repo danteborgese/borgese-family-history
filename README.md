@@ -56,6 +56,7 @@ Then put that id in `sourceIds` on every fact that uses it.
    - The caption should name the record, the date it covers, and what it shows.
    - Do not use stock photos or generated pictures.
    - Do not add a photo of a living person unless Dante supplied that photo.
+   - A portrait on the family tree uses two extra fields: `"kind": "portrait"` and `"personId"` set to the person's `id` from `data/people.json` (for example `"personId": "paul-borgese"`). The tree looks up that pair and puts the picture on the card. Until a portrait exists, the card shows initials and the words "Photo coming soon." Record scans do not use `personId`, so they stay on the person page next to the facts and do not become the portrait.
 3. Put the image id in `imageIds` on the facts it proves, and on a timeline entry if it belongs there.
    - A person with no picture already shows "Photo coming soon." You do not have to build that slot.
    - A fact with no image already shows "Scan coming soon."
