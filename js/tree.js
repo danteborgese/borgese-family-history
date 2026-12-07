@@ -52,17 +52,40 @@ loadFamily().then((data) => {
       pan = mountPanzoom(viewport);
       document.querySelector("#zoom-in").addEventListener("click", () => pan.zoomBy(1.15));
       document.querySelector("#zoom-out").addEventListener("click", () => pan.zoomBy(1 / 1.15));
-      document.querySelector("#zoom-fit").addEventListener("click", () => pan.fit(chart.offsetWidth, chart.offsetHeight));
+      document.querySelector("#zoom-fit").addEventListener("click", () => layoutViewportAndFit());
       document.querySelector("#zoom-sibs").addEventListener("click", () => {
         expanded = !expanded;
         document.querySelector("#zoom-sibs").textContent = expanded ? "Hide brothers and sisters" : "Show brothers and sisters";
         render();
       });
+      window.addEventListener("resize", () => layoutViewportAndFit());
     }
-    const fittedWidth = model.width;
-    const fittedHeight = model.height;
-    requestAnimationFrame(() => pan.fit(fittedWidth, fittedHeight));
+    requestAnimationFrame(() => layoutViewportAndFit());
   }
+
+  function layoutViewportAndFit() {
+    const phone = window.innerWidth <= 700;
+    if (phone) viewport.style.height = phoneViewportLimit() + "px";
+    else viewport.style.height = "";
+    const fitted = pan.fitToContent(16);
+    if (!fitted) return;
+    const limit = phone ? phoneViewportLimit() : viewport.clientHeight;
+    const needed = Math.ceil(fitted.contentH * fitted.scale + 32);
+    const next = Math.min(limit, Math.max(needed, phone ? 96 : 240));
+    if (Math.abs(viewport.clientHeight - next) > 2) {
+      viewport.style.minHeight = "0px";
+      viewport.style.height = next + "px";
+      pan.fitToContent(16);
+    }
+  }
+
+  function phoneViewportLimit() {
+    const docTop = viewport.getBoundingClientRect().top + window.scrollY;
+    const cap = window.innerHeight * 0.7;
+    const onScreen = Math.max(220, window.innerHeight - docTop - 8);
+    return Math.round(Math.min(cap, onScreen));
+  }
+
   render();
 }).catch(showError);
 
@@ -178,12 +201,76 @@ function build(data, expanded) {
     branchFromSibling(data, wires, cards, taSibs, y(3));
   }
 
-  const labels = Object.entries(GEN).map(([gen, text]) => ({ text, y: y(Number(gen)) + 8 }));
-  const width = Math.max(640, ...cards.map((card) => card.x + card.w)) + 36;
-  const height = Math.max(...cards.map((card) => card.y + card.h)) + 36;
-  const model = { cards, wires, buttons, labels, width, height };
+  const labels = Object.entries(GEN).map(([gen, text]) => ({ text, x: 8, y: y(Number(gen)) + 8 }));
+  const size = cropToContent(cards, wires, buttons, labels);
+  const model = { cards, wires, buttons, labels, width: size.width, height: size.height };
   audit(model);
   return model;
+}
+
+function cropToContent(cards, wires, buttons, labels) {
+  const pad = 14;
+  let minX = Infinity;
+  let minY = Infinity;
+  let maxX = -Infinity;
+  let maxY = -Infinity;
+  const point = (x, y) => {
+    minX = Math.min(minX, x);
+    minY = Math.min(minY, y);
+    maxX = Math.max(maxX, x);
+    maxY = Math.max(maxY, y);
+  };
+  for (const card of cards) {
+    point(card.x, card.y);
+    point(card.x + card.w, card.y + card.h);
+  }
+  for (const wire of wires) {
+    if (wire.kind === "h") {
+      point(Math.min(wire.x1, wire.x2), wire.y);
+      point(Math.max(wire.x1, wire.x2), wire.y);
+    } else if (wire.kind === "v") {
+      point(wire.x1, Math.min(wire.y1, wire.y2));
+      point(wire.x2, Math.max(wire.y1, wire.y2));
+    }
+  }
+  for (const button of buttons) {
+    point(button.x, button.y);
+    point(button.x + 32, button.y + 32);
+  }
+  for (const label of labels) {
+    point(label.x, label.y - 2);
+    point(label.x + labelWidth(label.text), label.y + 22);
+  }
+  const dx = pad - minX;
+  const dy = pad - minY;
+  for (const card of cards) {
+    card.x += dx;
+    card.y += dy;
+  }
+  for (const wire of wires) {
+    if (wire.kind === "h") {
+      wire.x1 += dx;
+      wire.x2 += dx;
+      wire.y += dy;
+    } else if (wire.kind === "v") {
+      wire.x1 += dx;
+      wire.x2 += dx;
+      wire.y1 += dy;
+      wire.y2 += dy;
+    }
+  }
+  for (const button of buttons) {
+    button.x += dx;
+    button.y += dy;
+  }
+  for (const label of labels) {
+    label.x += dx;
+    label.y += dy;
+  }
+  return {
+    width: Math.ceil(maxX - minX + pad * 2),
+    height: Math.ceil(maxY - minY + pad * 2)
+  };
 }
 
 function audit(model) {
@@ -366,14 +453,22 @@ function elbow(wires, x1, y1, x2, y2, dashed) {
   wires.push({ kind: "v", x1: x2, y1: barY, x2, y2, dashed });
 }
 
+function labelWidth(text) {
+  const canvas = labelWidth.canvas || (labelWidth.canvas = document.createElement("canvas"));
+  const ctx = canvas.getContext("2d");
+  ctx.font = "700 12px 'Avenir Next', 'Segoe UI', sans-serif";
+  return Math.ceil(ctx.measureText(text).width);
+}
+
 function drawSvg(model) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("class", "chart-svg");
   svg.setAttribute("width", model.width);
   svg.setAttribute("height", model.height);
+  svg.setAttribute("viewBox", `0 0 ${model.width} ${model.height}`);
   for (const label of model.labels) {
     const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
-    text.setAttribute("x", "8");
+    text.setAttribute("x", label.x);
     text.setAttribute("y", label.y + 18);
     text.setAttribute("class", "chart-gen");
     text.textContent = label.text;
