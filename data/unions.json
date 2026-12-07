@@ -8,8 +8,9 @@
     "children": [
       {
         "id": "maria-della-costanza",
-        "confidence": "family-story",
+        "confidence": "confirmed",
         "sourceIds": [
+          "src-verdi-1922",
           "src-nana-call",
           "src-nana-video"
         ]
@@ -39,8 +40,10 @@
       },
       {
         "id": "elisa-mariotti",
-        "confidence": "family-story",
+        "confidence": "likely",
         "sourceIds": [
+          "src-marriage-1925-saracco",
+          "src-verdi-1922",
           "src-nana-call",
           "src-nana-video"
         ]
@@ -60,15 +63,44 @@
           "src-nana-call",
           "src-nana-video"
         ]
+      },
+      {
+        "id": "tessie-1930",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-census-1930-enrico"
+        ]
+      },
+      {
+        "id": "ralph-1930",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-census-1930-enrico"
+        ]
+      },
+      {
+        "id": "versilia-1922",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-verdi-1922"
+        ]
+      },
+      {
+        "id": "rafaela-1922",
+        "confidence": "possible",
+        "sourceIds": [
+          "src-verdi-1922"
+        ]
       }
     ],
-    "confidence": "family-story",
+    "confidence": "likely",
     "sourceIds": [
+      "src-enrico-declaration-1921",
       "src-nana-video",
       "src-nana-call"
     ],
-    "label": "Married",
-    "orderNote": "In the 2024 video Nana called Guido the oldest and her mother, Elisa, the next, then a younger sister and a youngest brother. She did not say the sister's and brother's names in that sentence. Left to right here is not a proven birth order."
+    "label": "Married. The 1921 declaration index names a spouse Maria. The image was not opened.",
+    "orderNote": "In the 2024 video Nana called Guido the oldest and her mother, Elisa, the next, then a younger sister and a youngest brother. She did not say the sister's and brother's names in that sentence. Tessie, Ralph, Versilia, and Rafaela are possible names from an index or an uncertain reading. They are not placed in a birth order, and they are not treated as second names for Tersilla or Raphael."
   },
   {
     "id": "union-angelo-palmarina",
@@ -95,8 +127,9 @@
       },
       {
         "id": "giovanni-saracco",
-        "confidence": "family-story",
+        "confidence": "likely",
         "sourceIds": [
+          "src-marriage-1925-saracco",
           "src-nana-call",
           "src-nana-video"
         ]
@@ -133,18 +166,21 @@
     "children": [
       {
         "id": "gloria-borgese",
-        "confidence": "family-story",
+        "confidence": "likely",
         "sourceIds": [
+          "src-census-1950-saracco",
           "src-nana-call"
         ]
       }
     ],
-    "confidence": "family-story",
+    "confidence": "confirmed",
     "sourceIds": [
+      "src-marriage-1925-saracco",
+      "src-elisa-petition-1942",
       "src-nana-call",
       "src-nana-video"
     ],
-    "label": "Married"
+    "label": "Married August 30, 1925, in Manhattan"
   },
   {
     "id": "union-tommaso-angela",

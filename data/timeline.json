@@ -1,5 +1,30 @@
 [
   {
+    "id": "tl-enrico-born",
+    "sort": 18780321,
+    "yearLabel": "March 21, 1878",
+    "kind": "family",
+    "title": "An index says Enrico Mariotti was born",
+    "text": "A 1921 declaration-of-intention index says Enrico Mariotti was born March 21, 1878, and spells the place Pasaro. He was 43 when he declared, and the index names a spouse Maria. The image was not opened, so this stays likely. A New York City death record that has not been opened lists an Enrico Mariotti born May 21, 1878, who died May 12, 1939, in Queens. The days do not match. That death record is possible, and it may be a different man.",
+    "confidence": "likely",
+    "conflict": true,
+    "sourceIds": ["src-enrico-declaration-1921", "src-enrico-death-1939"],
+    "personIds": ["enrico-mariotti"],
+    "scanSoon": true
+  },
+  {
+    "id": "tl-elisa-born",
+    "sort": 19070531,
+    "yearLabel": "May 31, 1907",
+    "kind": "family",
+    "title": "Elisa Mariotti is born in Pesaro",
+    "text": "Her naturalization petition, which was read, says she was born May 31, 1907, in Pesaro. The Social Security Death Index gives the same date. John's 1937 petition index and the 1925 marriage index also say Pesaro. The Italian birth act is not in hand. It is held by the Comune di Pesaro, and a request is pending. Family story said Cattolica; no record says so, and Cattolica's 1906 and 1907 birth indexes have no Mariotti.",
+    "confidence": "confirmed",
+    "sourceIds": ["src-elisa-petition-1942", "src-ssdi-elisa", "src-cattolica-1906", "src-cattolica-1907"],
+    "personIds": ["elisa-mariotti"],
+    "scanSoon": true
+  },
+  {
     "id": "tl-ellis",
     "sort": 18920101,
     "yearLabel": "1892",
@@ -66,6 +91,18 @@
     "sourceIds": ["src-general-history"]
   },
   {
+    "id": "tl-enrico-declares",
+    "sort": 19210701,
+    "yearLabel": "1921",
+    "kind": "family",
+    "title": "Enrico Mariotti declares his intention",
+    "text": "A New York County naturalization index, certificate 265029, is a declaration of intention for Enrico Mariotti in 1921. The index says he was 43, born March 21, 1878, and that his spouse was Maria. The place is spelled Pasaro. The image was not opened. The day of the declaration was not in the note, so this card is placed in 1921 and not on a made-up day.",
+    "confidence": "likely",
+    "sourceIds": ["src-enrico-declaration-1921"],
+    "personIds": ["enrico-mariotti"],
+    "scanSoon": true
+  },
+  {
     "id": "tl-paul-arrives",
     "sort": 19210203,
     "yearLabel": "February 3, 1921",
@@ -88,14 +125,15 @@
   },
   {
     "id": "tl-verdi",
-    "sort": 19220825,
-    "yearLabel": "August 25, 1922",
+    "sort": 19220908,
+    "yearLabel": "September 8, 1922",
     "kind": "family",
-    "title": "Nana reads a sailing date for the Giuseppe Verdi",
-    "text": "From a paper at home, Nana read that a ship left Genoa on August 25, 1922. She named the SS Giuseppe Verdi and called the paper a passenger manifest. She thought Elisa came on that sailing, at age 15. She guessed the ship arrived two or three days later. That guess does not fit an ocean trip. Such a ship did sail from Genoa to New York in those years, often by way of Naples, and a crossing took about one to two weeks. One unrelated passenger's family says a Giuseppe Verdi reached New York on September 8, 1922. Elisa's own line has not been found in a database. The paper Nana read is still the record to photograph.",
-    "confidence": "family-story",
-    "sourceIds": ["src-nana-call", "src-ship-verdi", "src-verdi-sept8"],
-    "personIds": ["elisa-mariotti"],
+    "title": "Elisa arrives in New York on the Giuseppe Verdi",
+    "text": "Elisa Mariotti arrived in New York on September 8, 1922, on the SS Giuseppe Verdi from Genoa. She was 15. Her last residence was Pesaro. Her naturalization petition says this, and the passenger list, index and image, says the same. The image, partly read, shows her travelling with her mother, Maria Della Costanza. The relative left behind is her grandmother, Lucia Della Costanza of Pesaro. Two further lines were read as Mariotti \"Versilia(?)\" and \"Rafaela(?)\". Those readings are uncertain. From a paper at home, Nana read a departure from Genoa on August 25, 1922, and she guessed the ship arrived two or three days later. That guess does not fit an ocean crossing. September 8 is the arrival on the list and on the petition. August 25 is the sailing date she read. The paper she held has not been photographed.",
+    "confidence": "confirmed",
+    "conflict": true,
+    "sourceIds": ["src-elisa-petition-1942", "src-verdi-1922", "src-nana-call", "src-ship-verdi"],
+    "personIds": ["elisa-mariotti", "maria-della-costanza", "lucia-cherry"],
     "scanSoon": true
   },
   {
@@ -104,18 +142,18 @@
     "yearLabel": "1924",
     "kind": "context",
     "title": "Immigration from Italy is cut again",
-    "text": "In 1924 Congress cut immigration further. The new rules favored countries in northern and western Europe and made it much harder for Italians to enter. Families already here often waited years to bring relatives. People sometimes call these the quota years.",
+    "text": "In 1924 Congress cut immigration further. The new rules favored countries in northern and western Europe and made it much harder for Italians to enter. Families already here often waited years to bring relatives. People sometimes call these the quota years. Elisa Mariotti had already landed in New York, on September 8, 1922. This law came almost two years after she arrived.",
     "sourceIds": ["src-general-history"]
   },
   {
     "id": "tl-marriage-1925",
-    "sort": 19250101,
-    "yearLabel": "1925",
+    "sort": 19250830,
+    "yearLabel": "August 30, 1925",
     "kind": "family",
-    "title": "Nana says her mother was married",
-    "text": "Nana said, \"I know my mother was married in 1925. And she was here.\" In that sentence she did not name the groom. Separately, she said Elisa married Giovanni Saracco, known as John. Both sentences are family story. No marriage certificate has been opened.",
-    "confidence": "family-story",
-    "sourceIds": ["src-nana-call"],
+    "title": "Elisa Mariotti marries Giovanni Saracco",
+    "text": "They married in Manhattan on August 30, 1925. The city marriage index, certificate 22020, says Elisa was 18 and Giovanni was 22. The certificate image was not available. Her naturalization petition gives the same marriage. The index names her parents as Enrico Mariotti and Maria Costanzra, and his parents as Angelo Saracco and Palmarina Soave. Costanzra and the town spelling Castelimaro Belbo are the index's words. Nana had said her mother was married in 1925 and was already in this country. The day comes from the index and the petition.",
+    "confidence": "confirmed",
+    "sourceIds": ["src-marriage-1925-saracco", "src-elisa-petition-1942", "src-nana-call"],
     "personIds": ["elisa-mariotti", "giovanni-saracco"],
     "scanSoon": true
   },
@@ -176,6 +214,18 @@
     "sourceIds": ["src-general-history"]
   },
   {
+    "id": "tl-elisa-trips-1934",
+    "sort": 19340615,
+    "yearLabel": "1934",
+    "kind": "family",
+    "title": "Indexes name Elisa on two ships",
+    "text": "Two 1934 passenger-list indexes name Elisa Saracco Mariotti, age 27. One is the Rex. The other is the Conte di Savoia. The images were not opened, so the trips stay likely. The notes do not give the days of the sailings.",
+    "confidence": "likely",
+    "sourceIds": ["src-elisa-rex-1934", "src-elisa-savoia-1934"],
+    "personIds": ["elisa-mariotti"],
+    "scanSoon": true
+  },
+  {
     "id": "tl-social-security",
     "sort": 19350814,
     "yearLabel": "1935",
@@ -183,6 +233,18 @@
     "title": "Social Security begins",
     "text": "In 1935 the United States created Social Security, a program that later paid many older people a monthly benefit. Paul Borgese's and Tom Borgese's deaths are known in part through Social Security records. Those records are family evidence. The law itself is the history around them.",
     "sourceIds": ["src-general-history"]
+  },
+  {
+    "id": "tl-john-petition",
+    "sort": 19370927,
+    "yearLabel": "September 27, 1937",
+    "kind": "family",
+    "title": "John Saracco's naturalization petition",
+    "text": "An index dated September 27, 1937, is John Saracco's naturalization petition, with Elisa as his spouse. The petition image was not opened. The index is one of the records that names Castelnuovo Belbo as his birthplace.",
+    "confidence": "likely",
+    "sourceIds": ["src-john-petition-1937"],
+    "personIds": ["giovanni-saracco", "elisa-mariotti"],
+    "scanSoon": true
   },
   {
     "id": "tl-ww2-europe",
@@ -225,6 +287,19 @@
     "sourceIds": ["src-draft-1942", "src-general-history"],
     "imageIds": ["img-draft"],
     "personIds": ["paul-borgese"]
+  },
+  {
+    "id": "tl-elisa-petition",
+    "sort": 19420615,
+    "yearLabel": "About 1942",
+    "approx": true,
+    "kind": "family",
+    "title": "Elisa petitions for naturalization",
+    "text": "Naturalization petition 350284, in the U.S. District Court for the Eastern District of New York, in Brooklyn, is Elisa's. It is dated about 1942, and it says she was 35. The image was read. It is the sworn statement for her birthday, her arrival on the Giuseppe Verdi, her marriage, and her work as a dressmaker at 25-38 Astoria Avenue, Long Island City. The exact day of the petition was not in the note, so this card says about 1942.",
+    "confidence": "confirmed",
+    "sourceIds": ["src-elisa-petition-1942"],
+    "personIds": ["elisa-mariotti"],
+    "scanSoon": true
   },
   {
     "id": "tl-dday",
@@ -367,13 +442,14 @@
   },
   {
     "id": "tl-elisa-dies",
-    "sort": 20100831,
-    "yearLabel": "August 31, 2010",
+    "sort": 20100828,
+    "yearLabel": "August 2010",
     "kind": "family",
-    "title": "An obituary index names Elisa Mariotti Saracco",
-    "text": "The Falmouth Enterprise obituary index has one line: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. The obituary itself has not been read. The names match Nana's mother, so this is likely her death. It is not yet confirmed by the article.",
+    "title": "Two dates for Elisa Saracco's death",
+    "text": "The Social Security Death Index, under the spelling Elise Saracco, says she died August 28, 2010. Last residence: Barnstable County, Massachusetts, ZIP 02543. It gives the same birthday as her petition, May 31, 1907. The Falmouth Enterprise obituary index says August 31, 2010, page 2: Saracco, Elisa, (maiden) Mariotti. That line was already on this site. August 31 is probably the day the paper came out. The obituary itself has not been read. Both dates stay.",
     "confidence": "likely",
-    "sourceIds": ["src-falmouth-elisa"],
+    "conflict": true,
+    "sourceIds": ["src-ssdi-elisa", "src-falmouth-elisa"],
     "personIds": ["elisa-mariotti"],
     "scanSoon": true
   },

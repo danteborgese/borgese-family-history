@@ -142,6 +142,7 @@ function wedgeClass(person, confidence) {
   if (person.living) return "wedge-living";
   if (confidence === "confirmed") return "wedge-confirmed";
   if (confidence === "likely") return "wedge-likely";
+  if (confidence === "possible") return "wedge-likely";
   return "wedge-family-story";
 }
 
@@ -159,7 +160,7 @@ function shortYears(person) {
 }
 
 function label(confidence) {
-  return { confirmed: "Confirmed", likely: "Likely", "family-story": "Family story" }[confidence] || "";
+  return { confirmed: "Confirmed", likely: "Likely", possible: "Possible", "family-story": "Family story" }[confidence] || "";
 }
 
 function wedge(cx, cy, r0, r1, a0, a1) {

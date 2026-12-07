@@ -201,5 +201,103 @@
     "url": "",
     "covers": "events such as the world wars, Ellis Island, the 1918 flu, immigration quotas, the Depression, and the moon landing. These are context, not family facts.",
     "kind": "history"
+  },
+  {
+    "id": "src-elisa-petition-1942",
+    "title": "Naturalization petition no. 350284, U.S. District Court, Eastern District of New York, Brooklyn, about 1942 (FamilySearch 6Y2X-1X89)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6Y2X-1X89",
+    "covers": "Elisa's sworn statement, about 1942, when the petition says she was 35. The image was read. Used here for her birthday, birthplace, arrival, marriage, occupation, and address. Anything on that form about a living person is not copied onto this site.",
+    "kind": "record"
+  },
+  {
+    "id": "src-john-petition-1937",
+    "title": "John Saracco naturalization petition, September 27, 1937, index (FamilySearch 6YLL-SXVT)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6YLL-SXVT",
+    "covers": "an index entry dated September 27, 1937, naming Elisa as his spouse. The petition image was not opened. Used for his birthplace and for Elisa being on his petition.",
+    "kind": "record"
+  },
+  {
+    "id": "src-verdi-1922",
+    "title": "New York passenger list, SS Giuseppe Verdi from Genoa, arrived September 8, 1922, image 916 (FamilySearch JNVJ-8QQ)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:JNVJ-8QQ",
+    "covers": "the index and the image, partly read, for September 8, 1922. Elisa, age 15, last residence Pesaro, travelling with her mother Maria Della Costanza. The relative left behind is grandmother Lucia Della Costanza of Pesaro.",
+    "kind": "record"
+  },
+  {
+    "id": "src-marriage-1925-saracco",
+    "title": "New York City marriage index, August 30, 1925, Manhattan, certificate 22020 (FamilySearch 247H-G2Z)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:247H-G2Z",
+    "covers": "the index only. The certificate image was not available. August 30, 1925, Manhattan. Ages, birthplaces, and the parents named on the index.",
+    "kind": "record"
+  },
+  {
+    "id": "src-enrico-declaration-1921",
+    "title": "Enrico Mariotti declaration of intention, New York County naturalization records, 1921, certificate 265029 (FamilySearch QPR1-53GF)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QPR1-53GF",
+    "covers": "an index for 1921. Age 43, born March 21, 1878. The index spells the place Pasaro. Spouse Maria. The image was not opened.",
+    "kind": "record"
+  },
+  {
+    "id": "src-census-1930-enrico",
+    "title": "1930 U.S. census index, Manhattan, Enrico Marriotti household (FamilySearch X4K6-6R7)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:X4K6-6R7",
+    "covers": "the 1930 census index only. The surname is spelled Marriotti. Enrico is 51, in Manhattan. The same index lists Tessie, 21, and Ralph, 19. The image was not opened.",
+    "kind": "record"
+  },
+  {
+    "id": "src-census-1940-saracco",
+    "title": "1940 U.S. census index, Queens, Elisa and John Saracco (FamilySearch K7MB-LR5)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:K7MB-LR5",
+    "covers": "the 1940 census index only. Elisa and John Saracco are in Queens. The image was not opened.",
+    "kind": "record"
+  },
+  {
+    "id": "src-census-1950-saracco",
+    "title": "1950 U.S. census index, Queens Village (FamilySearch 6XTY-37LZ)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:6XTY-37LZ",
+    "covers": "the 1950 census index only. Elisa is 42, a dressmaker. John is 46, a waiter. A daughter named Gloria is in the household. The image was not opened. No birthday for a living person is taken from this index.",
+    "kind": "record"
+  },
+  {
+    "id": "src-ssdi-elisa",
+    "title": "Social Security Death Index, Elise Saracco (FamilySearch VQ3C-5J3)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:VQ3C-5J3",
+    "covers": "an index. The name is spelled Elise Saracco. Born May 31, 1907. Died August 28, 2010. Last residence Barnstable County, Massachusetts, ZIP 02543.",
+    "kind": "record"
+  },
+  {
+    "id": "src-elisa-rex-1934",
+    "title": "1934 passenger-list index, Elisa Saracco Mariotti on the Rex (FamilySearch 24JC-43C)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:24JC-43C",
+    "covers": "a 1934 index line. Elisa Saracco Mariotti, age 27, on the Rex. The image was not opened.",
+    "kind": "record"
+  },
+  {
+    "id": "src-elisa-savoia-1934",
+    "title": "1934 passenger-list index, Elisa Saracco Mariotti on the Conte di Savoia (FamilySearch 24JC-JYT)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:24JC-JYT",
+    "covers": "a 1934 index line. Elisa Saracco Mariotti, age 27, on the Conte di Savoia. The image was not opened.",
+    "kind": "record"
+  },
+  {
+    "id": "src-cattolica-1906",
+    "title": "Cattolica civil birth index, 1906, image 1818 (FamilySearch DGS 007849558, catalog koha:1133038)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQ2-W9T1-2",
+    "covers": "the 1906 birth index for Cattolica, image 1818. No Mariotti is on this index.",
+    "kind": "record"
+  },
+  {
+    "id": "src-cattolica-1907",
+    "title": "Cattolica civil birth index, 1907, image 1874 (FamilySearch DGS 007849558, catalog koha:1133038)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSQ2-W9YP-2",
+    "covers": "the 1907 birth index for Cattolica, image 1874. No Mariotti is on this index.",
+    "kind": "record"
+  },
+  {
+    "id": "src-enrico-death-1939",
+    "title": "New York City death record for an Enrico Mariotti, May 12, 1939, not opened",
+    "url": "",
+    "covers": "a death record that has not been opened. No link was supplied with the note. It lists an Enrico Mariotti who died May 12, 1939, in Queens, born May 21, 1878. It may be a different man.",
+    "kind": "record"
   }
 ]
