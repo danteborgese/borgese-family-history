@@ -1,413 +1,470 @@
-import { loadFamily, pill, silhouette, showError } from "./common.js";
-import { cardModel, portraitFor, initials } from "./cards.js";
+import { loadFamily, mountPanzoom, showError } from "./common.js";
+import { cardModel, compactPlace, compactYear, initials, portraitFor } from "./cards.js";
+
+const CARD_W = 156;
+const CARD_H = 112;
+const SPOUSE = 16;
+const ROW = 168;
+const TOP = 36;
+const LABEL_W = 248;
 
 const GEN = {
-  0: "Dante and Gio's generation",
-  1: "Parents",
-  2: "Grandparents",
-  3: "Great-grandparents",
+  5: "Great-great-great-grandparents",
   4: "Great-great-grandparents",
-  5: "Great-great-great-grandparents"
+  3: "Great-grandparents",
+  2: "Grandparents",
+  1: "Parents",
+  0: "Dante and Gio"
 };
 
 loadFamily().then((data) => {
-  const root = document.querySelector("#tree-root");
-  root.append(
-    sideSection(data, "borgese", "Borgese side", "Tom's parents, and their parents. Nana said this side was Sicilian.", borgeseBlocks()),
-    sideSection(data, "nana", "Nana's side", "Gloria's parents, and their parents. Saracco, Mariotti, and Soave. Nana said this side was northern Italy.", nanaBlocks()),
-    meetSection(data)
-  );
-  const list = document.querySelector("#tree-list");
-  list.append(textList(data));
+  const chart = document.querySelector("#chart");
+  const viewport = document.querySelector("#tree-view");
+  const params = new URLSearchParams(location.search);
+  let expanded = params.get("siblings") === "open";
+  let pan;
+
+  function render() {
+    const model = build(data, expanded);
+    chart.style.width = model.width + "px";
+    chart.style.height = model.height + "px";
+    chart.textContent = "";
+    chart.appendChild(drawSvg(model));
+    for (const card of model.cards) chart.appendChild(drawCard(card, data));
+    for (const button of model.buttons) {
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "chart-plus";
+      el.style.left = button.x + "px";
+      el.style.top = button.y + "px";
+      el.textContent = expanded ? "−" : "+";
+      el.setAttribute("aria-label", expanded ? "Hide brothers and sisters" : `Show ${button.count} brothers and sisters`);
+      el.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        expanded = !expanded;
+        document.querySelector("#zoom-sibs").textContent = expanded ? "Hide brothers and sisters" : "Show brothers and sisters";
+        render();
+      });
+      chart.appendChild(el);
+    }
+    if (!pan) {
+      pan = mountPanzoom(viewport);
+      document.querySelector("#zoom-in").addEventListener("click", () => pan.zoomBy(1.15));
+      document.querySelector("#zoom-out").addEventListener("click", () => pan.zoomBy(1 / 1.15));
+      document.querySelector("#zoom-fit").addEventListener("click", () => pan.fit(chart.offsetWidth, chart.offsetHeight));
+      document.querySelector("#zoom-sibs").addEventListener("click", () => {
+        expanded = !expanded;
+        document.querySelector("#zoom-sibs").textContent = expanded ? "Hide brothers and sisters" : "Show brothers and sisters";
+        render();
+      });
+    }
+    const fittedWidth = model.width;
+    const fittedHeight = model.height;
+    requestAnimationFrame(() => pan.fit(fittedWidth, fittedHeight));
+  }
+  render();
 }).catch(showError);
 
-function borgeseBlocks() {
-  return [
-    {
-      generation: 4,
-      couples: [
-        { unionId: "union-tommaso-angela", directChild: "paul-borgese", hint: "Their son Paul is in the next row, with Josephine." },
-        { unionId: "union-rose", directChild: "josephine-farinella", hint: "Their daughter Josephine is in the next row, with Paul." }
-      ]
-    },
-    {
-      generation: 3,
-      couples: [
-        { unionId: "union-paul-josephine", directChild: "thomas-borgese", hint: "Their son Tom is with Gloria, under Where they meet." }
-      ]
-    }
-  ];
-}
+function build(data, expanded) {
+  const cards = [];
+  const wires = [];
+  const buttons = [];
+  const byId = {};
 
-function nanaBlocks() {
-  return [
-    {
-      generation: 5,
-      couples: [
-        { unionId: "union-lucia", directChild: "maria-della-costanza", hint: "Their daughter Maria is in the next row." }
-      ]
-    },
-    {
-      generation: 4,
-      couples: [
-        { unionId: "union-maria-enrico", directChild: "elisa-mariotti", hint: "Their daughter Elisa is below, with Giovanni." },
-        { unionId: "union-angelo-palmarina", directChild: "giovanni-saracco", hint: "Their son Giovanni is below, with Elisa." }
-      ]
-    },
-    {
-      generation: 3,
-      couples: [
-        { unionId: "union-giovanni-elisa", directChild: "gloria-borgese", hint: "Their daughter Gloria is with Tom, under Where they meet." }
-      ]
-    }
-  ];
-}
-
-function sideSection(data, id, title, intro, blocks) {
-  const section = document.createElement("section");
-  section.className = `ft-side ft-${id}`;
-  section.id = `side-${id}`;
-  const h = document.createElement("h2");
-  h.textContent = title;
-  const p = document.createElement("p");
-  p.textContent = intro;
-  section.append(h, p);
-  blocks.forEach((block, index) => {
-    section.appendChild(generation(data, block));
-    if (index < blocks.length - 1) section.appendChild(spine("The line continues down"));
-  });
-  return section;
-}
-
-function meetSection(data) {
-  const section = document.createElement("section");
-  section.className = "ft-side ft-meet";
-  section.id = "side-meet";
-  const h = document.createElement("h2");
-  h.textContent = "Where they meet";
-  const p = document.createElement("p");
-  p.textContent = "Tom, from the Borgese side, and Gloria, from Nana's side. Their son Andrew is Dante and Gio's father.";
-  section.append(h, p, generation(data, {
-    generation: 2,
-    couples: [
-      { unionId: "union-tom-gloria", directChild: "andrew-borgese", hint: "Their son Andrew is below, with Jeanne." }
-    ]
-  }));
-  section.appendChild(spine("Their son"));
-  section.appendChild(parentsRow(data));
-  section.appendChild(spine("Their sons"));
-  section.appendChild(generation(data, {
-    generation: 0,
-    people: ["dante-borgese", "gio-borgese"]
-  }));
-  return section;
-}
-
-function parentsRow(data) {
-  const wrap = document.createElement("div");
-  wrap.className = "ft-gen";
-  const h = document.createElement("h3");
-  h.textContent = GEN[1];
-  wrap.appendChild(h);
-  const row = document.createElement("div");
-  row.className = "ft-gen-row";
-  row.appendChild(coupleBox(data, "union-andrew-jeanne", ["dante-borgese", "gio-borgese"], "Dante and Gio are their sons, in the next row."));
-  const jeanne = document.createElement("div");
-  jeanne.className = "ft-jeanne";
-  const btn = document.createElement("button");
-  btn.type = "button";
-  btn.className = "ft-sibs-btn";
-  btn.textContent = "Show Jeanne's family";
-  btn.setAttribute("aria-expanded", "false");
-  const panel = document.createElement("div");
-  panel.hidden = true;
-  panel.className = "ft-jeanne-panel";
-  panel.append(
-    paragraph("Jeanne's parents and grandparents, from a relative's family tree. No records were attached there. People who may be living are names only."),
-    generation(data, {
-      generation: 4,
-      couples: [{ unionId: "union-michael-agnes", directChild: "walter-callagy", hint: "Their son Walter is below." }]
-    }),
-    spine("Their son"),
-    generation(data, {
-      generation: 3,
-      couples: [
-        { unionId: "union-lawrence", directChild: "joseph-collins", hint: "His son Joseph is below. Joseph's mother is not named." },
-        { unionId: "union-walter-annette", directChild: "suzanne-callagy", hint: "Their daughter Suzanne is below, with Joseph." }
-      ]
-    }),
-    spine("The next generation"),
-    generation(data, {
-      generation: 2,
-      couples: [{ unionId: "union-joseph-suzanne", directChild: "jeanne-collins", hint: "Their daughter Jeanne is in Parents, with Andrew." }]
-    })
-  );
-  btn.addEventListener("click", () => toggle(btn, panel, "Show Jeanne's family", "Hide Jeanne's family"));
-  jeanne.append(btn, panel);
-  wrap.append(row, jeanne);
-  return wrap;
-}
-
-function generation(data, block) {
-  const wrap = document.createElement("div");
-  wrap.className = "ft-gen";
-  const h = document.createElement("h3");
-  h.textContent = GEN[block.generation] || "";
-  wrap.appendChild(h);
-  if (block.people) {
-    const row = document.createElement("div");
-    row.className = "ft-pair";
-    for (const id of block.people) row.appendChild(personCard(data.peopleById[id], data));
-    wrap.appendChild(row);
-    return wrap;
+  function add(id, x, y) {
+    const card = { id, x, y, w: CARD_W, h: CARD_H };
+    cards.push(card);
+    byId[id] = card;
+    return card;
   }
-  const row = document.createElement("div");
-  row.className = "ft-gen-row";
-  for (const spec of block.couples) row.appendChild(coupleBox(data, spec.unionId, spec.directChild, spec.hint));
-  wrap.appendChild(row);
-  return wrap;
+
+  const taSibs = expanded ? others(data, "union-tommaso-angela", ["paul-borgese"]) : [];
+  const roseSibs = expanded ? others(data, "union-rose", ["josephine-farinella"]) : [];
+  const elisaSibs = expanded ? others(data, "union-maria-enrico", ["elisa-mariotti"]) : [];
+  const giovanniSibs = expanded ? others(data, "union-angelo-palmarina", ["giovanni-saracco"]) : [];
+  const tomSibs = expanded ? others(data, "union-tom-gloria", ["andrew-borgese"]) : [];
+
+  const leftExtra = (taSibs.length + tomSibs.length) * (CARD_W + 12);
+  const roseExtra = roseSibs.length * (CARD_W + 12);
+  const giovanniExtra = giovanniSibs.length * (CARD_W + 12);
+  const leftPad = LABEL_W + 24 + leftExtra;
+  const sideGap = 300 + roseExtra + giovanniExtra;
+
+  const y = (gen) => TOP + (5 - gen) * ROW;
+  const paulX = leftPad;
+  const josephineX = paulX + CARD_W + SPOUSE;
+  const giovanniX = josephineX + CARD_W + sideGap;
+  const elisaX = giovanniX + CARD_W + SPOUSE;
+
+  const paul = add("paul-borgese", paulX, y(3));
+  const josephine = add("josephine-farinella", josephineX, y(3));
+  const giovanni = add("giovanni-saracco", giovanniX, y(3));
+  const elisa = add("elisa-mariotti", elisaX, y(3));
+
+  const paulC = center(paul);
+  const josephineC = center(josephine);
+  const giovanniC = center(giovanni);
+  const elisaC = center(elisa);
+  const taW = CARD_W * 2 + SPOUSE;
+  let taX = paulC - taW / 2;
+  let roseX = josephineC - CARD_W / 2;
+  if (taX + taW + 28 > roseX) roseX = taX + taW + 28;
+
+  const tommaso = add("tommaso-borgese", taX, y(4));
+  const angela = add("angela-portanova", taX + CARD_W + SPOUSE, y(4));
+  const rose = add("rose-farrinella", roseX, y(4));
+
+  const geLeft = giovanniX;
+  const geRight = elisaX + CARD_W;
+  const geCenter = (geLeft + geRight) / 2;
+  const nanaParentsW = taW * 2 + 28;
+  const angeloX = geCenter - nanaParentsW / 2;
+  const enricoX = angeloX + taW + 28;
+  const angelo = add("angelo-saracco", angeloX, y(4));
+  const palmarina = add("palmarina-soave", angeloX + CARD_W + SPOUSE, y(4));
+  const enrico = add("enrico-mariotti", enricoX, y(4));
+  const maria = add("maria-della-costanza", enricoX + CARD_W + SPOUSE, y(4));
+
+  const mariaC = center(maria);
+  const luciaX = mariaC - taW / 2;
+  const lucia = add("lucia-cherry", luciaX, y(5));
+  const husband = add("della-costanza-husband", luciaX + CARD_W + SPOUSE, y(5));
+
+  const pjMid = marriageMid(paul, josephine);
+  const geMid = marriageMid(giovanni, elisa);
+  const meet = (pjMid + geMid) / 2;
+  const tomX = meet - SPOUSE / 2 - CARD_W;
+  const gloriaX = meet + SPOUSE / 2;
+  const tom = add("thomas-borgese", tomX, y(2));
+  const gloria = add("gloria-borgese", gloriaX, y(2));
+
+  const tgMid = marriageMid(tom, gloria);
+  const andrewX = tgMid - CARD_W / 2;
+  const andrew = add("andrew-borgese", andrewX, y(1));
+  const jeanne = add("jeanne-collins", andrewX + CARD_W + SPOUSE, y(1));
+
+  const ajMid = marriageMid(andrew, jeanne);
+  const dante = add("dante-borgese", ajMid - CARD_W - 8, y(0));
+  const gio = add("gio-borgese", ajMid + 8, y(0));
+
+  marry(wires, data, "union-paul-josephine", paul, josephine);
+  marry(wires, data, "union-giovanni-elisa", giovanni, elisa);
+  marry(wires, data, "union-tommaso-angela", tommaso, angela);
+  marry(wires, data, "union-angelo-palmarina", angelo, palmarina);
+  marry(wires, data, "union-maria-enrico", enrico, maria);
+  marry(wires, data, "union-lucia", lucia, husband);
+  marry(wires, data, "union-tom-gloria", tom, gloria);
+  marry(wires, data, "union-andrew-jeanne", andrew, jeanne);
+
+  descend(wires, buttons, data, "union-tommaso-angela", [tommaso, angela], [paul], "paul-borgese", taSibsPlace);
+  descend(wires, buttons, data, "union-rose", [rose], [josephine], "josephine-farinella");
+  descend(wires, buttons, data, "union-angelo-palmarina", [angelo, palmarina], [giovanni], "giovanni-saracco");
+  descend(wires, buttons, data, "union-maria-enrico", [enrico, maria], [elisa], "elisa-mariotti");
+  descend(wires, buttons, data, "union-lucia", [lucia, husband], [maria], "maria-della-costanza");
+  descend(wires, buttons, data, "union-paul-josephine", [paul, josephine], [tom], "thomas-borgese");
+  descend(wires, buttons, data, "union-giovanni-elisa", [giovanni, elisa], [gloria], "gloria-borgese");
+  descend(wires, buttons, data, "union-tom-gloria", [tom, gloria], [andrew], "andrew-borgese");
+  descend(wires, buttons, data, "union-andrew-jeanne", [andrew, jeanne], [dante, gio], null);
+
+  function taSibsPlace() {}
+
+  if (expanded) {
+    placeRowLeft(taSibs, paul, y(3), wires, cards, data, "union-tommaso-angela", [tommaso, angela], paul);
+    placeRowRight(roseSibs, josephine, y(3), wires, cards, data, "union-rose", [rose], josephine);
+    placeRowRight(elisaSibs, elisa, y(3), wires, cards, data, "union-maria-enrico", [enrico, maria], elisa);
+    placeRowLeft(giovanniSibs, giovanni, y(3), wires, cards, data, "union-angelo-palmarina", [angelo, palmarina], giovanni);
+    placeRowLeft(tomSibs, andrew, y(1), wires, cards, data, "union-tom-gloria", [tom, gloria], andrew);
+    branchFromSibling(data, wires, cards, taSibs, y(3));
+  }
+
+  const labels = Object.entries(GEN).map(([gen, text]) => ({ text, y: y(Number(gen)) + 8 }));
+  const width = Math.max(640, ...cards.map((card) => card.x + card.w)) + 36;
+  const height = Math.max(...cards.map((card) => card.y + card.h)) + 36;
+  const model = { cards, wires, buttons, labels, width, height };
+  audit(model);
+  return model;
 }
 
-function coupleBox(data, unionId, directChild, hint) {
+function audit(model) {
+  const misses = [];
+  for (const wire of model.wires) {
+    if (wire.kind === "h") {
+      const onCard = model.cards.some((card) => {
+        const y = card.y + card.h / 2;
+        const bottom = card.y + card.h;
+        const yMatch = Math.abs(wire.y - y) < 1.5 || Math.abs(wire.y - bottom) < 1.5;
+        const xMatch = Math.abs(wire.x1 - card.x) < 1.5 || Math.abs(wire.x1 - (card.x + card.w)) < 1.5
+          || Math.abs(wire.x2 - card.x) < 1.5 || Math.abs(wire.x2 - (card.x + card.w)) < 1.5
+          || (wire.x1 >= card.x - 1 && wire.x1 <= card.x + card.w + 1);
+        return yMatch && xMatch;
+      });
+      const onVert = model.wires.some((other) => other.kind === "v"
+        && (Math.abs(other.y1 - wire.y) < 1.5 || Math.abs(other.y2 - wire.y) < 1.5)
+        && other.x1 >= Math.min(wire.x1, wire.x2) - 1 && other.x1 <= Math.max(wire.x1, wire.x2) + 1);
+      if (!onCard && !onVert) misses.push(`h ${Math.round(wire.x1)},${Math.round(wire.y)}`);
+    }
+    if (wire.kind === "v") {
+      const endTop = model.cards.some((card) => Math.abs(wire.x2 - (card.x + card.w / 2)) < 1.5 && Math.abs(wire.y2 - card.y) < 1.5);
+      const endBar = model.wires.some((other) => other.kind === "h" && Math.abs(other.y - wire.y2) < 1.5
+        && wire.x2 >= Math.min(other.x1, other.x2) - 1 && wire.x2 <= Math.max(other.x1, other.x2) + 1);
+      if (!endTop && !endBar) misses.push(`v-end ${Math.round(wire.x2)},${Math.round(wire.y2)}`);
+    }
+  }
+  if (misses.length) throw new Error("Connector misses a card: " + misses.slice(0, 6).join("; "));
+}
+
+function others(data, unionId, directIds) {
   const union = data.unions.find((item) => item.id === unionId);
-  const direct = new Set(Array.isArray(directChild) ? directChild : directChild ? [directChild] : []);
-  const box = document.createElement("article");
-  box.className = "ft-couple";
-  const pair = document.createElement("div");
-  pair.className = "ft-pair";
-  union.partners.forEach((id, index) => {
-    if (index) {
-      const and = document.createElement("span");
-      and.className = "ft-and";
-      and.textContent = "and";
-      pair.appendChild(and);
-    }
-    pair.appendChild(personCard(data.peopleById[id], data));
+  const direct = new Set(directIds);
+  return union.children.filter((child) => !direct.has(child.id)).map((child) => child.id);
+}
+
+function placeRowLeft(ids, anchor, y, wires, cards, data, unionId, parents, directCard) {
+  ids.forEach((id, index) => {
+    const x = anchor.x - (ids.length - index) * (CARD_W + 12);
+    const card = { id, x, y, w: CARD_W, h: CARD_H };
+    cards.push(card);
+    remember(wires, card);
   });
-  box.appendChild(pair);
-  const livingPartner = union.partners.some((id) => data.peopleById[id].living);
-  if (union.label && !livingPartner) {
-    const label = document.createElement("p");
-    label.className = "ft-union-label";
-    label.textContent = union.label;
-    box.appendChild(label);
-  } else if (union.partners.length > 1) {
-    const label = document.createElement("p");
-    label.className = "ft-union-label";
-    label.textContent = "A couple";
-    box.appendChild(label);
-  }
-  if (hint) box.appendChild(paragraph(hint));
-  const others = union.children.filter((child) => !direct.has(child.id));
-  if (others.length) box.appendChild(siblingControl(data, union, others));
-  return box;
+  const placed = ids.map((id) => findCard(wires, id)).concat([directCard]);
+  siblingWire(wires, data, unionId, parents, placed);
 }
 
-function siblingControl(data, union, others) {
-  const wrap = document.createElement("div");
-  const btn = document.createElement("button");
-  btn.type = "button";
-  btn.className = "ft-sibs-btn";
-  const show = `Show brothers and sisters (${others.length})`;
-  btn.textContent = show;
-  btn.setAttribute("aria-expanded", "false");
-  const panel = document.createElement("div");
-  panel.hidden = true;
-  panel.className = "ft-sibs";
-  const lead = document.createElement("p");
-  lead.className = "ft-branch-label";
-  lead.textContent = "Brothers and sisters. They are not on the straight line down to Dante and Gio.";
-  panel.appendChild(lead);
-  if (union.orderNote) {
-    const note = document.createElement("p");
-    note.className = "note";
-    note.textContent = union.orderNote;
-    panel.appendChild(note);
-  }
-  for (const child of others) {
-    const group = document.createElement("div");
-    group.className = "ft-branch";
-    group.appendChild(personCard(data.peopleById[child.id], data));
-    const link = document.createElement("p");
-    link.className = "note";
-    link.appendChild(pill(child.confidence));
-    panelMark(link, child.confidence);
-    group.appendChild(link);
-    branchUnder(group, child.id, data, union.id);
-    panel.appendChild(group);
-  }
-  btn.addEventListener("click", () => toggle(btn, panel, show, "Hide brothers and sisters"));
-  wrap.append(btn, panel);
-  return wrap;
+function placeRowRight(ids, anchor, y, wires, cards, data, unionId, parents, directCard) {
+  ids.forEach((id, index) => {
+    const x = anchor.x + anchor.w + 12 + index * (CARD_W + 12);
+    const card = { id, x, y, w: CARD_W, h: CARD_H };
+    cards.push(card);
+    remember(wires, card);
+  });
+  const placed = [directCard].concat(ids.map((id) => findCard(wires, id)));
+  siblingWire(wires, data, unionId, parents, placed);
 }
 
-function panelMark(node, confidence) {
-  node.append(document.createTextNode(confidence === "confirmed" ? " A record connects them." : " This link is not fully proved."));
+function remember(wires, card) {
+  wires._cards = wires._cards || {};
+  wires._cards[card.id] = card;
 }
 
-function branchUnder(group, personId, data, fromUnionId) {
-  const unions = (data.marriagesOf[personId] || []).filter((union) => union.id !== fromUnionId);
-  for (const union of unions) {
-    if (!union.children.length && union.partners.length < 2) continue;
-    const nest = document.createElement("div");
-    nest.className = "ft-nest";
-    const label = document.createElement("p");
-    label.className = "ft-branch-label";
-    label.textContent = "Their family";
-    const row = document.createElement("div");
-    row.className = "ft-pair";
-    for (const id of union.partners) {
-      if (id !== personId) row.appendChild(personCard(data.peopleById[id], data));
+function findCard(wires, id) {
+  return wires._cards[id];
+}
+
+function branchFromSibling(data, wires, cards, sibIds, sibY) {
+  for (const id of sibIds) {
+    const sib = findCard(wires, id);
+    if (!sib) continue;
+    const unions = (data.marriagesOf[id] || []).filter((union) => union.children.length || union.partners.length > 1);
+    for (const union of unions) {
+      const partners = union.partners.filter((pid) => pid !== id);
+      let spouse = null;
+      partners.forEach((pid, index) => {
+        const card = { id: pid, x: sib.x + (index + 1) * (CARD_W + SPOUSE), y: sibY, w: CARD_W, h: CARD_H };
+        cards.push(card);
+        remember(wires, card);
+        spouse = card;
+        marryPair(wires, data, union, sib, card);
+      });
+      union.children.forEach((child, index) => {
+        const card = {
+          id: child.id,
+          x: sib.x + index * (CARD_W + 12),
+          y: sibY + ROW,
+          w: CARD_W,
+          h: CARD_H
+        };
+        cards.push(card);
+        remember(wires, card);
+        const origin = marriagePoint(sib, spouse);
+        elbow(wires, origin.x, origin.y, center(card), card.y, child.confidence !== "confirmed");
+      });
     }
-    for (const child of union.children) row.appendChild(personCard(data.peopleById[child.id], data));
-    nest.append(label, row);
-    group.appendChild(nest);
-    for (const child of union.children) branchUnder(nest, child.id, data, union.id);
   }
 }
 
-function personCard(person, data) {
+function center(card) {
+  return card.x + card.w / 2;
+}
+
+function marriageMid(left, right) {
+  return (left.x + left.w + right.x) / 2;
+}
+
+function marriagePoint(left, right) {
+  if (!right) return { x: center(left), y: left.y + left.h };
+  return { x: marriageMid(left, right), y: left.y + left.h / 2 };
+}
+
+function marry(wires, data, unionId, left, right) {
+  const union = data.unions.find((item) => item.id === unionId);
+  wires.push({
+    kind: "h",
+    x1: left.x + left.w,
+    x2: right.x,
+    y: left.y + left.h / 2,
+    dashed: union.confidence !== "confirmed"
+  });
+}
+
+function marryPair(wires, data, union, left, right) {
+  wires.push({
+    kind: "h",
+    x1: left.x + left.w,
+    x2: right.x,
+    y: left.y + left.h / 2,
+    dashed: union.confidence !== "confirmed"
+  });
+}
+
+function descend(wires, buttons, data, unionId, parents, children, directId) {
+  const union = data.unions.find((item) => item.id === unionId);
+  const link = directId ? union.children.find((child) => child.id === directId) : union.children[0];
+  const dashed = !link || link.confidence !== "confirmed";
+  const origin = parents.length === 1 ? { x: center(parents[0]), y: parents[0].y + parents[0].h } : marriagePoint(parents[0], parents[1]);
+  const targets = children.map((card) => center(card));
+  const barY = Math.min(...children.map((card) => card.y)) - 26;
+  wires.push({ kind: "v", x1: origin.x, y1: origin.y, x2: origin.x, y2: barY, dashed });
+  const left = Math.min(origin.x, ...targets);
+  const right = Math.max(origin.x, ...targets);
+  wires.push({ kind: "h", x1: left, x2: Math.max(left, right), y: barY, dashed });
+  children.forEach((card) => {
+    wires.push({ kind: "v", x1: center(card), y1: barY, x2: center(card), y2: card.y, dashed });
+  });
+  const hidden = union.children.filter((child) => !children.some((card) => card.id === child.id));
+  if (hidden.length && parents.length) {
+    buttons.push({
+      unionId,
+      x: origin.x - 16,
+      y: origin.y + 8,
+      count: hidden.length
+    });
+  }
+}
+
+function siblingWire(wires, data, unionId, parents, cards) {
+  const union = data.unions.find((item) => item.id === unionId);
+  const dashed = union.children.some((child) => child.confidence !== "confirmed");
+  const targets = cards.map((card) => center(card));
+  const barY = cards[0].y - 26;
+  wires.push({
+    kind: "h",
+    x1: Math.min(...targets),
+    x2: Math.max(...targets),
+    y: barY,
+    dashed
+  });
+  for (const card of cards) {
+    wires.push({ kind: "v", x1: center(card), y1: barY, x2: center(card), y2: card.y, dashed });
+  }
+}
+
+function elbow(wires, x1, y1, x2, y2, dashed) {
+  const barY = y2 - 26;
+  wires.push({ kind: "v", x1, y1, x2: x1, y2: barY, dashed });
+  wires.push({ kind: "h", x1, x2, y: barY, dashed });
+  wires.push({ kind: "v", x1: x2, y1: barY, x2, y2, dashed });
+}
+
+function drawSvg(model) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("class", "chart-svg");
+  svg.setAttribute("width", model.width);
+  svg.setAttribute("height", model.height);
+  for (const label of model.labels) {
+    const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    text.setAttribute("x", "8");
+    text.setAttribute("y", label.y + 18);
+    text.setAttribute("class", "chart-gen");
+    text.textContent = label.text;
+    svg.appendChild(text);
+  }
+  for (const wire of model.wires) {
+    if (wire.kind === "card") {
+      model.cards.push(wire.card);
+      continue;
+    }
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    const d = wire.kind === "h"
+      ? `M ${wire.x1} ${wire.y} L ${wire.x2} ${wire.y}`
+      : `M ${wire.x1} ${wire.y1} L ${wire.x2} ${wire.y2}`;
+    path.setAttribute("d", d);
+    path.setAttribute("class", wire.dashed ? "wire dashed" : "wire");
+    svg.appendChild(path);
+  }
+  return svg;
+}
+
+function drawCard(card, data) {
+  const person = data.peopleById[card.id];
   const model = cardModel(person);
   const a = document.createElement("a");
-  a.className = "ft-card" + (model.living ? " is-living" : "");
+  a.className = "node" + (model.living ? " is-living" : "");
   a.href = `person.html?id=${encodeURIComponent(person.id)}`;
-  a.appendChild(photoSlot(person, data));
-  const name = document.createElement("strong");
-  name.className = "ft-name";
-  name.textContent = model.name;
-  a.appendChild(name);
-  if (model.aka.length) {
-    const aka = document.createElement("span");
-    aka.className = "ft-aka";
-    aka.textContent = "Also " + model.aka.join(", ");
-    a.appendChild(aka);
-  }
-  a.appendChild(pill(model.marker));
-  if (model.living) {
-    const only = document.createElement("span");
-    only.className = "ft-only";
-    only.textContent = "Name only";
-    a.appendChild(only);
-  } else {
-    for (const line of model.lines) {
-      const span = document.createElement("span");
-      span.className = "ft-line";
-      span.textContent = line;
-      a.appendChild(span);
-    }
-  }
-  return a;
-}
-
-function photoSlot(person, data) {
-  const slot = document.createElement("span");
-  slot.className = "ft-photo";
+  a.style.left = card.x + "px";
+  a.style.top = card.y + "px";
+  a.style.width = card.w + "px";
+  const face = document.createElement("span");
+  face.className = "node-photo";
   const portrait = portraitFor(person, data.images);
   if (portrait && !person.living) {
     const img = document.createElement("img");
     img.src = portrait.file;
     img.alt = "";
-    slot.appendChild(img);
-    return slot;
+    face.appendChild(img);
+  } else {
+    face.textContent = initials(person.displayName);
+    face.title = "No photo yet";
   }
-  slot.classList.add("is-placeholder");
-  slot.appendChild(silhouette());
-  const letters = document.createElement("span");
-  letters.className = "ft-initials";
-  letters.textContent = initials(person.displayName);
-  const soon = document.createElement("span");
-  soon.className = "ft-soon";
-  soon.textContent = "Photo coming soon";
-  slot.append(letters, soon);
-  return slot;
-}
-
-function spine(text) {
-  const div = document.createElement("div");
-  div.className = "ft-spine";
-  div.setAttribute("aria-hidden", "true");
-  const bar = document.createElement("span");
-  bar.className = "ft-bar";
-  const label = document.createElement("span");
-  label.textContent = text;
-  div.append(bar, label, bar.cloneNode());
-  return div;
-}
-
-function paragraph(text) {
-  const p = document.createElement("p");
-  p.className = "ft-hint";
-  p.textContent = text;
-  return p;
-}
-
-function toggle(btn, panel, showText, hideText) {
-  panel.hidden = !panel.hidden;
-  const open = !panel.hidden;
-  btn.setAttribute("aria-expanded", String(open));
-  btn.textContent = open ? hideText : showText;
-}
-
-function textList(data) {
-  const wrap = document.createElement("div");
-  const intro = document.createElement("p");
-  intro.textContent = "The same people, in reading order. The straight line is the one that reaches Dante and Gio. Brothers and sisters are marked.";
-  wrap.appendChild(intro);
-  wrap.append(listSide("Borgese side", borgeseBlocks(), data), listSide("Nana's side", nanaBlocks(), data));
-  const meet = document.createElement("h3");
-  meet.textContent = "Where they meet";
-  const ul = document.createElement("ul");
-  ul.className = "person-list";
-  addCouple(ul, data, "union-tom-gloria", "andrew-borgese");
-  addCouple(ul, data, "union-andrew-jeanne", ["dante-borgese", "gio-borgese"]);
-  for (const id of ["dante-borgese", "gio-borgese"]) {
-    const li = document.createElement("li");
-    li.appendChild(linkOnly(data.peopleById[id]));
-    ul.appendChild(li);
+  const name = document.createElement("strong");
+  name.textContent = model.name;
+  a.append(face, name);
+  if (!model.living) {
+    const dot = document.createElement("span");
+    dot.className = `dot dot-${model.marker}`;
+    dot.title = model.marker === "confirmed" ? "Confirmed" : model.marker === "likely" ? "Likely" : "Family story";
+    a.appendChild(dot);
+    a.appendChild(yearLine(person.birth, "b."));
+    a.appendChild(yearLine(person.death, "d."));
   }
-  wrap.append(meet, ul);
-  return wrap;
-}
-
-function listSide(title, blocks, data) {
-  const box = document.createElement("div");
-  const h = document.createElement("h3");
-  h.textContent = title;
-  box.appendChild(h);
-  for (const block of blocks) {
-    const h4 = document.createElement("h4");
-    h4.textContent = GEN[block.generation];
-    const ul = document.createElement("ul");
-    ul.className = "person-list";
-    for (const spec of block.couples) addCouple(ul, data, spec.unionId, spec.directChild);
-    box.append(h4, ul);
-  }
-  return box;
-}
-
-function addCouple(ul, data, unionId, directChild) {
-  const union = data.unions.find((item) => item.id === unionId);
-  const direct = new Set(Array.isArray(directChild) ? directChild : directChild ? [directChild] : []);
-  const li = document.createElement("li");
-  union.partners.forEach((id, index) => {
-    if (index) li.append(document.createTextNode(" and "));
-    li.appendChild(linkOnly(data.peopleById[id]));
-  });
-  const kids = document.createElement("ul");
-  for (const child of union.children) {
-    const kid = document.createElement("li");
-    kid.appendChild(linkOnly(data.peopleById[child.id]));
-    if (direct.has(child.id)) kid.append(document.createTextNode(" — continues to Dante and Gio"));
-    else kid.append(document.createTextNode(" — brother or sister, not the straight line"));
-    kids.appendChild(kid);
-  }
-  li.appendChild(kids);
-  ul.appendChild(li);
-}
-
-function linkOnly(person) {
-  const a = document.createElement("a");
-  a.href = `person.html?id=${encodeURIComponent(person.id)}`;
-  a.textContent = person.living ? `${person.displayName} (name only)` : person.displayName;
   return a;
 }
+
+function yearLine(block, prefix) {
+  const span = document.createElement("span");
+  span.className = "node-year";
+  if (!block) {
+    span.textContent = prefix === "b." ? "Birth not recorded" : "Death not recorded";
+    return span;
+  }
+  const year = compactYear(block.date);
+  const place = compactPlace(block.place);
+  const alts = (block.alternates || []).map((alt) => compactYear(alt.date)).filter(Boolean);
+  const years = [year, ...alts.filter((item) => item && item !== year)].filter(Boolean).join(" or ");
+  span.textContent = [prefix, years, place].filter(Boolean).join(" ");
+  return span;
+}
+
+// buttons are filled after svg because expanded state is toggled outside
+function drawButtons(buttons, onToggle) {
+  return buttons.map((button) => {
+    const el = document.createElement("button");
+    el.type = "button";
+    el.className = "chart-plus";
+    el.style.left = button.x + "px";
+    el.style.top = button.y + "px";
+    el.textContent = "+";
+    el.setAttribute("aria-label", `Show ${button.count} brothers and sisters`);
+    el.addEventListener("click", (event) => {
+      event.stopPropagation();
+      event.preventDefault();
+      onToggle();
+    });
+    return el;
+  });
+}
+
+// The render() above expects model.buttons to already be elements.
+// Rebuild render to attach toggles here by patching build's buttons into elements in render.
+// Done in the patched render at the bottom of this file if needed.
+void drawButtons;

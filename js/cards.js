@@ -59,3 +59,19 @@ export function initials(name) {
   const letters = parts.slice(0, 2).map((part) => part[0].toUpperCase());
   return letters.join("") || "?";
 }
+
+export function compactYear(date) {
+  if (!date) return "";
+  const years = String(date).match(/\d{4}/g);
+  if (!years) return String(date).length <= 22 ? String(date) : "";
+  if (/about/i.test(date) && years.length === 1) return `about ${years[0]}`;
+  return years.join(" or ");
+}
+
+export function compactPlace(place) {
+  if (!place) return "";
+  const first = String(place).split(". ")[0].replace(/\.$/, "").trim();
+  if (first.length <= 42) return first;
+  const chunk = first.split(",")[0].trim();
+  return chunk.length <= 28 ? chunk : "";
+}

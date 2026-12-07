@@ -22,24 +22,26 @@
     </nav>
   </header>
   <main id="content">
-    <div class="wrap ft-page">
+    <div class="wide ft-page">
       <p class="eyebrow">Family tree</p>
       <h1>How we are connected</h1>
-      <p class="lede">Older people are above. A box around two names means they are a couple. The line goes down to their child. The names are counted from Dante and Gio.</p>
+      <p class="lede">Dad's family. Borgese on the left, Nana's line on the right. They meet at Tom and Gloria.</p>
       <div class="legend">
         <span class="pill pill-confirmed">Confirmed</span>
         <span class="pill pill-likely">Likely</span>
         <span class="pill pill-family-story">Family story</span>
-        <span class="pill pill-living">Living — name only</span>
+        <span class="key-item"><span class="avatar-key">AB</span> Letters in the circle mean no photo yet.</span>
       </div>
-      <nav class="ft-jumps" aria-label="Parts of the tree">
-        <a href="#side-borgese">Borgese side</a>
-        <a href="#side-nana">Nana's side</a>
-        <a href="#side-meet">Where they meet</a>
-      </nav>
-      <div class="ft-sides" id="tree-root"></div>
-      <h2>Read it as a list</h2>
-      <div id="tree-list" class="person-list"></div>
+      <div class="toolbar">
+        <button type="button" id="zoom-in">+</button>
+        <button type="button" id="zoom-out">−</button>
+        <button type="button" id="zoom-fit">Fit</button>
+        <button type="button" id="zoom-sibs">Show brothers and sisters</button>
+      </div>
+      <p class="hint">Drag to move. Pinch, or use + and −, to zoom. A dashed line is not fully proved. + on a couple opens brothers and sisters.</p>
+      <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move. Pinch to zoom.">
+        <div class="pan-content" id="chart"></div>
+      </div>
     </div>
   </main>
   <footer class="site-footer">A family link, hidden from search engines. No tracking.</footer>
