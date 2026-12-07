@@ -22,35 +22,26 @@
     </nav>
   </header>
   <main id="content">
-    <div class="wide">
-      <p class="eyebrow">Classic tree</p>
-      <h1>The whole family</h1>
-      <p class="lede">Older people are toward the top. Children are below them. A solid line is a record. A dashed line is likely, or it is a family story. Tap any card.</p>
-      <div class="legend" aria-hidden="true">
+    <div class="wide ft-page">
+      <p class="eyebrow">Family tree</p>
+      <h1>How we are connected</h1>
+      <p class="lede">Dad's family. Borgese on the left, Nana's line on the right. They meet at Tom and Gloria.</p>
+      <div class="legend">
         <span class="pill pill-confirmed">Confirmed</span>
         <span class="pill pill-likely">Likely</span>
         <span class="pill pill-family-story">Family story</span>
-        <span class="pill pill-living">Living — name only</span>
+        <span class="key-item"><span class="avatar-key">AB</span> Letters in the circle mean no photo yet.</span>
       </div>
       <div class="toolbar">
-        <label>Jump to <select id="jump" aria-label="Jump to a person"></select></label>
-        <button type="button" id="zoom-in">Bigger</button>
-        <button type="button" id="zoom-out">Smaller</button>
-        <button type="button" id="zoom-fit">See everyone</button>
-        <button type="button" id="zoom-read">Reading size</button>
+        <button type="button" id="zoom-in">+</button>
+        <button type="button" id="zoom-out">−</button>
+        <button type="button" id="zoom-fit">Fit</button>
+        <button type="button" id="zoom-sibs">Show brothers and sisters</button>
       </div>
-      <p class="hint">Drag to move. Pinch, or use the buttons, to zoom. On a phone, start at reading size if the type feels small.</p>
-      <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move.">
-        <div class="pan-content"></div>
+      <p class="hint">Drag to move. Pinch, or use + and −, to zoom. A dashed line is not fully proved. + on a couple opens brothers and sisters.</p>
+      <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move. Pinch to zoom.">
+        <div class="pan-content" id="chart"></div>
       </div>
-      <h2>About the order</h2>
-      <ul class="order-notes" id="order-notes"></ul>
-      <h2>Named, but not on a branch yet</h2>
-      <p class="quiet">We know these names. We do not know which parent to draw the line to. Living people are names only.</p>
-      <div class="card-grid" id="unplaced"></div>
-      <h2>The same tree as a list</h2>
-      <p class="quiet">Use this if the chart is hard to see or to move.</p>
-      <div id="tree-list" class="person-list"></div>
     </div>
   </main>
   <footer class="site-footer">A family link, hidden from search engines. No tracking.</footer>

@@ -387,6 +387,50 @@ export function mountPanzoom(viewport) {
       state.y = Math.max(12, (rect.height - usedH) / 2);
       apply();
     },
+    fitToContent(padding = 16) {
+      const content = viewport.querySelector(".pan-content");
+      state.scale = 1;
+      state.x = 0;
+      state.y = 0;
+      apply();
+      let minX = Infinity;
+      let minY = Infinity;
+      let maxX = -Infinity;
+      let maxY = -Infinity;
+      const add = (x, y) => {
+        if (!Number.isFinite(x) || !Number.isFinite(y)) return;
+        minX = Math.min(minX, x);
+        minY = Math.min(minY, y);
+        maxX = Math.max(maxX, x);
+        maxY = Math.max(maxY, y);
+      };
+      const addBox = (x, y, w, h) => {
+        add(x, y);
+        add(x + w, y + h);
+      };
+      for (const el of content.querySelectorAll(".node, .chart-plus")) {
+        addBox(el.offsetLeft, el.offsetTop, el.offsetWidth, el.offsetHeight);
+      }
+      const svg = content.querySelector("svg");
+      if (svg) {
+        for (const el of svg.querySelectorAll("path, text, line, polyline, rect, circle")) {
+          if (typeof el.getBBox !== "function") continue;
+          const box = el.getBBox();
+          addBox(box.x, box.y, box.width, box.height);
+        }
+      }
+      if (!Number.isFinite(minX) || !Number.isFinite(minY)) return null;
+      const availW = Math.max(1, viewport.clientWidth - padding * 2);
+      const availH = Math.max(1, viewport.clientHeight - padding * 2);
+      const contentW = Math.max(1, maxX - minX);
+      const contentH = Math.max(1, maxY - minY);
+      const scale = Math.min(availW / contentW, availH / contentH);
+      state.scale = scale;
+      state.x = (viewport.clientWidth - contentW * scale) / 2 - minX * scale;
+      state.y = (viewport.clientHeight - contentH * scale) / 2 - minY * scale;
+      apply();
+      return { scale, contentW, contentH, minX, minY, maxX, maxY };
+    },
     focusPoint(px, py, scale, viewY) {
       const rect = viewport.getBoundingClientRect();
       state.scale = scale;

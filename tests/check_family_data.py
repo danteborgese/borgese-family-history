@@ -6,6 +6,7 @@ confidence label. Record files that the data points to must exist.
 """
 
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -100,10 +101,22 @@ def main():
                 errors.append(f"{where} has no quote")
             need_sources(where, story.get("sourceIds"))
 
+    elisa = next((person for person in people if person["id"] == "elisa-mariotti"), None)
+    if not elisa or "Noni" not in (elisa.get("alsoKnownAs") or []):
+        errors.append("elisa-mariotti is missing the family name Noni")
+    else:
+        cited = any("src-dante-dec6" in (fact.get("sourceIds") or []) for fact in elisa.get("facts") or [])
+        if not cited:
+            errors.append("Noni needs the December 6, 2026 source on Elisa")
+
     for image in images:
         path = ROOT / image["file"]
         if not path.exists():
             errors.append(f"missing image file {image['file']}")
+        if image.get("kind") == "portrait" and not image.get("personId"):
+            errors.append(f"portrait {image['id']} needs personId")
+        if image.get("personId") and image["personId"] not in {person["id"] for person in people}:
+            errors.append(f"image {image['id']} personId {image['personId']} is not a person")
         if image.get("sourceId") not in source_ids:
             errors.append(f"image {image['id']} missing source")
         for key in ("title", "date", "caption", "alt"):
@@ -147,11 +160,45 @@ def main():
             if pid not in people_ids:
                 errors.append(f"{item['id']} missing person {pid}")
 
+    errors.extend(living_cards_have_no_dates())
+
     if errors:
         print("\n".join(errors))
         return 1
     print(f"OK: {len(people)} people, {len(unions)} unions, {len(images)} images, {len(timeline)} timeline entries")
     return 0
+
+
+def living_cards_have_no_dates():
+    """The tree card text for a living person must not include a date or a place line."""
+    script = r"""
+import { readFileSync } from "node:fs";
+import { cardPlain } from "./js/cards.js";
+const people = JSON.parse(readFileSync("data/people.json", "utf8"));
+const bad = [];
+for (const person of people) {
+  if (!person.living) continue;
+  const text = cardPlain(person);
+  if (/\b(18|19|20)\d{2}\b/.test(text) || /\b(born|died|street|avenue|place)\b/i.test(text)) {
+    bad.push(person.id + ": " + text.replaceAll("\n", " | "));
+  }
+}
+if (bad.length) {
+  console.error(bad.join("\n"));
+  process.exit(1);
+}
+console.log("living cards have no dates");
+"""
+    result = subprocess.run(
+        ["node", "--input-type=module", "-e", script],
+        cwd=ROOT,
+        text=True,
+        capture_output=True,
+    )
+    if result.returncode != 0:
+        detail = (result.stdout + result.stderr).strip() or "card text check failed"
+        return [detail]
+    return []
 
 
 if __name__ == "__main__":
