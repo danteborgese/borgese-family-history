@@ -709,7 +709,7 @@
           "generation": 2,
           "part": "death",
           "confidence": "confirmed",
-          "sourceIds": ["src-numident-tom", "src-numident-tom-sorted", "src-aps-obit"],
+          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom", "src-numident-tom-sorted", "src-aps-obit"],
           "blurb": "Howard Beach, Queens, New York, in the Social Security file and in an obituary list."
         },
         {
@@ -719,8 +719,8 @@
           "label": "Two death dates and two places",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
-          "blurb": "June 8, 2005, in Social Security and in the physiology society's obituary list, with Howard Beach, New York."
+          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
+          "blurb": "Howard Beach remains the place in the Social Security file."
         }
       ]
     },
@@ -757,7 +757,7 @@
           "generation": 2,
           "part": "death",
           "confidence": "confirmed",
-          "sourceIds": ["src-numident-tom", "src-numident-tom-sorted", "src-aps-obit"],
+          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom", "src-numident-tom-sorted", "src-aps-obit"],
           "blurb": "A Find a Grave search listing places him at Woods Hole, Massachusetts."
         },
         {
@@ -776,8 +776,8 @@
           "label": "Two death dates and two places",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
-          "blurb": "Woods Hole, Massachusetts, on a Find a Grave search listing that was not opened."
+          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
+          "blurb": "The paper says he died of leukemia, of New York City and Woods Hole."
         }
       ]
     },
@@ -794,8 +794,8 @@
           "personId": "elisa-mariotti",
           "generation": 3,
           "part": "death",
-          "confidence": "likely",
-          "sourceIds": ["src-ssdi-elisa"],
+          "confidence": "confirmed",
+          "sourceIds": ["src-falmouth-elisa-2010", "src-ssdi-elisa"],
           "blurb": "last residence in the Social Security Death Index: Barnstable County, Massachusetts, ZIP 02543. The index spells the name Elise Saracco."
         }
       ]

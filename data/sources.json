@@ -122,7 +122,21 @@
     "id": "src-falmouth-elisa",
     "title": "Falmouth Enterprise obituary index, S, 1960 to 2015",
     "url": "http://nebula.wsimg.com/3a953524f1569810c36b83fa51910556?AccessKeyId=D108CF5D0C00A5ABB8A8&alloworigin=1&disposition=0",
-    "covers": "one index line: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. The obituary text has not been read.",
+    "covers": "one index line: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. The article was read later. August 31 is the day the paper was published.",
+    "kind": "record"
+  },
+  {
+    "id": "src-falmouth-tom-2005",
+    "title": "Falmouth Enterprise, June 10, 2005, page 2, obituary of Thomas A. Borgese",
+    "url": "https://falmouth.historyarchives.online/viewer?i=f&d=01011896-12312026&k=borgese%20thomas&m=between&ord=k1&fn=the_falmouth_enterprise_usa_massachusetts_falmouth_20050610_english_2&df=1&dt=10&cid=3174",
+    "covers": "his death on June 8, 2005, of leukemia, of New York City and Woods Hole; his parents, spelled Paulo and Josephine Borgese; his schools and teaching; and his years at the Marine Biological Laboratory. June 10 is the day the paper was published.",
+    "kind": "record"
+  },
+  {
+    "id": "src-falmouth-elisa-2010",
+    "title": "Falmouth Enterprise, August 31, 2010, page 2, obituary of Elisa (Mariotti) Saracco",
+    "url": "https://falmouth.historyarchives.online/viewer?i=f&d=01011896-12312026&k=saracco%20elisa&m=between&ord=k1&fn=the_falmouth_enterprise_usa_massachusetts_falmouth_20100831_english_2&df=1&dt=6&cid=3174",
+    "covers": "her death on August 28, 2010, at Heritage at Falmouth, at age 103; her birth in Pesaro; her work as a dressmaker; the 1965 blackout story she told; and that her husband John Saracco died in 1969. August 31 is the day the paper was published.",
     "kind": "record"
   },
   {

@@ -410,18 +410,20 @@
     },
     "death": {
       "date": "August 28, 2010",
-      "place": "last residence in the Social Security Death Index: Barnstable County, Massachusetts, ZIP 02543. The index spells the name Elise Saracco.",
-      "confidence": "likely",
+      "place": "Heritage at Falmouth, in the Falmouth Enterprise obituary. Last residence in the Social Security Death Index: Barnstable County, Massachusetts, ZIP 02543. The index spells the name Elise Saracco.",
+      "confidence": "confirmed",
       "sourceIds": [
+        "src-falmouth-elisa-2010",
         "src-ssdi-elisa"
       ],
-      "note": "The Social Security Death Index is an index, not a death certificate we read. It gives the same birthday as her petition. The Falmouth Enterprise obituary index gives a different day. Both stay. August 31 is probably the day the paper came out, not a second death. The obituary itself has not been read.",
+      "note": "The Falmouth Enterprise obituary, published August 31, 2010, on page 2, says she died on August 28, 2010, at Heritage at Falmouth, at the age of 103. The Social Security Death Index says the same day, under the spelling Elise Saracco. August 31 is the day the paper came out, not a second death.",
       "alternates": [
         {
           "date": "August 31, 2010",
-          "detail": "The Falmouth Enterprise obituary index: Saracco, Elisa, (maiden) Mariotti, August 31, 2010, page 2. This line was already on the site. The article has not been read.",
-          "confidence": "likely",
+          "detail": "This is the date printed on the Falmouth Enterprise, page 2. It is the day the obituary was published. The obituary says she died on August 28, 2010. The index line that was already on this site used August 31.",
+          "confidence": "confirmed",
           "sourceIds": [
+            "src-falmouth-elisa-2010",
             "src-falmouth-elisa"
           ]
         }
@@ -536,6 +538,76 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-video"
+        ]
+      },
+      {
+        "label": "Falmouth Enterprise obituary",
+        "value": "The Falmouth Enterprise of August 31, 2010, page 2, says Elisa (Mariotti) Saracco died on August 28, 2010, at Heritage at Falmouth, at the age of 103. August 31 is the day the paper was published. It is not a second death date. The Social Security Death Index also says August 28, 2010.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010",
+          "src-ssdi-elisa"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "Born in Pesaro, in the obituary",
+        "value": "The same obituary says she was born in Pesaro, Italy. That matches her naturalization petition.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010",
+          "src-elisa-petition-1942"
+        ]
+      },
+      {
+        "label": "Apprenticed to a tailor",
+        "value": "The obituary says she was apprenticed to a tailor. Nana had said the same, as a family story, on this page.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010",
+          "src-nana-video"
+        ]
+      },
+      {
+        "label": "Came at 15",
+        "value": "The obituary says she came to the United States at 15. Her petition and the Giuseppe Verdi list say she arrived on September 8, 1922, at 15.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010",
+          "src-elisa-petition-1942",
+          "src-verdi-1922"
+        ]
+      },
+      {
+        "label": "The garment district",
+        "value": "The obituary says she was a dressmaker and sample maker in the New York City garment district, for Bill Blass, Oscar de la Renta, Norman Norell, Christian Dior, and Ceil Chapman. It says she retired at 78.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010"
+        ]
+      },
+      {
+        "label": "The 1965 blackout",
+        "value": "The obituary says she told this story. During the November 1965 blackout she was stranded for five hours in a subway, pulled out through a manhole, and hitchhiked home. This is her story as the paper reported it.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010"
+        ]
+      },
+      {
+        "label": "Widow of John Saracco",
+        "value": "The obituary says she was the widow of John Saracco, who died in 1969.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010"
+        ]
+      },
+      {
+        "label": "Names in the obituary",
+        "value": "The obituary names her daughter, Gloria Borgese, and her grandchildren, Joan Ripple, Paul, and Andrew. They are living, or may be, so this line is names only. Joan Ripple was not already on this tree, so she does not get a page of her own.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010"
         ]
       }
     ],
@@ -995,6 +1067,14 @@
         "sourceIds": [
           "src-census-1950-saracco",
           "src-nana-video"
+        ]
+      },
+      {
+        "label": "Died in 1969, in Elisa's obituary",
+        "value": "Elisa's obituary in the Falmouth Enterprise, August 31, 2010, page 2, says she was the widow of John Saracco, who died in 1969. The year matches what Nana said. The hospital she named is still only her account.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-elisa-2010"
         ]
       }
     ],
@@ -1684,21 +1764,23 @@
     },
     "death": {
       "date": "June 8, 2005",
-      "place": "Howard Beach, Queens, New York (zip 11414), in the Social Security file and in an obituary list. A Find a Grave search listing places him at Woods Hole, Massachusetts.",
+      "place": "Howard Beach, Queens, New York (zip 11414), in the Social Security file and in an obituary list. A Find a Grave search listing places him at Woods Hole, Massachusetts. The Falmouth Enterprise obituary says he was of New York City and Woods Hole.",
       "confidence": "confirmed",
       "sourceIds": [
+        "src-falmouth-tom-2005",
         "src-numident-tom",
         "src-numident-tom-sorted",
         "src-aps-obit"
       ],
-      "note": "Social Security and the American Physiological Society list say June 8, 2005. The Chapman Funeral Home page title says June 6, 2005, and the obituary text was not opened. Place is also in conflict: Howard Beach, and Woods Hole. He had worked in Woods Hole, and the 2005 Social Security paperwork was handled from the Falmouth, Massachusetts office. Do not collapse these into one place.",
+      "note": "The Falmouth Enterprise of June 10, 2005, page 2, says he died on June 8, 2005, of leukemia, of New York City and Woods Hole. June 8 agrees with Social Security and the physiology society's list. The Chapman Funeral Home page title still says June 6, 2005. That funeral-home text was not opened. June 10 is the day the Falmouth paper was published, not a third death date. Howard Beach and Woods Hole both stay.",
       "alternates": [
         {
           "date": "June 6, 2005",
-          "detail": "The Chapman Funeral Home page title says June 6, 2005. No obituary paragraph was available to check.",
+          "detail": "The Chapman Funeral Home page title says June 6, 2005. That page's obituary text was not opened. The Falmouth Enterprise, read on page 2, says June 8.",
           "confidence": "likely",
           "sourceIds": [
-            "src-chapman"
+            "src-chapman",
+            "src-falmouth-tom-2005"
           ]
         }
       ]
@@ -1759,15 +1841,56 @@
       },
       {
         "label": "Two death dates and two places",
-        "value": "June 8, 2005, in Social Security and in the physiology society's obituary list, with Howard Beach, New York. June 6, 2005, in a funeral-home page title. Woods Hole, Massachusetts, on a Find a Grave search listing that was not opened. His Social Security applications are dated April 1944 and June 14, 2005, both marked at the Falmouth, Massachusetts office.",
+        "value": "June 8, 2005, in Social Security, in the physiology society's obituary list, and in the Falmouth Enterprise of June 10, 2005, page 2. The paper says he died of leukemia, of New York City and Woods Hole. June 10 is the publication date. June 6, 2005, remains the Chapman Funeral Home page title. Woods Hole is also on a Find a Grave search listing that was not opened. Howard Beach remains the place in the Social Security file.",
         "confidence": "confirmed",
         "sourceIds": [
+          "src-falmouth-tom-2005",
           "src-numident-tom-sorted",
           "src-aps-obit",
           "src-chapman",
           "src-findagrave-tom"
         ],
         "conflict": true
+      },
+      {
+        "label": "Only child",
+        "value": "The Falmouth Enterprise obituary says he was the only child of Paulo and Josephine Borgese. Paulo is the spelling in that paper. His father's pages use Paul and Paolo.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-tom-2005"
+        ]
+      },
+      {
+        "label": "School and teaching",
+        "value": "The obituary says he went to Stuyvesant High School, earned a BA in psychology at New York University, an MS and a PhD at Rutgers, and did postdoctoral work at Harvard Medical School. It says he taught at Columbia, received tenure at Lehman College in the City University of New York, and was professor emeritus in 1995.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-tom-2005"
+        ]
+      },
+      {
+        "label": "At the Marine Biological Laboratory",
+        "value": "The obituary says he was a graduate student at the Marine Biological Laboratory in Woods Hole in 1958, under Dr. James Green, and a summer investigator from 1970 to 1995.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-tom-2005"
+        ]
+      },
+      {
+        "label": "A lecture series",
+        "value": "The obituary says he was president of the Italian-American Legal Defense in Higher Education, and that he founded the Distinguished Lecture Series at Lehman College.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-tom-2005"
+        ]
+      },
+      {
+        "label": "Names in the obituary",
+        "value": "The obituary names his wife, Gloria Borgese, and his children, Joan Ripple, Paul Borgese, and Andrew P. Borgese. They are living, or may be, so this line is names only. Joan Ripple was not already on this tree, so she does not get a page of her own.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-falmouth-tom-2005"
+        ]
       }
     ],
     "stories": [

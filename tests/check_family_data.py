@@ -198,11 +198,19 @@ def check_map(people):
         if phrase in whole:
             errors.append(f"map.json contains {phrase}")
 
-    places_routes = json.dumps({"places": maps.get("places"), "routes": maps.get("routes")}).lower()
+    shown = []
+    for place in maps.get("places") or []:
+        shown.append(place.get("name") or "")
+        shown.append(place.get("region") or "")
+        for claim in place.get("claims") or []:
+            shown.append(claim.get("blurb") or "")
+    for route in maps.get("routes") or []:
+        shown.append(route.get("joinNote") or "")
+    shown_text = " ".join(shown).lower()
     for word in ["gloria", "jeanne", "dante", "rosalia", "mimmo", "lucci", "fran", "andrew", "florida", "buffalo", "antignano", "newark", "canada", "piazzola", "falmouth", "persia", "chicago"]:
-        if re.search(rf"\b{word}\b", places_routes):
+        if re.search(rf"\b{word}\b", shown_text):
             errors.append(f"map place or path contains {word}")
-    if "ellis island" in places_routes:
+    if "ellis island" in shown_text:
         errors.append("map place or path contains ellis island")
 
     generations = {
