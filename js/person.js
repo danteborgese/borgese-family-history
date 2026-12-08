@@ -3,7 +3,10 @@ import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLi
 const params = new URLSearchParams(location.search);
 const id = params.get("id");
 
-loadFamily().then((data) => {
+Promise.all([
+  loadFamily(),
+  fetch("data/map.json").then((response) => (response.ok ? response.json() : null)).catch(() => null)
+]).then(([data, mapData]) => {
   const person = data.peopleById[id];
   const root = document.querySelector("#person");
   if (!person) {
@@ -17,10 +20,10 @@ loadFamily().then((data) => {
     return;
   }
   document.title = `${person.displayName} · Borgese family`;
-  root.appendChild(renderPerson(person, data));
+  root.appendChild(renderPerson(person, data, mapData));
 }).catch(showError);
 
-function renderPerson(person, data) {
+function renderPerson(person, data, mapData) {
   const wrap = document.createElement("article");
   const top = document.createElement("div");
   top.className = "person-top";
@@ -60,11 +63,33 @@ function renderPerson(person, data) {
     wrap.appendChild(p);
   }
 
+  const onMap = mapLinks(person, mapData);
+  if (onMap) wrap.appendChild(onMap);
   wrap.appendChild(factBlocks(person, data));
   wrap.appendChild(lifeBlock(person, data));
   if (person.stories && person.stories.length) wrap.appendChild(storyBlock(person));
   wrap.appendChild(familyBlock(person, data, false));
   return wrap;
+}
+
+function mapLinks(person, mapData) {
+  if (!mapData || person.living) return null;
+  const places = (mapData.places || []).filter((place) => (place.claims || []).some((claim) => (
+    claim.personId === person.id || (claim.also || []).some((item) => item.personId === person.id)
+  )));
+  if (!places.length) return null;
+  const p = document.createElement("p");
+  p.className = "map-links";
+  p.append("On the map: ");
+  places.forEach((place, index) => {
+    if (index) p.append(", ");
+    const link = document.createElement("a");
+    link.href = `map.html#${encodeURIComponent(place.id)}`;
+    link.textContent = place.name;
+    p.appendChild(link);
+  });
+  p.append(".");
+  return p;
 }
 
 function lifeBlock(person, data) {

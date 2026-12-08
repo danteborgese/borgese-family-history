@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Map · Borgese family</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="vendor/leaflet/dist/leaflet.css">
+</head>
+<body>
+  <a class="skip" href="#family-map">Skip to the map</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Borgese family</a>
+    <nav aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="tree.html">Tree</a>
+      <a href="fan.html">Fan</a>
+      <a href="people.html">People</a>
+      <a href="timeline.html">Timeline</a>
+      <a href="map.html" aria-current="page">Map</a>
+      <a href="crest.html">Crest</a>
+      <a href="how.html">How we know</a>
+    </nav>
+  </header>
+  <main id="content">
+    <div class="wide map-page">
+      <p class="eyebrow">Places</p>
+      <h1>Where they lived</h1>
+      <p class="lede">Each dot is a place a page already names. A hollow dot is only a family story, or only possible. A line is a path those pages name.</p>
+      <div class="filters" id="gen-filters" role="group" aria-label="Generation"></div>
+      <div class="filters" id="zoom-filters" role="group" aria-label="Show a part of the map"></div>
+      <div class="map-layout">
+        <div class="map-stage">
+          <div id="family-map" role="region" aria-label="Map of places named in the family pages"></div>
+        </div>
+        <section id="map-detail" class="map-detail" aria-live="polite" tabindex="-1">
+          <h2>Choose a place</h2>
+          <p>Tap a dot, or a name in the list. Each note keeps the label and the sources already on that person’s page.</p>
+        </section>
+      </div>
+      <div class="legend">
+        <span class="pill pill-confirmed">Confirmed</span>
+        <span class="pill pill-likely">Likely</span>
+        <span class="pill pill-possible">Possible</span>
+        <span class="pill pill-family-story">Family story</span>
+        <span class="key-item"><span class="swatch swatch-hollow"></span> Hollow: family story or possible</span>
+        <span class="key-item"><span class="swatch swatch-port"></span> Diamond: a ship sailed from here</span>
+        <span class="key-item"><span class="line-key is-story"></span> Dashed path: family story</span>
+      </div>
+      <p class="hint">Pins sit on the town, county, or region the pages name. They are not street addresses. Pinch the map, or use the buttons. The list below works the same way.</p>
+      <h2>Places on this map</h2>
+      <div id="place-list" class="map-list"></div>
+      <h2>Paths</h2>
+      <div id="route-list" class="map-list"></div>
+      <h2>Left off the map</h2>
+      <ul id="left-off" class="left-off"></ul>
+    </div>
+  </main>
+  <footer class="site-footer">A family link, hidden from search engines. No tracking. Map tiles © OpenStreetMap contributors.</footer>
+  <script src="vendor/leaflet/dist/leaflet.js"></script>
+  <script type="module" src="js/map.js"></script>
+</body>
+</html>
