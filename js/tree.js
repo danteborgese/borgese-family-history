@@ -1,12 +1,13 @@
 import { loadFamily, mountPanzoom, showError } from "./common.js";
-import { cardModel, compactPlace, compactYear, initials, portraitFor } from "./cards.js";
+import { cardModel, treeDateLine, initials, portraitFor } from "./cards.js";
 
 const CARD_W = 156;
-const CARD_H = 112;
+const CARD_H = 136;
 const SPOUSE = 16;
-const ROW = 168;
+const ROW = 188;
 const TOP = 36;
 const LABEL_W = 248;
+const GAP = 40;
 
 const GEN = {
   5: "Great-great-great-grandparents",
@@ -17,7 +18,7 @@ const GEN = {
   0: "Dante and Gio"
 };
 
-loadFamily().then((data) => {
+if (typeof document !== "undefined") loadFamily().then((data) => {
   const chart = document.querySelector("#chart");
   const viewport = document.querySelector("#tree-view");
   const params = new URLSearchParams(location.search);
@@ -117,27 +118,36 @@ function build(data, expanded) {
   const y = (gen) => TOP + (5 - gen) * ROW;
   const paulX = leftPad;
   const josephineX = paulX + CARD_W + SPOUSE;
-  const giovanniX = josephineX + CARD_W + sideGap;
-  const elisaX = giovanniX + CARD_W + SPOUSE;
 
   const paul = add("paul-borgese", paulX, y(3));
   const josephine = add("josephine-farinella", josephineX, y(3));
-  const giovanni = add("giovanni-saracco", giovanniX, y(3));
-  const elisa = add("elisa-mariotti", elisaX, y(3));
 
   const paulC = center(paul);
   const josephineC = center(josephine);
-  const giovanniC = center(giovanni);
-  const elisaC = center(elisa);
   const taW = CARD_W * 2 + SPOUSE;
   let taX = paulC - taW / 2;
   let roseX = josephineC - CARD_W / 2;
-  if (taX + taW + 28 > roseX) roseX = taX + taW + 28;
+  if (taX + taW + GAP > roseX) roseX = taX + taW + GAP;
 
   const tommaso = add("tommaso-borgese", taX, y(4));
   const angela = add("angela-portanova", taX + CARD_W + SPOUSE, y(4));
   const frank = add("frank-farinella", roseX, y(4));
   const rose = add("rose-farrinella", roseX + CARD_W + SPOUSE, y(4));
+
+  // Angelo's parents' block is wider than Giovanni and Elisa and is centered
+  // on them, so it sticks out to the left. Keep that block clear of Rosa.
+  const sibPitch = CARD_W + 12;
+  const roseSibRight = roseSibs.length
+    ? josephine.x + josephine.w + 12 + (roseSibs.length - 1) * sibPitch + CARD_W
+    : josephine.x + josephine.w;
+  const giovanniX = Math.max(
+    josephine.x + josephine.w + sideGap,
+    rose.x + rose.w + GAP + taW / 2 + 14,
+    roseSibRight + GAP + giovanniSibs.length * sibPitch
+  );
+  const elisaX = giovanniX + CARD_W + SPOUSE;
+  const giovanni = add("giovanni-saracco", giovanniX, y(3));
+  const elisa = add("elisa-mariotti", elisaX, y(3));
 
   const geLeft = giovanniX;
   const geRight = elisaX + CARD_W;
@@ -308,6 +318,26 @@ function audit(model) {
     }
   }
   if (misses.length) throw new Error("Connector misses a card: " + misses.slice(0, 6).join("; "));
+  const piled = overlapping(model.cards, 1);
+  if (piled.length) throw new Error("Cards overlap: " + piled.slice(0, 6).join("; "));
+  const plusSize = 28;
+  const pluses = model.buttons.map((button) => ({ x: button.x, y: button.y, w: plusSize, h: plusSize, id: button.unionId }));
+  const plusPile = overlapping(pluses, 1);
+  if (plusPile.length) throw new Error("Couple buttons overlap: " + plusPile.slice(0, 4).join("; "));
+}
+
+function overlapping(rects, gap) {
+  const hits = [];
+  for (let i = 0; i < rects.length; i++) {
+    for (let j = i + 1; j < rects.length; j++) {
+      const a = rects[i];
+      const b = rects[j];
+      const ox = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x);
+      const oy = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
+      if (ox > gap && oy > gap) hits.push(`${a.id} and ${b.id} (${Math.round(ox)}×${Math.round(oy)})`);
+    }
+  }
+  return hits;
 }
 
 function others(data, unionId, directIds) {
@@ -463,11 +493,14 @@ function elbow(wires, x1, y1, x2, y2, dashed) {
 }
 
 function labelWidth(text) {
+  if (typeof document === "undefined") return Math.ceil(text.length * 7.2);
   const canvas = labelWidth.canvas || (labelWidth.canvas = document.createElement("canvas"));
   const ctx = canvas.getContext("2d");
   ctx.font = "700 12px 'Avenir Next', 'Segoe UI', sans-serif";
   return Math.ceil(ctx.measureText(text).width);
 }
+
+export { build as buildTree };
 
 function drawSvg(model) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -537,15 +570,7 @@ function drawCard(card, data) {
 function yearLine(block, prefix) {
   const span = document.createElement("span");
   span.className = "node-year";
-  if (!block) {
-    span.textContent = prefix === "b." ? "Birth not recorded" : "Death not recorded";
-    return span;
-  }
-  const year = compactYear(block.date);
-  const place = compactPlace(block.place);
-  const alts = (block.alternates || []).map((alt) => compactYear(alt.date)).filter(Boolean);
-  const years = [year, ...alts.filter((item) => item && item !== year)].filter(Boolean).join(" or ");
-  span.textContent = [prefix, years, place].filter(Boolean).join(" ");
+  span.textContent = treeDateLine(block, prefix);
   return span;
 }
 

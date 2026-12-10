@@ -75,3 +75,31 @@ export function compactPlace(place) {
   const chunk = first.split(",")[0].trim();
   return chunk.length <= 28 ? chunk : "";
 }
+
+/** A place line for a tree card. Long notes stay on the person page. */
+export function cardPlace(place) {
+  if (!place) return "";
+  let first = String(place).split(". ")[0].replace(/\.$/, "").trim();
+  if (/^(not named|unknown|place unknown)\b/i.test(first)) return "";
+  if (/\b(nana|could not|index|census|obituary|hospital|story)\b/i.test(first)) return "";
+  if (first.length > 24) first = first.split(",")[0].trim();
+  if (!first || first.length > 24 || /^(not named|the |last |heritage)\b/i.test(first)) return "";
+  return first;
+}
+
+export function treeDateLine(block, prefix) {
+  if (!block) return prefix === "b." ? "Birth not recorded" : "Death not recorded";
+  let year = compactYear(block.date);
+  if (/^before\b/i.test(block.date || "") && year) year = `before ${year}`;
+  const alts = (block.alternates || []).map((alt) => compactYear(alt.date)).filter(Boolean);
+  const years = [year, ...alts.filter((item) => item && item !== year)].filter(Boolean).join(" or ");
+  const place = cardPlace(block.place);
+  if (!years && (block.date || "").length > 22) {
+    return place ? `${prefix} ${place}` : (prefix === "b." ? "Birth not recorded" : "Death not recorded");
+  }
+  let text = [prefix, years, place].filter(Boolean).join(" ");
+  if (text.length > 36 && alts.length && year) {
+    text = [prefix, `${year} and other dates`, place].filter(Boolean).join(" ");
+  }
+  return text;
+}

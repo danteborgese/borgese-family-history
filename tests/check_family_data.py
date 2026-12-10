@@ -161,6 +161,7 @@ def main():
                 errors.append(f"{item['id']} missing person {pid}")
 
     errors.extend(living_cards_have_no_dates())
+    errors.extend(tree_layout_has_no_overlaps())
     errors.extend(check_map(people))
 
     if errors:
@@ -508,6 +509,49 @@ console.log("living cards have no dates");
     )
     if result.returncode != 0:
         detail = (result.stdout + result.stderr).strip() or "card text check failed"
+        return [detail]
+    return []
+
+
+def tree_layout_has_no_overlaps():
+    """Collapsed and open sibling layouts must not stack two cards."""
+    script = r"""
+import { readFileSync } from "node:fs";
+import { buildTree } from "./js/tree.js";
+import { treeDateLine } from "./js/cards.js";
+const unions = JSON.parse(readFileSync("data/unions.json", "utf8"));
+const people = JSON.parse(readFileSync("data/people.json", "utf8"));
+const marriagesOf = {};
+for (const union of unions) {
+  for (const id of union.partners) (marriagesOf[id] ||= []).push(union);
+}
+const data = { unions, marriagesOf };
+for (const expanded of [false, true]) {
+  buildTree(data, expanded);
+}
+const bad = [];
+for (const person of people) {
+  if (person.living) continue;
+  for (const [block, prefix] of [[person.birth, "b."], [person.death, "d."]]) {
+    const line = treeDateLine(block, prefix);
+    if (/not named|nana could|could not recall/i.test(line)) bad.push(person.id + " " + line);
+    if (line.length > 42) bad.push(person.id + " long card line: " + line);
+  }
+}
+if (bad.length) {
+  console.error(bad.join("\n"));
+  process.exit(1);
+}
+console.log("tree cards do not overlap");
+"""
+    result = subprocess.run(
+        ["node", "--input-type=module", "-e", script],
+        cwd=ROOT,
+        text=True,
+        capture_output=True,
+    )
+    if result.returncode != 0:
+        detail = (result.stdout + result.stderr).strip() or "tree layout check failed"
         return [detail]
     return []
 

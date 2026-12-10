@@ -617,7 +617,7 @@ input[type="search"] { width: min(100%, 28rem); }
 .node {
   position: absolute;
   box-sizing: border-box;
-  height: 112px;
+  height: 136px;
   padding: 8px 8px 6px;
   border-radius: 14px;
   background: #fffaf3;

@@ -625,7 +625,7 @@
       },
       {
         "label": "The year in Castelnuovo Belbo",
-        "value": "Nana remembers a stay of about 10 or 11 months in Castelnuovo Belbo during the Depression. Angelo, her father's father, died while they were there. Palmarina wanted the child dressed in black. Elisa refused. Nana says the warmth never really came back, including with Giovanni's sisters. Elisa later called the trip the biggest mistake she made, because the family had wanted Giovanni to marry someone from the town.",
+        "value": "Nana remembers a stay of about 10 or 11 months in Castelnuovo Belbo during the Depression. Angelo, her father's father, died while they were there. Palmerina, whom Nana called Palmarina, wanted the child dressed in black. Elisa refused. Nana says the warmth never really came back, including with Giovanni's sisters. Elisa later called the trip the biggest mistake she made, because the family had wanted Giovanni to marry someone from the town.",
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-video"
@@ -988,11 +988,12 @@
       },
       {
         "label": "Wife",
-        "value": "Palmarina Soave. On the December 5 call Nana started to give his wife's maiden name (\"so obvious\") and never finished it. In the 2024 video she spelled Soave, S-O-A-V-E, and said the first name was Palmarina. The cemetery name \"Solave\" from the December 5 call fits a mishearing of Soave.",
+        "value": "The birth act spells his wife Palmerina Soave. On the December 5 call Nana started to give his wife's maiden name (\"so obvious\") and never finished it. In the 2024 video she spelled Soave, S-O-A-V-E, and said the first name was Palmarina. Both spellings stay. The cemetery name \"Solave\" from the December 5 call fits a mishearing of Soave.",
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-video",
-          "src-nana-call"
+          "src-nana-call",
+          "src-birth-act-1903"
         ]
       },
       {
@@ -1023,31 +1024,32 @@
   },
   {
     "id": "palmarina-soave",
-    "displayName": "Palmarina Soave",
+    "displayName": "Palmerina Soave",
     "alsoKnownAs": [
+      "Palmarina Soave",
       "Palmarina Saracco",
-      "Soave",
-      "Palmerina Soave"
+      "Soave"
     ],
     "living": false,
     "confidence": "confirmed",
-    "summary": "Angelo Saracco's wife, and Nana's father's mother. Nana spelled Soave herself in the 2024 video. The same name was already on a relative's tree, with no source attached. The video is her own spelling.",
+    "summary": "Angelo Saracco's wife, and Nana's father's mother. The 1903 birth act spells her Palmerina Soave. Nana spelled Palmarina. Both stay. Nana spelled the surname Soave herself in the 2024 video.",
     "birth": null,
     "death": null,
     "facts": [
       {
         "label": "Name",
-        "value": "Maiden name Soave, S-O-A-V-E. First name Palmarina. The December 5 transcript has \"Solave\" as a name that filled the cemetery in Castelnuovo Belbo. That is kept as a likely mishearing of Soave, not as a second family. Captions also hear palmarino and palarino; we follow the spelling she gave, Soave, and the first name Palmarina.",
+        "value": "The 1903 birth act spells the first name Palmerina and the surname Soave. Nana spelled the first name Palmarina, and the surname Soave, S-O-A-V-E. Both first names stay. The December 5 transcript has \"Solave\" as a name that filled the cemetery in Castelnuovo Belbo. That is kept as a likely mishearing of Soave, not as a second family. Captions also hear palmarino and palarino.",
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-video",
           "src-nana-call",
-          "src-brother-tree"
+          "src-brother-tree",
+          "src-birth-act-1903"
         ]
       },
       {
         "label": "The black dress",
-        "value": "When Angelo died during the family's stay, Palmarina wanted Elisa to dress their little girl in black. Elisa refused. Nana says they still spoke, but the warmth did not come back, and that coolness reached Giovanni's sisters too.",
+        "value": "When Angelo died during the family's stay, Palmerina, whom Nana called Palmarina, wanted Elisa to dress their little girl in black. Elisa refused. Nana says they still spoke, but the warmth did not come back, and that coolness reached Giovanni's sisters too.",
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-video"
@@ -1160,7 +1162,7 @@
     ],
     "living": false,
     "confidence": "confirmed",
-    "summary": "Nana's father. Giovanni in Italy, John after he came to the United States. One of five children of Angelo Saracco and Palmarina Soave: two boys and three girls. Elisa's petition and his own 1937 petition index name Castelnuovo Belbo. A 1927 passenger index places him on the Roma, from Genoa to New York, after the 1925 marriage. No earlier ship list has been tied to him.",
+    "summary": "Nana's father. Giovanni in Italy, John after he came to the United States. One of five children of Angelo Saracco and Palmerina Soave: two boys and three girls. Nana spelled her Palmarina. Elisa's petition and his own 1937 petition index name Castelnuovo Belbo. A 1927 passenger index places him on the Roma, from Genoa to New York, after the 1925 marriage. No earlier ship list has been tied to him.",
     "birth": {
       "date": "4 June 1903",
       "place": "Castelnuovo Belbo, Italy",
@@ -1245,12 +1247,13 @@
       },
       {
         "label": "Parents on the marriage index",
-        "value": "The 1925 marriage index says he was 22 and names his parents as Angelo Saracco and Palmarina Soave. The certificate image was not available, so this stays likely. It matches the family story.",
+        "value": "The 1925 marriage index says he was 22 and names his parents as Angelo Saracco and Palmarina Soave. The 1903 birth act spells his mother Palmerina Soave. The certificate image was not available, so the index line stays likely. It matches the family story.",
         "confidence": "likely",
         "sourceIds": [
           "src-marriage-1925-saracco",
           "src-nana-call",
-          "src-nana-video"
+          "src-nana-video",
+          "src-birth-act-1903"
         ]
       },
       {
