@@ -70,19 +70,22 @@ function drawFan(rootId, data, size) {
       const name = person ? shortName(person) : "Not yet known";
       const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
       text.setAttribute("text-anchor", "middle");
-      text.setAttribute("font-size", span > 0.7 ? 16 : 13);
+      text.setAttribute("dominant-baseline", "middle");
+      const font = span > 0.7 ? 16 : span > 0.35 ? 13 : 10;
+      text.setAttribute("font-size", font);
       const tr = (r0 + r1) / 2;
       const x = cx + Math.cos(mid) * tr;
       const y = cy + Math.sin(mid) * tr;
       let deg = (mid * 180) / Math.PI;
       if (deg > 90 || deg < -90) deg += 180;
+      const labelText = person ? name : (span > 0.55 ? "Not yet known" : "");
       if (span > 0.9) {
         text.setAttribute("x", x);
         text.setAttribute("y", y);
-      } else {
+      } else if (labelText) {
         text.setAttribute("transform", `translate(${x} ${y}) rotate(${deg})`);
       }
-      text.textContent = person ? name : (span > 0.55 ? "Not yet known" : "");
+      text.textContent = labelText;
       if (person) {
         const a = document.createElementNS("http://www.w3.org/2000/svg", "a");
         a.setAttribute("href", `person.html?id=${encodeURIComponent(person.id)}`);
@@ -164,13 +167,22 @@ function label(confidence) {
 }
 
 function wedge(cx, cy, r0, r1, a0, a1) {
-  const large = a1 - a0 > Math.PI ? 1 : 0;
-  const p = (r, a) => [cx + Math.cos(a) * r, cy + Math.sin(a) * r];
-  const [x0, y0] = p(r1, a0);
-  const [x1, y1] = p(r1, a1);
-  const [x2, y2] = p(r0, a1);
-  const [x3, y3] = p(r0, a0);
-  return `M ${x0} ${y0} A ${r1} ${r1} 0 ${large} 1 ${x1} ${y1} L ${x2} ${y2} A ${r0} ${r0} 0 ${large} 0 ${x3} ${y3} Z`;
+  // Short arcs are drawn as lines. A thin outer slice then becomes a box
+  // that sits outside the ring, so the rim is traced as a curve instead.
+  const outer = arcPoints(cx, cy, r1, a0, a1);
+  const inner = arcPoints(cx, cy, r0, a1, a0);
+  return "M " + outer.concat(inner).map(([x, y]) => `${x.toFixed(2)} ${y.toFixed(2)}`).join(" L ") + " Z";
+}
+
+function arcPoints(cx, cy, r, a0, a1) {
+  const step = 0.045;
+  const n = Math.max(2, Math.ceil(Math.abs(a1 - a0) / step));
+  const points = [];
+  for (let i = 0; i <= n; i++) {
+    const a = a0 + (a1 - a0) * (i / n);
+    points.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]);
+  }
+  return points;
 }
 
 function nest(id, data, ul, depth) {
