@@ -1,0 +1,238 @@
+# Research files, 9 Dec 2026
+
+Research notes and images gathered for the Borgese family history, put here so site pages can be built from them.
+
+Gravestone photos are from Castelnuovo Belbo cemetery (shared by Gio, Dec 2026); none is proven to be our family.
+
+Privacy: living people are shown by name only. In the obituary clippings, the towns printed after living relatives' names have been blacked out. No Ancestry login or DNA information is included.
+
+Evidence: each note labels facts confirmed, likely, or family story. A family tree on Ancestry is not a record, so its facts stay likely until checked.
+
+## Notes
+
+- `notes/ancestry-dad-tree.md` (5 KB): Dad's Ancestry "Borgese Family Tree" (34 people, read 9 Dec 2026): people listed by generation, plus the sources attached to each ancestor. All tree facts are likely at best until checked against records. Conflicts are shown.
+- `notes/gio-graves-fullres-readings-wip.md` (3 KB): Work in progress: full-resolution readings of Gio's gravestone photos 7230-7240, noting where they differ from the earlier 320x240 readings.
+- `notes/newspapers-01.md` (6 KB): Newspaper search log (Chronicling America, Falmouth Enterprise index) and the text read from the two Falmouth Enterprise obituaries: Thomas A. Borgese (10 Jun 2005) and Elisa (Mariotti) Saracco (31 Aug 2010).
+- `notes/saracco-giovanni-birth-act-1903.md` (2 KB): Reading of Giovanni Saracco's 1903 birth act (Castelnuovo Belbo, no. 38), from the certified copies mailed to Dad. Confirmed. Names his parents Angelo Saracco (a blacksmith, son of the late Francesco) and Palmerina Soave.
+- `notes/saracco-gravestones-gio.md` (20 KB): Transcription of Gio's Castelnuovo Belbo cemetery photos (320x240 email copies, 7 Dec 2026), grouped by stone, with possible-match leads for the Soave side.
+
+## Images: records
+
+- `images/records/ab8640a2.jpg` (282 KB): Multilingual birth extract (Formula A) for Giovanni Saracco, born 4 Jun 1903, Castelnuovo Belbo; issued 06/02/2026.
+- `images/records/act_bottom.jpg` (277 KB): Bottom half of the 1903 birth act, cropped: witnesses and signatures.
+- `images/records/act_top.jpg` (379 KB): Top half of the 1903 birth act, cropped: registration, father Angelo, mother Palmerina.
+- `images/records/d442ae70.jpg` (359 KB): Certified photocopy of the full 1903 birth act no. 38 for Giovanni Saracco (conforming copy dated 13.02.2026), both halves.
+
+## Images: newspapers
+
+- `images/newspapers/borgese_1005_p2_part1.jpg` (366 KB): Falmouth Enterprise, Fri 10 Jun 2005, p. 2, obituary of Thomas A. Borgese, part 1 of 5.
+- `images/newspapers/borgese_1005_p2_part2.jpg` (381 KB): Falmouth Enterprise, Fri 10 Jun 2005, p. 2, obituary of Thomas A. Borgese, part 2 of 5.
+- `images/newspapers/borgese_1005_p2_part3.jpg` (389 KB): Falmouth Enterprise, Fri 10 Jun 2005, p. 2, obituary of Thomas A. Borgese, part 3 of 5.
+- `images/newspapers/borgese_1005_p2_part4.jpg` (412 KB): Falmouth Enterprise, Fri 10 Jun 2005, p. 2, obituary of Thomas A. Borgese, part 4 of 5.
+- `images/newspapers/borgese_1005_p2_part5.jpg` (340 KB): Falmouth Enterprise, Fri 10 Jun 2005, p. 2, obituary of Thomas A. Borgese, part 5 of 5.
+- `images/newspapers/saracco_20100831_p2_part1.jpg` (376 KB): Falmouth Enterprise, Tue 31 Aug 2010, p. 2, obituary of Elisa (Mariotti) Saracco, part 1 of 4.
+- `images/newspapers/saracco_20100831_p2_part2.jpg` (434 KB): Falmouth Enterprise, Tue 31 Aug 2010, p. 2, obituary of Elisa (Mariotti) Saracco, part 2 of 4.
+- `images/newspapers/saracco_20100831_p2_part3.jpg` (445 KB): Falmouth Enterprise, Tue 31 Aug 2010, p. 2, obituary of Elisa (Mariotti) Saracco, part 3 of 4.
+- `images/newspapers/saracco_20100831_p2_part4.jpg` (393 KB): Falmouth Enterprise, Tue 31 Aug 2010, p. 2, obituary of Elisa (Mariotti) Saracco, part 4 of 4.
+
+## Images: graves
+
+- `images/graves/IMG_7224.jpg` (548 KB): Gio's cemetery photo 7224 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7225.jpg` (484 KB): Gio's cemetery photo 7225 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7226.jpg` (447 KB): Gio's cemetery photo 7226 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7227.jpg` (494 KB): Gio's cemetery photo 7227 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7228.jpg` (463 KB): Gio's cemetery photo 7228 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7229.jpg` (450 KB): Gio's cemetery photo 7229 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7230.jpg` (513 KB): Gio's cemetery photo 7230 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7231.jpg` (469 KB): Gio's cemetery photo 7231 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7232.jpg` (461 KB): Gio's cemetery photo 7232 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7233.jpg` (513 KB): Gio's cemetery photo 7233 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7234.jpg` (576 KB): Gio's cemetery photo 7234 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7235.jpg` (466 KB): Gio's cemetery photo 7235 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7236.jpg` (478 KB): Gio's cemetery photo 7236 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7237.jpg` (421 KB): Gio's cemetery photo 7237 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7238.jpg` (412 KB): Gio's cemetery photo 7238 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7239.jpg` (397 KB): Gio's cemetery photo 7239 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7240.jpg` (348 KB): Gio's cemetery photo 7240 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7241.jpg` (314 KB): Gio's cemetery photo 7241 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7242.jpg` (318 KB): Gio's cemetery photo 7242 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7243.jpg` (231 KB): Gio's cemetery photo 7243 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7244.jpg` (440 KB): Gio's cemetery photo 7244 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7245.jpg` (399 KB): Gio's cemetery photo 7245 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7246.jpg` (418 KB): Gio's cemetery photo 7246 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7247.jpg` (453 KB): Gio's cemetery photo 7247 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7248.jpg` (424 KB): Gio's cemetery photo 7248 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7249.jpg` (700 KB): Gio's cemetery photo 7249 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7250.jpg` (870 KB): Gio's cemetery photo 7250 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7251.jpg` (618 KB): Gio's cemetery photo 7251 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7252.jpg` (450 KB): Gio's cemetery photo 7252 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7253.jpg` (723 KB): Gio's cemetery photo 7253 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7254.jpg` (687 KB): Gio's cemetery photo 7254 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7255.jpg` (812 KB): Gio's cemetery photo 7255 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7256.jpg` (668 KB): Gio's cemetery photo 7256 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7257.jpg` (867 KB): Gio's cemetery photo 7257 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/IMG_7258.jpg` (466 KB): Gio's cemetery photo 7258 (Castelnuovo Belbo), full-size original converted to web JPG, max 1800px.
+- `images/graves/crops/7225_palmina.jpg` (134 KB): Crop from Gio's photo 7225 (palmina), max 1200px.
+- `images/graves/crops/7226_maria.jpg` (154 KB): Crop from Gio's photo 7226 (maria), max 1200px.
+- `images/graves/crops/7227_pietro2.jpg` (186 KB): Crop from Gio's photo 7227 (pietro2), max 1200px.
+- `images/graves/crops/7228_giuseppe.jpg` (234 KB): Crop from Gio's photo 7228 (giuseppe), max 1200px.
+- `images/graves/crops/7228_giuseppe2.jpg` (245 KB): Crop from Gio's photo 7228 (giuseppe2), max 1200px.
+- `images/graves/crops/7230_antonia.jpg` (224 KB): Crop from Gio's photo 7230 (antonia), max 1200px.
+- `images/graves/crops/7230_giulia.jpg` (256 KB): Crop from Gio's photo 7230 (giulia), max 1200px.
+- `images/graves/crops/7230_giulia_dates.jpg` (104 KB): Crop from Gio's photo 7230 (giulia dates), max 1200px.
+- `images/graves/crops/7230_left.jpg` (123 KB): Crop from Gio's photo 7230 (left), max 1200px.
+- `images/graves/crops/7230_right.jpg` (127 KB): Crop from Gio's photo 7230 (right), max 1200px.
+- `images/graves/crops/7231_below.jpg` (102 KB): Crop from Gio's photo 7231 (below), max 1200px.
+- `images/graves/crops/7231_giulia.jpg` (323 KB): Crop from Gio's photo 7231 (giulia), max 1200px.
+- `images/graves/crops/7231_giulia_dates.jpg` (122 KB): Crop from Gio's photo 7231 (giulia dates), max 1200px.
+- `images/graves/crops/7231_left.jpg` (126 KB): Crop from Gio's photo 7231 (left), max 1200px.
+- `images/graves/crops/7232_below_L.jpg` (128 KB): Crop from Gio's photo 7232 (below L), max 1200px.
+- `images/graves/crops/7232_below_R.jpg` (133 KB): Crop from Gio's photo 7232 (below R), max 1200px.
+- `images/graves/crops/7232_biagio.jpg` (220 KB): Crop from Gio's photo 7232 (biagio), max 1200px.
+- `images/graves/crops/7232_biagio_deathyr.jpg` (123 KB): Crop from Gio's photo 7232 (biagio deathyr), max 1200px.
+- `images/graves/crops/7232_biagio_deathyr_gray.jpg` (113 KB): Crop from Gio's photo 7232 (biagio deathyr gray), max 1200px.
+- `images/graves/crops/7232_biagio_deathyr_inv.jpg` (123 KB): Crop from Gio's photo 7232 (biagio deathyr inv), max 1200px.
+- `images/graves/crops/7232_biagio_line.jpg` (109 KB): Crop from Gio's photo 7232 (biagio line), max 1200px.
+- `images/graves/crops/7232_pesce.jpg` (211 KB): Crop from Gio's photo 7232 (pesce), max 1200px.
+- `images/graves/crops/7232_pesce_yr.jpg` (112 KB): Crop from Gio's photo 7232 (pesce yr), max 1200px.
+- `images/graves/crops/7233_left.jpg` (91 KB): Crop from Gio's photo 7233 (left), max 1200px.
+- `images/graves/crops/7233_margherita.jpg` (110 KB): Crop from Gio's photo 7233 (margherita), max 1200px.
+- `images/graves/crops/7233_margherita_name.jpg` (70 KB): Crop from Gio's photo 7233 (margherita name), max 1200px.
+- `images/graves/crops/7233_margherita_name2.jpg` (50 KB): Crop from Gio's photo 7233 (margherita name2), max 1200px.
+- `images/graves/crops/7233_tersilla.jpg` (296 KB): Crop from Gio's photo 7233 (tersilla), max 1200px.
+- `images/graves/crops/7233_tersilla_death.jpg` (162 KB): Crop from Gio's photo 7233 (tersilla death), max 1200px.
+- `images/graves/crops/7233_tersilla_lastdigit.jpg` (166 KB): Crop from Gio's photo 7233 (tersilla lastdigit), max 1200px.
+- `images/graves/crops/7233_tersilla_yr.jpg` (129 KB): Crop from Gio's photo 7233 (tersilla yr), max 1200px.
+- `images/graves/crops/7234_giuseppe.jpg` (265 KB): Crop from Gio's photo 7234 (giuseppe), max 1200px.
+- `images/graves/crops/7234_giuseppe_name.jpg` (189 KB): Crop from Gio's photo 7234 (giuseppe name), max 1200px.
+- `images/graves/crops/7234_giuseppe_yr.jpg` (113 KB): Crop from Gio's photo 7234 (giuseppe yr), max 1200px.
+- `images/graves/crops/7235_arch.jpg` (111 KB): Crop from Gio's photo 7235 (arch), max 1200px.
+- `images/graves/crops/7236_biagio.jpg` (192 KB): Crop from Gio's photo 7236 (biagio), max 1200px.
+- `images/graves/crops/7236_biagio_180.jpg` (192 KB): Crop from Gio's photo 7236 (biagio 180), max 1200px.
+- `images/graves/crops/7236_biagio_dates.jpg` (310 KB): Crop from Gio's photo 7236 (biagio dates), max 1200px.
+- `images/graves/crops/7236_biagio_flat.jpg` (255 KB): Crop from Gio's photo 7236 (biagio flat), max 1200px.
+- `images/graves/crops/7236_biagio_rot180.jpg` (320 KB): Crop from Gio's photo 7236 (biagio rot180), max 1200px.
+- `images/graves/crops/7236_biagio_rot270.jpg` (321 KB): Crop from Gio's photo 7236 (biagio rot270), max 1200px.
+- `images/graves/crops/7236_biagio_rot90.jpg` (321 KB): Crop from Gio's photo 7236 (biagio rot90), max 1200px.
+- `images/graves/crops/7236_ccw_ref.jpg` (189 KB): Crop from Gio's photo 7236 (ccw ref), max 1200px.
+- `images/graves/crops/7236_ccw_ref2.jpg` (189 KB): Crop from Gio's photo 7236 (ccw ref2), max 1200px.
+- `images/graves/crops/7236_cossetti.jpg` (187 KB): Crop from Gio's photo 7236 (cossetti), max 1200px.
+- `images/graves/crops/7236_cossetti_180.jpg` (187 KB): Crop from Gio's photo 7236 (cossetti 180), max 1200px.
+- `images/graves/crops/7236_cossetti_dates.jpg` (269 KB): Crop from Gio's photo 7236 (cossetti dates), max 1200px.
+- `images/graves/crops/7236_cossetti_flat.jpg` (271 KB): Crop from Gio's photo 7236 (cossetti flat), max 1200px.
+- `images/graves/crops/7236_cossetti_rot180.jpg` (354 KB): Crop from Gio's photo 7236 (cossetti rot180), max 1200px.
+- `images/graves/crops/7236_cossetti_rot270.jpg` (356 KB): Crop from Gio's photo 7236 (cossetti rot270), max 1200px.
+- `images/graves/crops/7236_cossetti_rot90.jpg` (356 KB): Crop from Gio's photo 7236 (cossetti rot90), max 1200px.
+- `images/graves/crops/7236_giovanni.jpg` (231 KB): Crop from Gio's photo 7236 (giovanni), max 1200px.
+- `images/graves/crops/7236_giovanni_180.jpg` (231 KB): Crop from Gio's photo 7236 (giovanni 180), max 1200px.
+- `images/graves/crops/7236_giovanni_dates.jpg` (280 KB): Crop from Gio's photo 7236 (giovanni dates), max 1200px.
+- `images/graves/crops/7236_giovanni_flat.jpg` (305 KB): Crop from Gio's photo 7236 (giovanni flat), max 1200px.
+- `images/graves/crops/7236_giovanni_rot180.jpg` (361 KB): Crop from Gio's photo 7236 (giovanni rot180), max 1200px.
+- `images/graves/crops/7236_giovanni_rot270.jpg` (362 KB): Crop from Gio's photo 7236 (giovanni rot270), max 1200px.
+- `images/graves/crops/7236_giovanni_rot90.jpg` (362 KB): Crop from Gio's photo 7236 (giovanni rot90), max 1200px.
+- `images/graves/crops/7236_overview_ccw.jpg` (215 KB): Crop from Gio's photo 7236 (overview ccw), max 1200px.
+- `images/graves/crops/7236_rot270_ref.jpg` (189 KB): Crop from Gio's photo 7236 (rot270 ref), max 1200px.
+- `images/graves/crops/7236_rot90_ref.jpg` (189 KB): Crop from Gio's photo 7236 (rot90 ref), max 1200px.
+- `images/graves/crops/7237_below.jpg` (169 KB): Crop from Gio's photo 7237 (below), max 1200px.
+- `images/graves/crops/7237_francesca.jpg` (229 KB): Crop from Gio's photo 7237 (francesca), max 1200px.
+- `images/graves/crops/7237_francesca_dates.jpg` (100 KB): Crop from Gio's photo 7237 (francesca dates), max 1200px.
+- `images/graves/crops/7237_lucio.jpg` (115 KB): Crop from Gio's photo 7237 (lucio), max 1200px.
+- `images/graves/crops/7238_above.jpg` (112 KB): Crop from Gio's photo 7238 (above), max 1200px.
+- `images/graves/crops/7238_antonio.jpg` (247 KB): Crop from Gio's photo 7238 (antonio), max 1200px.
+- `images/graves/crops/7238_antonio_dates.jpg` (101 KB): Crop from Gio's photo 7238 (antonio dates), max 1200px.
+- `images/graves/crops/7238_antonio_death.jpg` (142 KB): Crop from Gio's photo 7238 (antonio death), max 1200px.
+- `images/graves/crops/7238_below.jpg` (126 KB): Crop from Gio's photo 7238 (below), max 1200px.
+- `images/graves/crops/7238_right.jpg` (161 KB): Crop from Gio's photo 7238 (right), max 1200px.
+- `images/graves/crops/7239_carlo.jpg` (218 KB): Crop from Gio's photo 7239 (carlo), max 1200px.
+- `images/graves/crops/7239_carlo_dates.jpg` (94 KB): Crop from Gio's photo 7239 (carlo dates), max 1200px.
+- `images/graves/crops/7240_biagio.jpg` (106 KB): Crop from Gio's photo 7240 (biagio), max 1200px.
+- `images/graves/crops/7240_biagio_death.jpg` (57 KB): Crop from Gio's photo 7240 (biagio death), max 1200px.
+- `images/graves/crops/7241_eugenia.jpg` (205 KB): Crop from Gio's photo 7241 (eugenia), max 1200px.
+- `images/graves/crops/7241_eugenia_birth.jpg` (200 KB): Crop from Gio's photo 7241 (eugenia birth), max 1200px.
+- `images/graves/crops/7241_eugenia_dates.jpg` (336 KB): Crop from Gio's photo 7241 (eugenia dates), max 1200px.
+- `images/graves/crops/7241_giovanni.jpg` (208 KB): Crop from Gio's photo 7241 (giovanni), max 1200px.
+- `images/graves/crops/7241_merina.jpg` (133 KB): Crop from Gio's photo 7241 (merina), max 1200px.
+- `images/graves/crops/7241_right.jpg` (96 KB): Crop from Gio's photo 7241 (right), max 1200px.
+- `images/graves/crops/7241_right_top.jpg` (145 KB): Crop from Gio's photo 7241 (right top), max 1200px.
+- `images/graves/crops/7241_rightwall_grid.jpg` (86 KB): Crop from Gio's photo 7241 (rightwall grid), max 1200px.
+- `images/graves/crops/7241_rightwall_lower.jpg` (141 KB): Crop from Gio's photo 7241 (rightwall lower), max 1200px.
+- `images/graves/crops/7242_eugenia.jpg` (232 KB): Crop from Gio's photo 7242 (eugenia), max 1200px.
+- `images/graves/crops/7242_eugenia_birth.jpg` (236 KB): Crop from Gio's photo 7242 (eugenia birth), max 1200px.
+- `images/graves/crops/7242_eugenia_dates.jpg` (265 KB): Crop from Gio's photo 7242 (eugenia dates), max 1200px.
+- `images/graves/crops/7242_eugenia_death.jpg` (302 KB): Crop from Gio's photo 7242 (eugenia death), max 1200px.
+- `images/graves/crops/7242_eugenia_inv.jpg` (237 KB): Crop from Gio's photo 7242 (eugenia inv), max 1200px.
+- `images/graves/crops/7242_eugenia_lift.jpg` (316 KB): Crop from Gio's photo 7242 (eugenia lift), max 1200px.
+- `images/graves/crops/7242_right_top.jpg` (171 KB): Crop from Gio's photo 7242 (right top), max 1200px.
+- `images/graves/crops/7242_rightwall.jpg` (131 KB): Crop from Gio's photo 7242 (rightwall), max 1200px.
+- `images/graves/crops/7243_eugenia.jpg` (164 KB): Crop from Gio's photo 7243 (eugenia), max 1200px.
+- `images/graves/crops/7243_giovanni.jpg` (160 KB): Crop from Gio's photo 7243 (giovanni), max 1200px.
+- `images/graves/crops/7243_merina.jpg` (91 KB): Crop from Gio's photo 7243 (merina), max 1200px.
+- `images/graves/crops/7243_merina_full.jpg` (167 KB): Crop from Gio's photo 7243 (merina full), max 1200px.
+- `images/graves/crops/7243_right.jpg` (34 KB): Crop from Gio's photo 7243 (right), max 1200px.
+- `images/graves/crops/7244_banner_lucia1879.jpg` (105 KB): Crop from Gio's photo 7244 (banner lucia1879), max 1200px.
+- `images/graves/crops/7244_giuseppe_metilde.jpg` (268 KB): Crop from Gio's photo 7244 (giuseppe metilde), max 1200px.
+- `images/graves/crops/7244_grid.jpg` (229 KB): Crop from Gio's photo 7244 (grid), max 1200px.
+- `images/graves/crops/7244_left.jpg` (68 KB): Crop from Gio's photo 7244 (left), max 1200px.
+- `images/graves/crops/7244_lucia_antonio.jpg` (196 KB): Crop from Gio's photo 7244 (lucia antonio), max 1200px.
+- `images/graves/crops/7244_r1_delponte.jpg` (170 KB): Crop from Gio's photo 7244 (r1 delponte), max 1200px.
+- `images/graves/crops/7244_r2_francesco1881.jpg` (171 KB): Crop from Gio's photo 7244 (r2 francesco1881), max 1200px.
+- `images/graves/crops/7244_r3L_frac_ant.jpg` (167 KB): Crop from Gio's photo 7244 (r3L frac ant), max 1200px.
+- `images/graves/crops/7244_r3M_dagna.jpg` (186 KB): Crop from Gio's photo 7244 (r3M dagna), max 1200px.
+- `images/graves/crops/7244_r3_lucia1887.jpg` (134 KB): Crop from Gio's photo 7244 (r3 lucia1887), max 1200px.
+- `images/graves/crops/7244_right.jpg` (99 KB): Crop from Gio's photo 7244 (right), max 1200px.
+- `images/graves/crops/7245_antonio.jpg` (206 KB): Crop from Gio's photo 7245 (antonio), max 1200px.
+- `images/graves/crops/7245_grid.jpg` (239 KB): Crop from Gio's photo 7245 (grid), max 1200px.
+- `images/graves/crops/7245_r1.jpg` (100 KB): Crop from Gio's photo 7245 (r1), max 1200px.
+- `images/graves/crops/7245_r1L_francesco.jpg` (203 KB): Crop from Gio's photo 7245 (r1L francesco), max 1200px.
+- `images/graves/crops/7245_r1M_gbattista.jpg` (225 KB): Crop from Gio's photo 7245 (r1M gbattista), max 1200px.
+- `images/graves/crops/7245_r1R_pietro1843.jpg` (209 KB): Crop from Gio's photo 7245 (r1R pietro1843), max 1200px.
+- `images/graves/crops/7245_r2.jpg` (92 KB): Crop from Gio's photo 7245 (r2), max 1200px.
+- `images/graves/crops/7245_r2L_lorenzo.jpg` (127 KB): Crop from Gio's photo 7245 (r2L lorenzo), max 1200px.
+- `images/graves/crops/7245_r2M_maria1908.jpg` (149 KB): Crop from Gio's photo 7245 (r2M maria1908), max 1200px.
+- `images/graves/crops/7245_r2R_delponte.jpg` (154 KB): Crop from Gio's photo 7245 (r2R delponte), max 1200px.
+- `images/graves/crops/7245_r3.jpg` (96 KB): Crop from Gio's photo 7245 (r3), max 1200px.
+- `images/graves/crops/7245_r3L_pietro1887.jpg` (133 KB): Crop from Gio's photo 7245 (r3L pietro1887), max 1200px.
+- `images/graves/crops/7245_r3M_costa.jpg` (120 KB): Crop from Gio's photo 7245 (r3M costa), max 1200px.
+- `images/graves/crops/7245_r4.jpg` (94 KB): Crop from Gio's photo 7245 (r4), max 1200px.
+- `images/graves/crops/7245_r4L_frac_ant.jpg` (198 KB): Crop from Gio's photo 7245 (r4L frac ant), max 1200px.
+- `images/graves/crops/7245_r4M_dagna.jpg` (168 KB): Crop from Gio's photo 7245 (r4M dagna), max 1200px.
+- `images/graves/crops/7246_grid.jpg` (301 KB): Crop from Gio's photo 7246 (grid), max 1200px.
+- `images/graves/crops/7246_rightcol.jpg` (225 KB): Crop from Gio's photo 7246 (rightcol), max 1200px.
+- `images/graves/crops/7247_antonio.jpg` (239 KB): Crop from Gio's photo 7247 (antonio), max 1200px.
+- `images/graves/crops/7247_francesco.jpg` (168 KB): Crop from Gio's photo 7247 (francesco), max 1200px.
+- `images/graves/crops/7247_giuseppe_metilde.jpg` (328 KB): Crop from Gio's photo 7247 (giuseppe metilde), max 1200px.
+- `images/graves/crops/7248_carmela.jpg` (98 KB): Crop from Gio's photo 7248 (carmela), max 1200px.
+- `images/graves/crops/7248_caterina.jpg` (108 KB): Crop from Gio's photo 7248 (caterina), max 1200px.
+- `images/graves/crops/7248_diego.jpg` (119 KB): Crop from Gio's photo 7248 (diego), max 1200px.
+- `images/graves/crops/7248_domenico_dagna.jpg` (137 KB): Crop from Gio's photo 7248 (domenico dagna), max 1200px.
+- `images/graves/crops/7248_ines_caterina.jpg` (171 KB): Crop from Gio's photo 7248 (ines caterina), max 1200px.
+- `images/graves/crops/7248_margherita.jpg` (122 KB): Crop from Gio's photo 7248 (margherita), max 1200px.
+- `images/graves/crops/7248_pietro_antonio.jpg` (154 KB): Crop from Gio's photo 7248 (pietro antonio), max 1200px.
+- `images/graves/crops/7248_pietro_doglioli.jpg` (149 KB): Crop from Gio's photo 7248 (pietro doglioli), max 1200px.
+- `images/graves/crops/7249_bot.jpg` (315 KB): Crop from Gio's photo 7249 (bot), max 1200px.
+- `images/graves/crops/7249_mid.jpg` (240 KB): Crop from Gio's photo 7249 (mid), max 1200px.
+- `images/graves/crops/7249_top.jpg` (174 KB): Crop from Gio's photo 7249 (top), max 1200px.
+- `images/graves/crops/7250_ferdinando.jpg` (430 KB): Crop from Gio's photo 7250 (ferdinando), max 1200px.
+- `images/graves/crops/7250_grimaldi_maria.jpg` (438 KB): Crop from Gio's photo 7250 (grimaldi maria), max 1200px.
+- `images/graves/crops/7250_michele.jpg` (335 KB): Crop from Gio's photo 7250 (michele), max 1200px.
+- `images/graves/crops/7250_right.jpg` (127 KB): Crop from Gio's photo 7250 (right), max 1200px.
+- `images/graves/crops/7250_vittorina.jpg` (325 KB): Crop from Gio's photo 7250 (vittorina), max 1200px.
+- `images/graves/crops/7251_names.jpg` (173 KB): Crop from Gio's photo 7251 (names), max 1200px.
+- `images/graves/crops/7252_angelo.jpg` (119 KB): Crop from Gio's photo 7252 (angelo), max 1200px.
+- `images/graves/crops/7252_botL.jpg` (150 KB): Crop from Gio's photo 7252 (botL), max 1200px.
+- `images/graves/crops/7252_botR.jpg` (138 KB): Crop from Gio's photo 7252 (botR), max 1200px.
+- `images/graves/crops/7252_topL.jpg` (158 KB): Crop from Gio's photo 7252 (topL), max 1200px.
+- `images/graves/crops/7252_topR.jpg` (126 KB): Crop from Gio's photo 7252 (topR), max 1200px.
+- `images/graves/crops/7253_giovanni.jpg` (400 KB): Crop from Gio's photo 7253 (giovanni), max 1200px.
+- `images/graves/crops/7254_mosca.jpg` (295 KB): Crop from Gio's photo 7254 (mosca), max 1200px.
+- `images/graves/crops/7255_antonio.jpg` (485 KB): Crop from Gio's photo 7255 (antonio), max 1200px.
+- `images/graves/crops/7255_stefano.jpg` (504 KB): Crop from Gio's photo 7255 (stefano), max 1200px.
+- `images/graves/crops/7256_antonio.jpg` (381 KB): Crop from Gio's photo 7256 (antonio), max 1200px.
+- `images/graves/crops/7256_caterina.jpg` (250 KB): Crop from Gio's photo 7256 (caterina), max 1200px.
+- `images/graves/crops/7256_ernestina.jpg` (313 KB): Crop from Gio's photo 7256 (ernestina), max 1200px.
+- `images/graves/crops/7257_angela.jpg` (416 KB): Crop from Gio's photo 7257 (angela), max 1200px.
+- `images/graves/crops/7258_ettore.jpg` (248 KB): Crop from Gio's photo 7258 (ettore), max 1200px.
+- `images/graves/crops/7258_ettore_dark.jpg` (228 KB): Crop from Gio's photo 7258 (ettore dark), max 1200px.
+- `images/graves/crops/7258_margherita.jpg` (285 KB): Crop from Gio's photo 7258 (margherita), max 1200px.
+- `images/graves/crops/7258_margherita_dark.jpg` (265 KB): Crop from Gio's photo 7258 (margherita dark), max 1200px.
+- `images/graves/manifest.json` (3 KB): List of the 35 original HEIC photos from Gio's Google Drive folder (file name, Drive id, size).
