@@ -252,6 +252,10 @@ def check_map(people):
         "woods-hole": r"woods hole",
         "barnstable-county": r"barnstable",
         "adirondacks": r"adirondacks",
+        "montreal": r"\bmontreal\b",
+        "greenwich": r"\bgreenwich\b",
+        "flushing": r"\bflushing\b",
+        "pinelawn": r"\bpinelawn\b",
     }
     expect = {
         "misilmeri": (38.0352205, 13.4514041),
@@ -277,6 +281,10 @@ def check_map(people):
         "woods-hole": (41.5238752, -70.6694015),
         "barnstable-county": (41.7016936, -70.3036163),
         "adirondacks": (43.9580650, -74.3207654),
+        "montreal": (45.50884, -73.554),
+        "greenwich": (41.0262, -73.6282),
+        "flushing": (40.7654, -73.8318),
+        "pinelawn": (40.7456, -73.3912),
     }
     word_re = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’-]*")
 
@@ -348,9 +356,11 @@ def check_map(people):
             errors.append(f"{pid} is not in Italy")
         elif group == "united-states" and not (24 < place["lat"] < 50 and -85 < place["lng"] < -66):
             errors.append(f"{pid} is not in the eastern United States")
+        elif group == "canada" and not (45 < place["lat"] < 46 and -75 < place["lng"] < -73):
+            errors.append(f"{pid} is not in Montreal")
         elif group == "argentina" and not (place["lat"] < 0 and place["lng"] < -50):
             errors.append(f"{pid} is not in Argentina")
-        elif group not in {"italy", "united-states", "argentina"}:
+        elif group not in {"italy", "united-states", "argentina", "canada"}:
             errors.append(f"{pid} has group {group!r}")
         if place.get("role") not in {"lived", "port", "mailing", "region", "visit"}:
             errors.append(f"{pid} has role {place.get('role')!r}")

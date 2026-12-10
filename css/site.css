@@ -667,6 +667,28 @@ input[type="search"] { width: min(100%, 28rem); }
 }
 .key-item { display: inline-flex; align-items: center; gap: 0.4rem; font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 0.95rem; }
 
+.voyage, .house, .stone, .question {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 0.9rem 1rem 1rem;
+  margin: 0.8rem 0;
+  box-shadow: var(--shadow);
+}
+.voyage-grid, .house-grid, .town-grid {
+  display: grid;
+  gap: 0.8rem;
+}
+.town-grid img, .voyage img, .stone img { border-radius: 12px; }
+.credits { font-size: 1rem; color: var(--ink-soft); }
+.not-ours {
+  border: 1.5px dashed var(--plum);
+  background: var(--story-bg);
+}
+@media (min-width: 800px) {
+  .voyage-grid, .house-grid { grid-template-columns: 1fr 1fr; }
+  .town-grid { grid-template-columns: 1fr 1fr; }
+}
 .map-page { max-width: 90rem; }
 .map-page h1 { margin-bottom: 0.35rem; }
 .map-page .lede { margin-top: 0; font-size: 1.2rem; }

@@ -136,7 +136,8 @@ function build(data, expanded) {
 
   const tommaso = add("tommaso-borgese", taX, y(4));
   const angela = add("angela-portanova", taX + CARD_W + SPOUSE, y(4));
-  const rose = add("rose-farrinella", roseX, y(4));
+  const frank = add("frank-farinella", roseX, y(4));
+  const rose = add("rose-farrinella", roseX + CARD_W + SPOUSE, y(4));
 
   const geLeft = giovanniX;
   const geRight = elisaX + CARD_W;
@@ -153,6 +154,10 @@ function build(data, expanded) {
   const luciaX = mariaC - taW / 2;
   const lucia = add("lucia-cherry", luciaX, y(5));
   const husband = add("della-costanza-husband", luciaX + CARD_W + SPOUSE, y(5));
+  const higher = y(4) - ROW * 2;
+  const francesco = add("francesco-saracco", angeloX + (CARD_W + SPOUSE) / 2, higher);
+  const fortunato = add("fortunato-mariotti", enricoX, higher);
+  const filomena = add("filomena-mariotti", enricoX + CARD_W + SPOUSE, higher);
 
   const pjMid = marriageMid(paul, josephine);
   const geMid = marriageMid(giovanni, elisa);
@@ -177,11 +182,15 @@ function build(data, expanded) {
   marry(wires, data, "union-angelo-palmarina", angelo, palmarina);
   marry(wires, data, "union-maria-enrico", enrico, maria);
   marry(wires, data, "union-lucia", lucia, husband);
+  marry(wires, data, "union-rose", frank, rose);
+  marry(wires, data, "union-fortunato-filomena", fortunato, filomena);
   marry(wires, data, "union-tom-gloria", tom, gloria);
   marry(wires, data, "union-andrew-jeanne", andrew, jeanne);
 
   descend(wires, buttons, data, "union-tommaso-angela", [tommaso, angela], [paul], "paul-borgese", taSibsPlace);
-  descend(wires, buttons, data, "union-rose", [rose], [josephine], "josephine-farinella");
+  descend(wires, buttons, data, "union-rose", [frank, rose], [josephine], "josephine-farinella");
+  descend(wires, buttons, data, "union-francesco-saracco", [francesco], [angelo], "angelo-saracco");
+  descend(wires, buttons, data, "union-fortunato-filomena", [fortunato, filomena], [enrico], "enrico-mariotti");
   descend(wires, buttons, data, "union-angelo-palmarina", [angelo, palmarina], [giovanni], "giovanni-saracco");
   descend(wires, buttons, data, "union-maria-enrico", [enrico, maria], [elisa], "elisa-mariotti");
   descend(wires, buttons, data, "union-lucia", [lucia, husband], [maria], "maria-della-costanza");

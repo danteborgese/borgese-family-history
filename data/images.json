@@ -43,5 +43,113 @@
     "date": "1892",
     "caption": "Annual birth index for Misilmeri, 1892, FamilySearch film 1915961. Borgese fathers named here include Domenico, Giuseppe, Giovanni, Giusto, Sebastiano, Giosafat, and Antonino. Tommaso is not among them. This is a search page, not a birth record for our family. Other years in the same volume were not all read.",
     "sourceId": "src-misilmeri-index"
+  },
+  {
+    "id": "img-act-top",
+    "file": "assets/records/birth-act/act-top.jpg",
+    "alt": "Top half of Giovanni Saracco's 1903 birth act from Castelnuovo Belbo.",
+    "title": "Birth act, top half",
+    "date": "4 June 1903",
+    "caption": "Castelnuovo Belbo birth act no. 38, top half. Angelo Saracco declares the birth of Giovanni. Palmerina Soave is the mother. Francesco is named as Angelo's late father.",
+    "sourceId": "src-birth-act-1903"
+  },
+  {
+    "id": "img-act-bottom",
+    "file": "assets/records/birth-act/act-bottom.jpg",
+    "alt": "Bottom half of Giovanni Saracco's 1903 birth act, with signatures.",
+    "title": "Birth act, bottom half",
+    "date": "7 June 1903",
+    "caption": "Bottom half of the same act: witnesses and signatures. Certified copies were mailed to Andrew Borgese and photographed 9 December 2026.",
+    "sourceId": "src-birth-act-1903"
+  },
+  {
+    "id": "img-act-extract",
+    "file": "assets/records/birth-act/extract.jpg",
+    "alt": "Multilingual birth extract for Giovanni Saracco, born 4 June 1903.",
+    "title": "Birth extract",
+    "date": "Issued 6 February 2026",
+    "caption": "Formula A extract. SARACCO Giovanni, born 04/06/1903 at Castelnuovo Belbo. Father SARACCO Angelo. Mother SOAVE Palmerina. No annotations.",
+    "sourceId": "src-birth-act-1903"
+  },
+  {
+    "id": "img-act-full",
+    "file": "assets/records/birth-act/full-act.jpg",
+    "alt": "Certified photocopy of the full 1903 birth act for Giovanni Saracco.",
+    "title": "Full birth act",
+    "date": "Conforming copy 13 February 2026",
+    "caption": "The full act, both halves, certified as a conforming copy on 13 February 2026.",
+    "sourceId": "src-birth-act-1903"
+  },
+  {
+    "id": "img-obit-tom-1",
+    "file": "assets/records/obits/borgese_1005_p2_part1-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Thomas A. Borgese, 10 June 2005, with neighboring articles cropped away.",
+    "title": "Thomas A. Borgese obituary, part 1",
+    "date": "10 June 2005",
+    "caption": "Falmouth Enterprise, 10 June 2005, page 2. Only his column is shown. Towns after living relatives' names were already blacked out on the clipping. Street addresses for the funeral home and the church are not in this crop.",
+    "sourceId": "src-falmouth-tom-2005"
+  },
+  {
+    "id": "img-obit-tom-2",
+    "file": "assets/records/obits/borgese_1005_p2_part2-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Thomas A. Borgese, 10 June 2005, with neighboring articles cropped away.",
+    "title": "Thomas A. Borgese obituary, part 2",
+    "date": "10 June 2005",
+    "caption": "Falmouth Enterprise, 10 June 2005, page 2. Only his column is shown. Towns after living relatives' names were already blacked out on the clipping. Street addresses for the funeral home and the church are not in this crop.",
+    "sourceId": "src-falmouth-tom-2005"
+  },
+  {
+    "id": "img-obit-tom-3",
+    "file": "assets/records/obits/borgese_1005_p2_part3-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Thomas A. Borgese, 10 June 2005, with neighboring articles cropped away.",
+    "title": "Thomas A. Borgese obituary, part 3",
+    "date": "10 June 2005",
+    "caption": "Falmouth Enterprise, 10 June 2005, page 2. Only his column is shown. Towns after living relatives' names were already blacked out on the clipping. Street addresses for the funeral home and the church are not in this crop.",
+    "sourceId": "src-falmouth-tom-2005"
+  },
+  {
+    "id": "img-obit-tom-4",
+    "file": "assets/records/obits/borgese_1005_p2_part4-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Thomas A. Borgese, 10 June 2005, with neighboring articles cropped away.",
+    "title": "Thomas A. Borgese obituary, part 4",
+    "date": "10 June 2005",
+    "caption": "Falmouth Enterprise, 10 June 2005, page 2. Only his column is shown. Towns after living relatives' names were already blacked out on the clipping. Street addresses for the funeral home and the church are not in this crop.",
+    "sourceId": "src-falmouth-tom-2005"
+  },
+  {
+    "id": "img-obit-elisa-1",
+    "file": "assets/records/obits/saracco_20100831_p2_part1-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Elisa Saracco, 31 August 2010, with neighboring articles cropped away.",
+    "title": "Elisa Saracco obituary, part 1",
+    "date": "31 August 2010",
+    "caption": "Falmouth Enterprise, 31 August 2010, page 2. Only her column is shown. Towns after living relatives' names were already blacked out. The donation street address is not in this crop.",
+    "sourceId": "src-falmouth-elisa-2010"
+  },
+  {
+    "id": "img-obit-elisa-2",
+    "file": "assets/records/obits/saracco_20100831_p2_part2-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Elisa Saracco, 31 August 2010, with neighboring articles cropped away.",
+    "title": "Elisa Saracco obituary, part 2",
+    "date": "31 August 2010",
+    "caption": "Falmouth Enterprise, 31 August 2010, page 2. Only her column is shown. Towns after living relatives' names were already blacked out. The donation street address is not in this crop.",
+    "sourceId": "src-falmouth-elisa-2010"
+  },
+  {
+    "id": "img-obit-elisa-3",
+    "file": "assets/records/obits/saracco_20100831_p2_part3-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Elisa Saracco, 31 August 2010, with neighboring articles cropped away.",
+    "title": "Elisa Saracco obituary, part 3",
+    "date": "31 August 2010",
+    "caption": "Falmouth Enterprise, 31 August 2010, page 2. Only her column is shown. Towns after living relatives' names were already blacked out. The donation street address is not in this crop.",
+    "sourceId": "src-falmouth-elisa-2010"
+  },
+  {
+    "id": "img-obit-elisa-4",
+    "file": "assets/records/obits/saracco_20100831_p2_part4-column.jpg",
+    "alt": "Column from the Falmouth Enterprise obituary of Elisa Saracco, 31 August 2010, with neighboring articles cropped away.",
+    "title": "Elisa Saracco obituary, part 4",
+    "date": "31 August 2010",
+    "caption": "Falmouth Enterprise, 31 August 2010, page 2. Only her column is shown. Towns after living relatives' names were already blacked out. The donation street address is not in this crop.",
+    "sourceId": "src-falmouth-elisa-2010"
   }
 ]

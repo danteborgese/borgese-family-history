@@ -280,14 +280,17 @@
   {
     "id": "union-rose",
     "partners": [
+      "frank-farinella",
       "rose-farrinella"
     ],
     "children": [
       {
         "id": "josephine-farinella",
-        "confidence": "likely",
+        "confidence": "confirmed",
         "sourceIds": [
-          "src-census-1950"
+          "src-ancestry-josephine-birth",
+          "src-census-1950",
+          "src-ancestry-census-1910-farinella"
         ]
       },
       {
@@ -435,5 +438,46 @@
     ],
     "label": "Married",
     "orderNote": "The brother's tree lists Gio as the child of Andrew and Jeanne, and the video notes call Andrew Dante's father. Nana calls Gio Dante's brother. Dante also mentioned someone named Joan, who is not identified and has no card."
+  },
+  {
+    "id": "union-francesco-saracco",
+    "partners": [
+      "francesco-saracco"
+    ],
+    "children": [
+      {
+        "id": "angelo-saracco",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-birth-act-1903"
+        ]
+      }
+    ],
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-birth-act-1903"
+    ],
+    "label": "Angelo's father, the late Francesco, on the 1903 birth act. Angelo's mother is not named."
+  },
+  {
+    "id": "union-fortunato-filomena",
+    "partners": [
+      "fortunato-mariotti",
+      "filomena-mariotti"
+    ],
+    "children": [
+      {
+        "id": "enrico-mariotti",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-enrico-death"
+        ]
+      }
+    ],
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-enrico-death"
+    ],
+    "label": "Named as Enrico's parents on his 1939 death index. Her birth surname is not in the notes."
   }
 ]

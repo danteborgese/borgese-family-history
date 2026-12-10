@@ -15,7 +15,10 @@
           "generation": 3,
           "part": "birth",
           "confidence": "confirmed",
-          "sourceIds": ["src-petition-1938", "src-draft-1942"],
+          "sourceIds": [
+            "src-petition-1938",
+            "src-draft-1942"
+          ],
           "blurb": "The 1938 petition says Misilmeri, December 15, 1895. The 1942 draft card says December 15, 1895, Italy."
         },
         {
@@ -24,7 +27,9 @@
           "part": "birth-alternate",
           "index": 0,
           "confidence": "confirmed",
-          "sourceIds": ["src-marriage-1927"],
+          "sourceIds": [
+            "src-marriage-1927"
+          ],
           "blurb": "The April 24, 1927 marriage record says Paolo was 31, which points to about 1896, and it spells the town Miselmeri."
         },
         {
@@ -33,7 +38,10 @@
           "part": "fact",
           "label": "Arrival",
           "confidence": "confirmed",
-          "sourceIds": ["src-ellis-1921", "src-petition-1938"],
+          "sourceIds": [
+            "src-ellis-1921",
+            "src-petition-1938"
+          ],
           "blurb": "He arrived in New York on February 3, 1921, on the ship Sofia, under the name Paolo Borgese. He had sailed from Palermo. The passenger list says he was 25, single, from Misilmeri, and names his father Tommaso and a cousin, Carlo Mirto."
         },
         {
@@ -41,7 +49,10 @@
           "generation": 3,
           "part": "birth",
           "confidence": "likely",
-          "sourceIds": ["src-ship-1905", "src-ship-1912"],
+          "sourceIds": [
+            "src-ship-1905",
+            "src-ship-1912"
+          ],
           "blurb": "The lists say he lived in Misilmeri. They do not say the birth town in so many words."
         },
         {
@@ -50,7 +61,9 @@
           "part": "fact",
           "label": "1905 arrival",
           "confidence": "likely",
-          "sourceIds": ["src-ship-1905"],
+          "sourceIds": [
+            "src-ship-1905"
+          ],
           "blurb": "Giovanni Borgese, 19, residence Misilmeri, arrived June 12, 1905, on the Equita from Naples."
         },
         {
@@ -59,8 +72,21 @@
           "part": "fact",
           "label": "1912 arrival",
           "confidence": "likely",
-          "sourceIds": ["src-ship-1912"],
+          "sourceIds": [
+            "src-ship-1912"
+          ],
           "blurb": "Giovanni Borgese, 26, single, residence Misilmeri, arrived July 12, 1912, on the San Giorgio from Palermo."
+        },
+        {
+          "personId": "tommaso-borgese",
+          "generation": 4,
+          "part": "fact",
+          "label": "Of Misilmeri, on the Sofia index",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-sofia-1921"
+          ],
+          "blurb": "The Ancestry index says the father, Tommaso Borgese, was of Misilmeri."
         }
       ]
     },
@@ -78,7 +104,10 @@
           "part": "fact",
           "label": "Arrival",
           "confidence": "confirmed",
-          "sourceIds": ["src-ellis-1921", "src-petition-1938"],
+          "sourceIds": [
+            "src-ellis-1921",
+            "src-petition-1938"
+          ],
           "blurb": "He arrived in New York on February 3, 1921, on the ship Sofia, under the name Paolo Borgese. He had sailed from Palermo. The passenger list says he was 25, single, from Misilmeri, and names his father Tommaso and a cousin, Carlo Mirto."
         },
         {
@@ -87,7 +116,9 @@
           "part": "fact",
           "label": "1912 arrival",
           "confidence": "likely",
-          "sourceIds": ["src-ship-1912"],
+          "sourceIds": [
+            "src-ship-1912"
+          ],
           "blurb": "Giovanni Borgese, 26, single, residence Misilmeri, arrived July 12, 1912, on the San Giorgio from Palermo."
         }
       ]
@@ -106,7 +137,9 @@
           "part": "fact",
           "label": "1905 arrival",
           "confidence": "likely",
-          "sourceIds": ["src-ship-1905"],
+          "sourceIds": [
+            "src-ship-1905"
+          ],
           "blurb": "Giovanni Borgese, 19, residence Misilmeri, arrived June 12, 1905, on the Equita from Naples."
         }
       ]
@@ -124,9 +157,14 @@
           "personId": "giovanni-saracco",
           "generation": 3,
           "part": "birth",
-          "confidence": "likely",
-          "sourceIds": ["src-elisa-petition-1942", "src-john-petition-1937", "src-marriage-1925-saracco"],
-          "blurb": "Castelnuovo Belbo, Italy. John's 1937 petition index and Elisa's petition say Castelnuovo Belbo. The 1925 marriage index spells the town Castelimaro Belbo."
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-birth-act-1903",
+            "src-elisa-petition-1942",
+            "src-john-petition-1937",
+            "src-marriage-1925-saracco"
+          ],
+          "blurb": "Castelnuovo Belbo, Italy. The 1925 marriage index still spells the town Castelimaro Belbo."
         },
         {
           "personId": "giovanni-saracco",
@@ -135,7 +173,13 @@
           "label": "The town",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-elisa-petition-1942", "src-john-petition-1937", "src-marriage-1925-saracco", "src-nana-call", "src-nana-video"],
+          "sourceIds": [
+            "src-elisa-petition-1942",
+            "src-john-petition-1937",
+            "src-marriage-1925-saracco",
+            "src-nana-call",
+            "src-nana-video"
+          ],
           "blurb": "Castelnuovo Belbo, in Piedmont. Nana translated it as Newcastle by the stream. The 1925 marriage index spells it Castelimaro Belbo. Both spellings are kept."
         },
         {
@@ -143,7 +187,9 @@
           "generation": 4,
           "part": "death",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video"],
+          "sourceIds": [
+            "src-nana-video"
+          ],
           "blurb": "Castelnuovo Belbo, Piedmont, Italy. The calendar year was not given."
         },
         {
@@ -152,7 +198,9 @@
           "part": "fact",
           "label": "Outsider",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-call"],
+          "sourceIds": [
+            "src-nana-call"
+          ],
           "blurb": "He had either a brother or a cousin in Turin (Torino). He visited them and took only Nana's father. They came back with good things the family in Castelnuovo Belbo did not have."
         },
         {
@@ -161,7 +209,11 @@
           "part": "fact",
           "label": "Name",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video", "src-nana-call", "src-brother-tree"],
+          "sourceIds": [
+            "src-nana-video",
+            "src-nana-call",
+            "src-brother-tree"
+          ],
           "blurb": "The December 5 transcript has \"Solave\" as a name that filled the cemetery in Castelnuovo Belbo. That is kept as a likely mishearing of Soave, not as a second family."
         },
         {
@@ -170,11 +222,22 @@
           "part": "fact",
           "label": "The year in Castelnuovo Belbo",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video"],
+          "sourceIds": [
+            "src-nana-video"
+          ],
           "also": [
-            {"personId": "angelo-saracco", "generation": 4},
-            {"personId": "palmarina-soave", "generation": 4},
-            {"personId": "giovanni-saracco", "generation": 3}
+            {
+              "personId": "angelo-saracco",
+              "generation": 4
+            },
+            {
+              "personId": "palmarina-soave",
+              "generation": 4
+            },
+            {
+              "personId": "giovanni-saracco",
+              "generation": 3
+            }
           ],
           "blurb": "Nana remembers a stay of about 10 or 11 months in Castelnuovo Belbo during the Depression."
         },
@@ -184,7 +247,10 @@
           "part": "fact",
           "label": "What Nana remembers",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-call", "src-nana-video"],
+          "sourceIds": [
+            "src-nana-call",
+            "src-nana-video"
+          ],
           "blurb": "In the 2024 video she said about a couple of years, in Castelnuovo Belbo in Piedmont, and a big house with land and a big balcony, not far from the parents."
         }
       ]
@@ -203,7 +269,9 @@
           "part": "fact",
           "label": "Outsider",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-call"],
+          "sourceIds": [
+            "src-nana-call"
+          ],
           "blurb": "He had either a brother or a cousin in Turin (Torino). He visited them and took only Nana's father. They came back with good things the family in Castelnuovo Belbo did not have."
         }
       ]
@@ -222,7 +290,14 @@
           "generation": 3,
           "part": "birth",
           "confidence": "confirmed",
-          "sourceIds": ["src-elisa-petition-1942", "src-ssdi-elisa", "src-john-petition-1937", "src-marriage-1925-saracco", "src-cattolica-1906", "src-cattolica-1907"],
+          "sourceIds": [
+            "src-elisa-petition-1942",
+            "src-ssdi-elisa",
+            "src-john-petition-1937",
+            "src-marriage-1925-saracco",
+            "src-cattolica-1906",
+            "src-cattolica-1907"
+          ],
           "blurb": "Pesaro, Italy. Family story said Cattolica; no record says so, and Cattolica's 1906 and 1907 birth indexes have no Mariotti."
         },
         {
@@ -232,8 +307,19 @@
           "label": "Arrival in New York",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-elisa-petition-1942", "src-verdi-1922", "src-nana-call", "src-nana-video", "src-ship-verdi"],
-          "also": [{"personId": "maria-della-costanza", "generation": 4}],
+          "sourceIds": [
+            "src-elisa-petition-1942",
+            "src-verdi-1922",
+            "src-nana-call",
+            "src-nana-video",
+            "src-ship-verdi"
+          ],
+          "also": [
+            {
+              "personId": "maria-della-costanza",
+              "generation": 4
+            }
+          ],
           "blurb": "She arrived in New York on September 8, 1922, on the SS Giuseppe Verdi from Genoa. Her last residence was Pesaro. Both stay: September 8 is the arrival on the list and on her petition. August 25 is the sailing date she read from a paper that has not been photographed."
         },
         {
@@ -241,7 +327,9 @@
           "generation": 4,
           "part": "birth",
           "confidence": "likely",
-          "sourceIds": ["src-enrico-declaration-1921"],
+          "sourceIds": [
+            "src-enrico-declaration-1921"
+          ],
           "blurb": "Pesaro, Italy. The 1921 index spells it Pasaro."
         },
         {
@@ -250,7 +338,9 @@
           "part": "fact",
           "label": "1921 declaration",
           "confidence": "likely",
-          "sourceIds": ["src-enrico-declaration-1921"],
+          "sourceIds": [
+            "src-enrico-declaration-1921"
+          ],
           "blurb": "The index spells the birthplace Pasaro. The image was not opened, so this stays likely."
         },
         {
@@ -259,7 +349,10 @@
           "part": "fact",
           "label": "Named on a 1922 passenger list",
           "confidence": "confirmed",
-          "sourceIds": ["src-verdi-1922", "src-nana-video"],
+          "sourceIds": [
+            "src-verdi-1922",
+            "src-nana-video"
+          ],
           "blurb": "On the Giuseppe Verdi list of September 8, 1922, the relative left behind is the grandmother, Lucia Della Costanza of Pesaro."
         },
         {
@@ -268,8 +361,15 @@
           "part": "fact",
           "label": "On the 1922 ship with Elisa",
           "confidence": "confirmed",
-          "sourceIds": ["src-verdi-1922"],
-          "also": [{"personId": "elisa-mariotti", "generation": 3}],
+          "sourceIds": [
+            "src-verdi-1922"
+          ],
+          "also": [
+            {
+              "personId": "elisa-mariotti",
+              "generation": 3
+            }
+          ],
           "blurb": "The passenger-list image for the SS Giuseppe Verdi, arrived New York on September 8, 1922, shows Maria Della Costanza travelling with her daughter Elisa. The relative left behind in Pesaro is named as the grandmother, Lucia Della Costanza."
         }
       ]
@@ -289,7 +389,10 @@
           "part": "fact",
           "label": "Place",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-call", "src-verdi-1922"],
+          "sourceIds": [
+            "src-nana-call",
+            "src-verdi-1922"
+          ],
           "blurb": "Nana thinks the Cherry estate was near Pesaro, in a town she called Cattolica (she also said Catolica). She does not have birth or death dates for Lucia. The 1922 passenger list places a Lucia Della Costanza in Pesaro. It does not say Cattolica."
         },
         {
@@ -297,7 +400,9 @@
           "generation": 4,
           "part": "birth",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-call"],
+          "sourceIds": [
+            "src-nana-call"
+          ],
           "blurb": "Cattolica, near Pesaro, is the birthplace Nana gave. It is not from a birth record."
         }
       ]
@@ -316,7 +421,10 @@
           "part": "fact",
           "label": "The estate",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-call", "src-nana-video"],
+          "sourceIds": [
+            "src-nana-call",
+            "src-nana-video"
+          ],
           "blurb": "Nana said his family came from Pescara and were landowners. He wanted to leave for the United States and did not want to stay on the land."
         }
       ]
@@ -336,9 +444,43 @@
           "label": "Arrival in New York",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-elisa-petition-1942", "src-verdi-1922", "src-nana-call", "src-nana-video", "src-ship-verdi"],
-          "also": [{"personId": "maria-della-costanza", "generation": 4}],
+          "sourceIds": [
+            "src-elisa-petition-1942",
+            "src-verdi-1922",
+            "src-nana-call",
+            "src-nana-video",
+            "src-ship-verdi"
+          ],
+          "also": [
+            {
+              "personId": "maria-della-costanza",
+              "generation": 4
+            }
+          ],
           "blurb": "She arrived in New York on September 8, 1922, on the SS Giuseppe Verdi from Genoa. Her last residence was Pesaro. Both stay: September 8 is the arrival on the list and on her petition. August 25 is the sailing date she read from a paper that has not been photographed."
+        },
+        {
+          "personId": "giovanni-saracco",
+          "generation": 3,
+          "part": "fact",
+          "label": "Arrival on the Roma",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-roma-1927"
+          ],
+          "blurb": "He arrived in New York on 22 January 1927 on the ship Roma from Genoa."
+        },
+        {
+          "personId": "enrico-mariotti",
+          "generation": 4,
+          "part": "fact",
+          "label": "Arrived from Genoa, 1911",
+          "confidence": "confirmed",
+          "conflict": true,
+          "sourceIds": [
+            "src-ancestry-enrico-1911"
+          ],
+          "blurb": "A declaration index says he arrived on 15 April 1911 from Genoa."
         }
       ]
     },
@@ -357,7 +499,10 @@
           "part": "fact",
           "label": "Argentina",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-call", "src-nana-video"],
+          "sourceIds": [
+            "src-nana-call",
+            "src-nana-video"
+          ],
           "blurb": "Nana said the older brother emigrated to Argentina, married, had two children whose names she did not give, and owned a factory that made cardboard boxes. In the 2024 video she said Buenos Aires (the caption hears \"Buenos Iris\")."
         }
       ]
@@ -376,7 +521,10 @@
           "part": "fact",
           "label": "Arrival",
           "confidence": "confirmed",
-          "sourceIds": ["src-ellis-1921", "src-petition-1938"],
+          "sourceIds": [
+            "src-ellis-1921",
+            "src-petition-1938"
+          ],
           "blurb": "He arrived in New York on February 3, 1921, on the ship Sofia, under the name Paolo Borgese. He had sailed from Palermo. The passenger list says he was 25, single, from Misilmeri, and names his father Tommaso and a cousin, Carlo Mirto."
         },
         {
@@ -385,7 +533,12 @@
           "part": "fact",
           "label": "Work and home in the records",
           "confidence": "confirmed",
-          "sourceIds": ["src-petition-1938", "src-draft-1942", "src-census-1940", "src-census-1950"],
+          "sourceIds": [
+            "src-petition-1938",
+            "src-draft-1942",
+            "src-census-1940",
+            "src-census-1950"
+          ],
           "blurb": "The petition calls him a baker and gives his home in New York."
         },
         {
@@ -395,8 +548,19 @@
           "label": "Arrival in New York",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-elisa-petition-1942", "src-verdi-1922", "src-nana-call", "src-nana-video", "src-ship-verdi"],
-          "also": [{"personId": "maria-della-costanza", "generation": 4}],
+          "sourceIds": [
+            "src-elisa-petition-1942",
+            "src-verdi-1922",
+            "src-nana-call",
+            "src-nana-video",
+            "src-ship-verdi"
+          ],
+          "also": [
+            {
+              "personId": "maria-della-costanza",
+              "generation": 4
+            }
+          ],
           "blurb": "She arrived in New York on September 8, 1922, on the SS Giuseppe Verdi from Genoa. Her last residence was Pesaro. Both stay: September 8 is the arrival on the list and on her petition. August 25 is the sailing date she read from a paper that has not been photographed."
         },
         {
@@ -405,8 +569,15 @@
           "part": "fact",
           "label": "On the 1922 ship with Elisa",
           "confidence": "confirmed",
-          "sourceIds": ["src-verdi-1922"],
-          "also": [{"personId": "elisa-mariotti", "generation": 3}],
+          "sourceIds": [
+            "src-verdi-1922"
+          ],
+          "also": [
+            {
+              "personId": "elisa-mariotti",
+              "generation": 3
+            }
+          ],
           "blurb": "The passenger-list image for the SS Giuseppe Verdi, arrived New York on September 8, 1922, shows Maria Della Costanza travelling with her daughter Elisa. The relative left behind in Pesaro is named as the grandmother, Lucia Della Costanza."
         },
         {
@@ -414,7 +585,9 @@
           "generation": 3,
           "part": "birth",
           "confidence": "confirmed",
-          "sourceIds": ["src-petition-1938"],
+          "sourceIds": [
+            "src-petition-1938"
+          ],
           "blurb": "Paul's 1938 petition says Josephine was born in New York on January 18, 1904."
         },
         {
@@ -423,7 +596,9 @@
           "part": "birth-alternate",
           "index": 0,
           "confidence": "confirmed",
-          "sourceIds": ["src-marriage-1927"],
+          "sourceIds": [
+            "src-marriage-1927"
+          ],
           "blurb": "The April 24, 1927 marriage record says the bride, Giuseppina Farinella, was 33, born in New York City."
         },
         {
@@ -431,7 +606,11 @@
           "generation": 2,
           "part": "birth",
           "confidence": "confirmed",
-          "sourceIds": ["src-petition-1938", "src-numident-tom", "src-numident-tom-sorted"],
+          "sourceIds": [
+            "src-petition-1938",
+            "src-numident-tom",
+            "src-numident-tom-sorted"
+          ],
           "blurb": "New York City. Paul's 1938 petition says Thomas was born January 21, 1929."
         },
         {
@@ -440,7 +619,9 @@
           "part": "fact",
           "label": "Work",
           "confidence": "confirmed",
-          "sourceIds": ["src-mbl"],
+          "sourceIds": [
+            "src-mbl"
+          ],
           "blurb": "He worked at Lehman College in the City University of New York and came to the Marine Biological Laboratory in Woods Hole."
         },
         {
@@ -448,8 +629,34 @@
           "generation": 3,
           "part": "death",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video"],
+          "sourceIds": [
+            "src-nana-video"
+          ],
           "blurb": "Nana could not recall the hospital's name. She said it was a well-known hospital in New York City."
+        },
+        {
+          "personId": "giovanni-saracco",
+          "generation": 3,
+          "part": "fact",
+          "label": "Arrival on the Roma",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-roma-1927"
+          ],
+          "blurb": "He arrived in New York on 22 January 1927 on the ship Roma from Genoa."
+        },
+        {
+          "personId": "elisa-mariotti",
+          "generation": 3,
+          "part": "fact",
+          "label": "A later crossing, Conte di Savoia",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-savoia-1934",
+            "src-elisa-rex-1934",
+            "src-elisa-savoia-1934"
+          ],
+          "blurb": "Elisa arrived in New York on 21 November 1934 on the Conte di Savoia."
         }
       ]
     },
@@ -467,8 +674,18 @@
           "part": "fact",
           "label": "Marriage",
           "confidence": "confirmed",
-          "sourceIds": ["src-marriage-1925-saracco", "src-elisa-petition-1942", "src-nana-call", "src-nana-video"],
-          "also": [{"personId": "giovanni-saracco", "generation": 3}],
+          "sourceIds": [
+            "src-marriage-1925-saracco",
+            "src-elisa-petition-1942",
+            "src-nana-call",
+            "src-nana-video"
+          ],
+          "also": [
+            {
+              "personId": "giovanni-saracco",
+              "generation": 3
+            }
+          ],
           "blurb": "She married Giovanni Saracco on August 30, 1925, in Manhattan. The certificate image was not available."
         },
         {
@@ -477,8 +694,16 @@
           "part": "fact",
           "label": "Marriage",
           "confidence": "confirmed",
-          "sourceIds": ["src-marriage-1927", "src-petition-1938"],
-          "also": [{"personId": "josephine-farinella", "generation": 3}],
+          "sourceIds": [
+            "src-marriage-1927",
+            "src-petition-1938"
+          ],
+          "also": [
+            {
+              "personId": "josephine-farinella",
+              "generation": 3
+            }
+          ],
           "blurb": "He married Josephine (Giuseppina) Farinella on April 24, 1927, in Manhattan."
         },
         {
@@ -487,10 +712,21 @@
           "part": "fact",
           "label": "Work and home in the records",
           "confidence": "confirmed",
-          "sourceIds": ["src-petition-1938", "src-draft-1942", "src-census-1940", "src-census-1950"],
+          "sourceIds": [
+            "src-petition-1938",
+            "src-draft-1942",
+            "src-census-1940",
+            "src-census-1950"
+          ],
           "also": [
-            {"personId": "josephine-farinella", "generation": 3},
-            {"personId": "thomas-borgese", "generation": 2}
+            {
+              "personId": "josephine-farinella",
+              "generation": 3
+            },
+            {
+              "personId": "thomas-borgese",
+              "generation": 2
+            }
           ],
           "blurb": "In 1940 the census places Paul, Josephine, and Thomas in Manhattan, in the same house since 1935."
         },
@@ -500,7 +736,9 @@
           "part": "fact",
           "label": "Homes, as Nana remembers them",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video"],
+          "sourceIds": [
+            "src-nana-video"
+          ],
           "blurb": "Early on, a tenement on the west side of Manhattan. No street numbers were given."
         },
         {
@@ -510,7 +748,10 @@
           "label": "Manhattan in 1930",
           "confidence": "likely",
           "conflict": true,
-          "sourceIds": ["src-census-1930-enrico", "src-enrico-declaration-1921"],
+          "sourceIds": [
+            "src-census-1930-enrico",
+            "src-enrico-declaration-1921"
+          ],
           "blurb": "The 1930 census index lists an Enrico Marriotti household in Manhattan. He is 51. The index spells the surname Marriotti. The census image was not opened. Both the age 51 and the 1878 birthday are kept."
         },
         {
@@ -519,7 +760,9 @@
           "part": "fact",
           "label": "1930 census index",
           "confidence": "possible",
-          "sourceIds": ["src-census-1930-enrico"],
+          "sourceIds": [
+            "src-census-1930-enrico"
+          ],
           "blurb": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Tessie is 21. The surname on the index is spelled Marriotti. The image was not opened. This is not proof she is Tersilla, called Pina."
         },
         {
@@ -528,7 +771,9 @@
           "part": "fact",
           "label": "1930 census index",
           "confidence": "possible",
-          "sourceIds": ["src-census-1930-enrico"],
+          "sourceIds": [
+            "src-census-1930-enrico"
+          ],
           "blurb": "Possible. In the 1930 index for Enrico Marriotti's Manhattan household, Ralph is 19. The surname on the index is spelled Marriotti. The image was not opened. This is not proof he is Raphael."
         }
       ]
@@ -548,7 +793,11 @@
           "part": "fact",
           "label": "Dressmaker",
           "confidence": "confirmed",
-          "sourceIds": ["src-elisa-petition-1942", "src-census-1950-saracco", "src-census-1940-saracco"],
+          "sourceIds": [
+            "src-elisa-petition-1942",
+            "src-census-1950-saracco",
+            "src-census-1940-saracco"
+          ],
           "blurb": "Her petition says she was a dressmaker in Long Island City."
         }
       ]
@@ -568,8 +817,21 @@
           "part": "fact",
           "label": "Homes, as Nana remembers them",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video"],
+          "sourceIds": [
+            "src-nana-video"
+          ],
           "blurb": "Then a small apartment in Astoria, Queens. No street numbers were given."
+        },
+        {
+          "personId": "giovanni-saracco",
+          "generation": 3,
+          "part": "fact",
+          "label": "Waiter in Astoria, 1940",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-census-1940-saracco"
+          ],
+          "blurb": "The 1940 census index says John Saracco was a waiter in Astoria, and that he was naturalized."
         }
       ]
     },
@@ -587,7 +849,12 @@
           "part": "fact",
           "label": "Work and home in the records",
           "confidence": "confirmed",
-          "sourceIds": ["src-petition-1938", "src-draft-1942", "src-census-1940", "src-census-1950"],
+          "sourceIds": [
+            "src-petition-1938",
+            "src-draft-1942",
+            "src-census-1940",
+            "src-census-1950"
+          ],
           "blurb": "The 1942 draft card gives a mailing address in Jackson Heights."
         }
       ]
@@ -607,7 +874,9 @@
           "part": "fact",
           "label": "Homes, as Nana remembers them",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video"],
+          "sourceIds": [
+            "src-nana-video"
+          ],
           "blurb": "Later a house in Forest Hills. No street numbers were given."
         }
       ]
@@ -626,8 +895,17 @@
           "part": "fact",
           "label": "Dressmaker",
           "confidence": "confirmed",
-          "sourceIds": ["src-elisa-petition-1942", "src-census-1950-saracco", "src-census-1940-saracco"],
-          "also": [{"personId": "giovanni-saracco", "generation": 3}],
+          "sourceIds": [
+            "src-elisa-petition-1942",
+            "src-census-1950-saracco",
+            "src-census-1940-saracco"
+          ],
+          "also": [
+            {
+              "personId": "giovanni-saracco",
+              "generation": 3
+            }
+          ],
           "blurb": "The 1940 census index places Elisa and John Saracco in Queens."
         },
         {
@@ -636,8 +914,18 @@
           "part": "fact",
           "label": "Work and home in the records",
           "confidence": "confirmed",
-          "sourceIds": ["src-petition-1938", "src-draft-1942", "src-census-1940", "src-census-1950"],
-          "also": [{"personId": "rose-farrinella", "generation": 4}],
+          "sourceIds": [
+            "src-petition-1938",
+            "src-draft-1942",
+            "src-census-1940",
+            "src-census-1950"
+          ],
+          "also": [
+            {
+              "personId": "rose-farrinella",
+              "generation": 4
+            }
+          ],
           "blurb": "In 1950 Paul is a son-in-law in the Queens household of Rose Farrinella."
         },
         {
@@ -646,11 +934,22 @@
           "part": "fact",
           "label": "The 1950 household",
           "confidence": "confirmed",
-          "sourceIds": ["src-census-1950"],
+          "sourceIds": [
+            "src-census-1950"
+          ],
           "also": [
-            {"personId": "paul-borgese", "generation": 3},
-            {"personId": "josephine-farinella", "generation": 3},
-            {"personId": "thomas-borgese", "generation": 2}
+            {
+              "personId": "paul-borgese",
+              "generation": 3
+            },
+            {
+              "personId": "josephine-farinella",
+              "generation": 3
+            },
+            {
+              "personId": "thomas-borgese",
+              "generation": 2
+            }
           ],
           "blurb": "Rose Farrinella, 70, born in Italy, is the head of a household in Queens. Paul Borgese, 53, is listed as her son-in-law. Josephine, 46, and Thomas Jr., 21, are in the same household. The spelling on the census is Farrinella."
         },
@@ -661,7 +960,10 @@
           "label": "A death record not yet opened",
           "confidence": "possible",
           "conflict": true,
-          "sourceIds": ["src-enrico-death-1939", "src-enrico-declaration-1921"],
+          "sourceIds": [
+            "src-enrico-death-1939",
+            "src-enrico-declaration-1921"
+          ],
           "blurb": "Possible. A New York City death record lists an Enrico Mariotti who died May 12, 1939, in Queens, born May 21, 1878. It has not been opened, and no link was supplied. His 1921 declaration index says he was born March 21, 1878. The days do not match. This may be a different man."
         },
         {
@@ -670,7 +972,10 @@
           "part": "fact",
           "label": "Marriage license",
           "confidence": "likely",
-          "sourceIds": ["src-marriage-1958", "src-nana-call"],
+          "sourceIds": [
+            "src-marriage-1958",
+            "src-nana-call"
+          ],
           "blurb": "A 1958 Queens marriage-license index lists the groom as Thomas Borgese. The certificate has not been seen, so this is likely, not confirmed."
         }
       ]
@@ -689,8 +994,16 @@
           "part": "fact",
           "label": "Waiter in 1950",
           "confidence": "likely",
-          "sourceIds": ["src-census-1950-saracco", "src-nana-video"],
-          "also": [{"personId": "elisa-mariotti", "generation": 3}],
+          "sourceIds": [
+            "src-census-1950-saracco",
+            "src-nana-video"
+          ],
+          "also": [
+            {
+              "personId": "elisa-mariotti",
+              "generation": 3
+            }
+          ],
           "blurb": "The 1950 census index says John Saracco was 46 and a waiter, in Queens Village, in the household with Elisa. The image was not opened, so this stays likely."
         }
       ]
@@ -709,7 +1022,12 @@
           "generation": 2,
           "part": "death",
           "confidence": "confirmed",
-          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom", "src-numident-tom-sorted", "src-aps-obit"],
+          "sourceIds": [
+            "src-falmouth-tom-2005",
+            "src-numident-tom",
+            "src-numident-tom-sorted",
+            "src-aps-obit"
+          ],
           "blurb": "Howard Beach, Queens, New York, in the Social Security file and in an obituary list."
         },
         {
@@ -719,7 +1037,13 @@
           "label": "Two death dates and two places",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
+          "sourceIds": [
+            "src-falmouth-tom-2005",
+            "src-numident-tom-sorted",
+            "src-aps-obit",
+            "src-chapman",
+            "src-findagrave-tom"
+          ],
           "blurb": "Howard Beach remains the place in the Social Security file."
         }
       ]
@@ -738,8 +1062,21 @@
           "generation": 3,
           "part": "death",
           "confidence": "likely",
-          "sourceIds": ["src-ssdi-paul", "src-ssdi-paul-sorted"],
+          "sourceIds": [
+            "src-ssdi-paul",
+            "src-ssdi-paul-sorted"
+          ],
           "blurb": "Last residence in the index: Hackensack, New Jersey. The day is not given."
+        },
+        {
+          "personId": "josephine-farinella",
+          "generation": 3,
+          "part": "death",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-josephine-death"
+          ],
+          "blurb": "Hackensack, New Jersey."
         }
       ]
     },
@@ -757,7 +1094,12 @@
           "generation": 2,
           "part": "death",
           "confidence": "confirmed",
-          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom", "src-numident-tom-sorted", "src-aps-obit"],
+          "sourceIds": [
+            "src-falmouth-tom-2005",
+            "src-numident-tom",
+            "src-numident-tom-sorted",
+            "src-aps-obit"
+          ],
           "blurb": "A Find a Grave search listing places him at Woods Hole, Massachusetts."
         },
         {
@@ -766,7 +1108,9 @@
           "part": "fact",
           "label": "Work",
           "confidence": "confirmed",
-          "sourceIds": ["src-mbl"],
+          "sourceIds": [
+            "src-mbl"
+          ],
           "blurb": "He worked at Lehman College in the City University of New York and came to the Marine Biological Laboratory in Woods Hole."
         },
         {
@@ -776,7 +1120,13 @@
           "label": "Two death dates and two places",
           "confidence": "confirmed",
           "conflict": true,
-          "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
+          "sourceIds": [
+            "src-falmouth-tom-2005",
+            "src-numident-tom-sorted",
+            "src-aps-obit",
+            "src-chapman",
+            "src-findagrave-tom"
+          ],
           "blurb": "The paper says he died of leukemia, of New York City and Woods Hole."
         }
       ]
@@ -795,7 +1145,10 @@
           "generation": 3,
           "part": "death",
           "confidence": "confirmed",
-          "sourceIds": ["src-falmouth-elisa-2010", "src-ssdi-elisa"],
+          "sourceIds": [
+            "src-falmouth-elisa-2010",
+            "src-ssdi-elisa"
+          ],
           "blurb": "last residence in the Social Security Death Index: Barnstable County, Massachusetts, ZIP 02543. The index spells the name Elise Saracco."
         }
       ]
@@ -814,8 +1167,105 @@
           "part": "fact",
           "label": "Work",
           "confidence": "family-story",
-          "sourceIds": ["src-nana-video"],
+          "sourceIds": [
+            "src-nana-video"
+          ],
           "blurb": "She thinks the trips were in the Adirondacks. The caption hears \"Adera,\" which is not certain."
+        }
+      ]
+    },
+    {
+      "id": "montreal",
+      "name": "Montreal",
+      "role": "lived",
+      "group": "canada",
+      "lat": 45.50884,
+      "lng": -73.554,
+      "claims": [
+        {
+          "personId": "enrico-mariotti",
+          "generation": 4,
+          "part": "fact",
+          "label": "Montreal, 1915",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-enrico-1915"
+          ],
+            "blurb": "An Ancestry index of a border crossing places him at Montreal in May 1915."
+        }
+      ]
+    },
+    {
+      "id": "greenwich",
+      "name": "Greenwich",
+      "region": "Connecticut",
+      "role": "lived",
+      "group": "united-states",
+      "lat": 41.0262,
+      "lng": -73.6282,
+      "claims": [
+        {
+          "personId": "enrico-mariotti",
+          "generation": 4,
+          "part": "fact",
+          "label": "Greenwich, Connecticut",
+          "confidence": "confirmed",
+          "conflict": true,
+          "sourceIds": [
+            "src-ancestry-enrico-draft",
+            "src-andrew-tree",
+            "src-enrico-declaration-1921"
+          ],
+          "blurb": "His World War I draft index places him in Greenwich, Connecticut."
+        }
+      ]
+    },
+    {
+      "id": "flushing",
+      "name": "Flushing",
+      "role": "lived",
+      "group": "united-states",
+      "lat": 40.7654,
+      "lng": -73.8318,
+      "claims": [
+        {
+          "personId": "giovanni-saracco",
+          "generation": 3,
+          "part": "fact",
+          "label": "Daily News, July 1969",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-john-obit",
+            "src-ancestry-john-ssdi",
+            "src-falmouth-elisa-2010",
+            "src-nana-video"
+          ],
+          "conflict": true,
+          "blurb": "A Social Security index gives a last residence in Flushing."
+        }
+      ]
+    },
+    {
+      "id": "pinelawn",
+      "name": "Pinelawn",
+      "region": "New York",
+      "role": "lived",
+      "group": "united-states",
+      "lat": 40.7456,
+      "lng": -73.3912,
+      "claims": [
+        {
+          "personId": "enrico-mariotti",
+          "generation": 4,
+          "part": "fact",
+          "label": "Death, 12 May 1939",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-enrico-death",
+            "src-enrico-death-1939"
+          ],
+          "conflict": true,
+          "blurb": "He was buried 15 May 1939 at St. Charles Cemetery in Pinelawn."
         }
       ]
     }
@@ -825,56 +1275,128 @@
       "id": "paul-1921",
       "role": "sailed",
       "confidence": "confirmed",
-      "stops": ["misilmeri", "palermo", "new-york"],
+      "stops": [
+        "misilmeri",
+        "palermo",
+        "new-york"
+      ],
       "refs": [
-        {"placeId": "palermo", "personId": "paul-borgese", "part": "fact", "label": "Arrival"}
+        {
+          "placeId": "palermo",
+          "personId": "paul-borgese",
+          "part": "fact",
+          "label": "Arrival"
+        }
       ]
     },
     {
       "id": "elisa-1922",
       "role": "sailed",
       "confidence": "confirmed",
-      "stops": ["pesaro", "genoa", "new-york"],
+      "stops": [
+        "pesaro",
+        "genoa",
+        "new-york"
+      ],
       "refs": [
-        {"placeId": "genoa", "personId": "elisa-mariotti", "part": "fact", "label": "Arrival in New York"}
+        {
+          "placeId": "genoa",
+          "personId": "elisa-mariotti",
+          "part": "fact",
+          "label": "Arrival in New York"
+        }
       ]
     },
     {
       "id": "giovanni-borgese-1905",
       "role": "sailed",
       "confidence": "likely",
-      "stops": ["misilmeri", "naples"],
+      "stops": [
+        "misilmeri",
+        "naples"
+      ],
       "refs": [
-        {"placeId": "naples", "personId": "giovanni-borgese-misilmeri", "part": "fact", "label": "1905 arrival"}
+        {
+          "placeId": "naples",
+          "personId": "giovanni-borgese-misilmeri",
+          "part": "fact",
+          "label": "1905 arrival"
+        }
       ]
     },
     {
       "id": "giovanni-borgese-1912",
       "role": "sailed",
       "confidence": "likely",
-      "stops": ["misilmeri", "palermo"],
+      "stops": [
+        "misilmeri",
+        "palermo"
+      ],
       "refs": [
-        {"placeId": "palermo", "personId": "giovanni-borgese-misilmeri", "part": "fact", "label": "1912 arrival"}
+        {
+          "placeId": "palermo",
+          "personId": "giovanni-borgese-misilmeri",
+          "part": "fact",
+          "label": "1912 arrival"
+        }
       ]
     },
     {
       "id": "turin-visit",
       "role": "visit",
       "confidence": "family-story",
-      "stops": ["castelnuovo-belbo", "turin"],
+      "stops": [
+        "castelnuovo-belbo",
+        "turin"
+      ],
       "refs": [
-        {"placeId": "turin", "personId": "angelo-saracco", "part": "fact", "label": "Outsider"}
+        {
+          "placeId": "turin",
+          "personId": "angelo-saracco",
+          "part": "fact",
+          "label": "Outsider"
+        }
       ]
     },
     {
       "id": "castelnuovo-stay",
       "role": "trip",
       "confidence": "family-story",
-      "stops": ["manhattan", "castelnuovo-belbo"],
+      "stops": [
+        "manhattan",
+        "castelnuovo-belbo"
+      ],
       "joinNote": "Around a childhood trip to Italy. Nana remembers a stay in Castelnuovo Belbo. Early on, a tenement on the west side of Manhattan.",
       "refs": [
-        {"placeId": "manhattan", "personId": "elisa-mariotti", "part": "fact", "label": "Homes, as Nana remembers them"},
-        {"placeId": "castelnuovo-belbo", "personId": "elisa-mariotti", "part": "fact", "label": "The year in Castelnuovo Belbo"}
+        {
+          "placeId": "manhattan",
+          "personId": "elisa-mariotti",
+          "part": "fact",
+          "label": "Homes, as Nana remembers them"
+        },
+        {
+          "placeId": "castelnuovo-belbo",
+          "personId": "elisa-mariotti",
+          "part": "fact",
+          "label": "The year in Castelnuovo Belbo"
+        }
+      ]
+    },
+    {
+      "id": "roma-1927",
+      "role": "sailed",
+      "confidence": "confirmed",
+      "stops": [
+        "genoa",
+        "new-york"
+      ],
+      "refs": [
+        {
+          "placeId": "genoa",
+          "personId": "giovanni-saracco",
+          "part": "fact",
+          "label": "Arrival on the Roma"
+        }
       ]
     }
   ],
@@ -909,7 +1431,7 @@
     },
     {
       "title": "Tommaso and Angela",
-      "text": "Tommaso Borgese and Angela Portanova are named as Paul's parents. The pages do not say which town they lived in. Misilmeri is Paul's birthplace and the residence on Giovanni Borgese's ship lists."
+      "text": "Tommaso Borgese is of Misilmeri on the 1921 passenger index, and that pin is his. Angela Portanova is named as Paul's mother. Her page does not say which town she lived in."
     },
     {
       "title": "Rose and the Farinellas in Italy",
@@ -921,7 +1443,7 @@
     },
     {
       "title": "Where a ship landed, when the page does not say",
-      "text": "The 1905 and 1912 lists say Giovanni Borgese of Misilmeri sailed from Naples and from Palermo. They do not name the port where he landed, so those lines stop. Elisa's 1934 indexes name the Rex and the Conte di Savoia. The images were not opened, and no port is named."
+      "text": "The 1905 and 1912 lists say Giovanni Borgese of Misilmeri sailed from Naples and from Palermo. They do not name the port where he landed, so those lines stop. Elisa's 1934 Conte di Savoia index names New York as the arrival and does not name the port she left, so there is no line. An older index for the Rex does not name a port either."
     },
     {
       "title": "A court, an office, and an employer",
@@ -929,7 +1451,7 @@
     },
     {
       "title": "Ellis Island",
-      "text": "Nana believes clerks at Ellis Island wrote John because Giovanni said Johnny. She framed it as what must have happened. No ship list for him is tied to this family, so Ellis Island is not pinned."
+      "text": "Nana believes clerks at Ellis Island wrote John because Giovanni said Johnny. She framed it as what must have happened. The 1927 Roma list is a later crossing and does not name Ellis Island, so Ellis Island is not pinned."
     },
     {
       "title": "Not this family",

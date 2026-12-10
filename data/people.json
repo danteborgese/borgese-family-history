@@ -153,17 +153,17 @@
       "note": "Nana said Maria died in 1959 at 76. She first said 78, then corrected it to 76. About 1883 is that age counted backward. It is not a recorded birthday."
     },
     "death": {
-      "date": "1959",
-      "place": "Place not given.",
-      "confidence": "family-story",
+      "date": "10 April 1959",
+      "place": "Queens, New York",
+      "confidence": "confirmed",
       "sourceIds": [
-        "src-nana-call"
+        "src-ancestry-maria-death"
       ],
-      "note": "Nana first said Maria was 78, then said she was 76 when she died, in 1959. Both numbers are kept. 76 is the one Nana corrected to.",
+      "note": "The New York City death index says Marie Mariotti, age 76, died 10 April 1959 in Queens. Nana said 1959, first at 78 and then at 76. The index matches the 76. An Ancestry subscription is needed to view the image.",
       "alternates": [
         {
           "date": "1959, at 78",
-          "detail": "Nana said 78 first, then changed it to 76.",
+          "detail": "Family story. Nana said 78 first, then changed it to 76.",
           "confidence": "family-story",
           "sourceIds": [
             "src-nana-call"
@@ -214,6 +214,25 @@
         "sourceIds": [
           "src-nana-call"
         ]
+      },
+      {
+        "label": "Giuseppe Verdi, the index",
+        "value": "An Ancestry index says she arrived 8 September 1922 on the Giuseppe Verdi from Genoa. She was 38, born in Pesaro, joining her husband Enrico. The mother left behind is Lucia Dela Costanza of Pesaro. Andrew Borgese's tree says her mother was Lucia Ceri. The manifest spelling and the tree spelling both stay. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-maria-verdi",
+          "src-andrew-tree"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "Cattolica, on the tree",
+        "value": "A note on the Ancestry tree, attributed to Gloria Borgese, says Maria's hometown was Cattolica, just north of Pesaro. That is a family story. The passenger list says Pesaro, and it says Lucia was of Pesaro. It does not say Cattolica.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-gloria-tree-notes",
+          "src-verdi-1922"
+        ]
       }
     ],
     "stories": [
@@ -260,10 +279,19 @@
       "note": "Declaration of intention, New York County, 1921, certificate 265029. The index says he was 43 and names a spouse Maria. The image was not opened. A New York City death record that has not been opened lists an Enrico Mariotti born May 21, 1878. The day of the month does not match. Both days are kept.",
       "alternates": [
         {
-          "date": "May 21, 1878",
-          "detail": "Possible. A New York City death record, not yet opened, lists an Enrico Mariotti who died May 12, 1939, in Queens, born May 21, 1878. It may be a different man. No link was supplied with the note.",
-          "confidence": "possible",
+          "date": "28 May 1878",
+          "detail": "Confirmed at index level. His World War I draft registration, read as an Ancestry index, says he was born 28 May 1878. It also says he had red hair and was in Greenwich, Connecticut. An Ancestry subscription is needed to view the image.",
+          "confidence": "confirmed",
           "sourceIds": [
+            "src-ancestry-enrico-draft"
+          ]
+        },
+        {
+          "date": "21 May 1878",
+          "detail": "Likely. Andrew Borgese's Ancestry tree says 21 May 1878. The tree is not a record. An unopened New York City death index had also said 21 May 1878. The 1921 declaration index says 21 March 1878.",
+          "confidence": "likely",
+          "sourceIds": [
+            "src-andrew-tree",
             "src-enrico-death-1939"
           ]
         }
@@ -341,6 +369,60 @@
           "src-enrico-death-1939",
           "src-enrico-declaration-1921"
         ]
+      },
+      {
+        "label": "Arrived from Genoa, 1911",
+        "value": "A declaration index of 20 March 1929 says he was born in Pesaro and arrived on 15 April 1911 from Genoa. This is a different declaration from the 1921 index already on this page. Both stay. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-enrico-1911"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "Montreal, 1915",
+        "value": "An Ancestry index of a Canada border crossing places him at Montreal in May 1915. The index line we read does not name a ship. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-enrico-1915"
+        ]
+      },
+      {
+        "label": "Greenwich, Connecticut",
+        "value": "His World War I draft index places him in Greenwich, Connecticut, and says he was born 28 May 1878, with red hair. The tree says 21 May 1878. The 1921 declaration index says 21 March 1878. All three days stay.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-enrico-draft",
+          "src-andrew-tree",
+          "src-enrico-declaration-1921"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "Henry, in the 1925 census",
+        "value": "The 1925 New York State census index lists him as Henry, with Mary 42, Guido 20, Elsie 18, Esther 16, Ralph 14, and 6 boarders. Elsie fits Elisa. The tree calls a sister Tersilla, also Tessie and Pina. The census says Esther. We do not treat those names as proven to be one person. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1925-enrico"
+        ]
+      },
+      {
+        "label": "Hotel cook in 1930",
+        "value": "The 1930 census index says he was a hotel cook in Manhattan. An Ancestry subscription is needed to view the image. The street number is left off this page.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1930-enrico-cook"
+        ]
+      },
+      {
+        "label": "Death, 12 May 1939",
+        "value": "A New York City death index says he died 12 May 1939 at St. John's Hospital in Queens, of extensive burns in an accident. The parents are Fortunato and Filomena. The spouse is Marie. He was buried 15 May 1939 at St. Charles Cemetery in Pinelawn. An earlier unopened death index had the same day and a birth day of 21 May 1878, and it may still be a different man if the birth days do not match. The burns, the parents, and Pinelawn come from this Ancestry index. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-enrico-death",
+          "src-enrico-death-1939"
+        ],
+        "conflict": true
       }
     ],
     "stories": [
@@ -377,6 +459,23 @@
         "sourceIds": [
           "src-nana-video",
           "src-nana-call"
+        ]
+      },
+      {
+        "label": "In the 1925 census",
+        "value": "The 1925 state census index of Henry Mariotti's household lists Guido, age 20. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1925-enrico"
+        ]
+      },
+      {
+        "label": "Dates on the tree",
+        "value": "Andrew Borgese's tree says Guido was born 28 September 1904 in Pesaro and died 25 June 1990 in Astoria. The tree is not a record, so these dates stay likely. Age 20 in 1925 fits a birth about 1904 or 1905.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-andrew-tree",
+          "src-ancestry-census-1925-enrico"
         ]
       }
     ],
@@ -609,6 +708,26 @@
         "sourceIds": [
           "src-falmouth-elisa-2010"
         ]
+      },
+      {
+        "label": "A later crossing, Conte di Savoia",
+        "value": "An Ancestry index of the New York arriving passenger lists says Elisa arrived in New York on 21 November 1934 on the Conte di Savoia. She was married, age 27, born in Pesaro. The person left behind is her father-in-law, Angelo Saracco. The departure port is not in the index line we read. This is a later crossing. She had already arrived in 1922, at 15, and she married in Manhattan in 1925. The older passenger-list indexes for the Rex and the Conte di Savoia, whose images were not opened, stay on this page as likely. An Ancestry subscription is needed to view this image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-savoia-1934",
+          "src-elisa-rex-1934",
+          "src-elisa-savoia-1934"
+        ]
+      },
+      {
+        "label": "Naturalized in 1944",
+        "value": "An Ancestry index says she was naturalized on 28 February 1944 in the Eastern District of New York. Her petition, read on this page, is about 1942. The petition and the naturalization day both stay. An Ancestry subscription is needed to view the 1944 index image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-elisa-nat-1944",
+          "src-elisa-petition-1942"
+        ],
+        "conflict": true
       }
     ],
     "stories": [
@@ -669,6 +788,23 @@
           "src-nana-video",
           "src-census-1930-enrico"
         ]
+      },
+      {
+        "label": "Esther on the 1925 census",
+        "value": "The 1925 census index lists Esther, age 16, in Henry's household, with Guido, Elsie, and Ralph. The tree calls a sister Tersilla, also Tessie and Pina. The census does not say Esther is Tersilla. Both names stay. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1925-enrico"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "A death on the tree",
+        "value": "The tree says Tersilla died in April 1987. No place is copied here. The tree is not a record, so this stays likely.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-andrew-tree"
+        ]
       }
     ],
     "stories": []
@@ -694,6 +830,24 @@
           "src-nana-call",
           "src-nana-video",
           "src-census-1930-enrico"
+        ]
+      },
+      {
+        "label": "Ralph on the 1925 census",
+        "value": "The 1925 census index lists Ralph, age 14, in Henry's household. That is a different line from the 1930 Manhattan index that lists a Ralph, age 19, which is still only possible. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1925-enrico",
+          "src-census-1930-enrico"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "Dates on the tree",
+        "value": "The tree says Ralph was born 10 November 1911 and died 14 November 1962 in Las Vegas. The tree is not a record, so this stays likely. Age 14 in 1925 fits a birth about 1911.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-andrew-tree"
         ]
       }
     ],
@@ -797,7 +951,15 @@
     "living": false,
     "confidence": "family-story",
     "summary": "Nana's father's father. She called him an outsider in Castelnuovo Belbo. He owned a cafe there, and vineyards he did not work himself. The transcript of the call also heard Ferraco and Sirocco; Nana spelled the family name S-A-R-A-C-C-O.",
-    "birth": null,
+    "birth": {
+      "date": "About 1869 or 1870",
+      "place": "Not named. In June 1903 he was living in Castelnuovo Belbo.",
+      "confidence": "confirmed",
+      "sourceIds": [
+        "src-birth-act-1903"
+      ],
+      "note": "The birth act says he was 33 (trentatre) on 7 June 1903. That is an age, not a birthday. He was a blacksmith, son of the late Francesco. Nana said he was an outsider and that no one knew where he came from. The act does not say he was born in the town."
+    },
     "death": {
       "date": "During a family stay in Castelnuovo Belbo",
       "place": "Castelnuovo Belbo, Piedmont, Italy. The calendar year was not given.",
@@ -832,6 +994,14 @@
           "src-nana-video",
           "src-nana-call"
         ]
+      },
+      {
+        "label": "Named on Giovanni's birth act",
+        "value": "On 7 June 1903 he declared Giovanni's birth. He was 33, a blacksmith, son of the late Francesco Saracco, living in Castelnuovo Belbo. His wife on the act is Palmerina Soave. Francesco had died by that day. The act does not name Palmerina's father.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-birth-act-1903"
+        ]
       }
     ],
     "stories": [
@@ -856,7 +1026,8 @@
     "displayName": "Palmarina Soave",
     "alsoKnownAs": [
       "Palmarina Saracco",
-      "Soave"
+      "Soave",
+      "Palmerina Soave"
     ],
     "living": false,
     "confidence": "family-story",
@@ -881,6 +1052,16 @@
         "sourceIds": [
           "src-nana-video"
         ]
+      },
+      {
+        "label": "Palmerina on the birth act",
+        "value": "Giovanni's birth act spells her Palmerina Soave, a housewife, living with Angelo. Nana spelled Palmarina, S-O-A-V-E. Both spellings stay. The act does not name her father. Her parents are still an open question.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-birth-act-1903",
+          "src-nana-video"
+        ],
+        "conflict": true
       }
     ],
     "stories": [
@@ -979,17 +1160,18 @@
     ],
     "living": false,
     "confidence": "likely",
-    "summary": "Nana's father. Giovanni in Italy, John after he came to the United States. One of five children of Angelo Saracco and Palmarina Soave: two boys and three girls. Elisa's petition and his own 1937 petition index name Castelnuovo Belbo. No arrival record has been tied to him yet.",
+    "summary": "Nana's father. Giovanni in Italy, John after he came to the United States. One of five children of Angelo Saracco and Palmarina Soave: two boys and three girls. Elisa's petition and his own 1937 petition index name Castelnuovo Belbo. A 1927 passenger index places him on the Roma, from Genoa to New York, after the 1925 marriage. No earlier ship list has been tied to him.",
     "birth": {
-      "date": "June 4, 1903",
+      "date": "4 June 1903",
       "place": "Castelnuovo Belbo, Italy",
-      "confidence": "likely",
+      "confidence": "confirmed",
       "sourceIds": [
+        "src-birth-act-1903",
         "src-elisa-petition-1942",
         "src-john-petition-1937",
         "src-marriage-1925-saracco"
       ],
-      "note": "Elisa's petition gives June 4, 1903. The reading of the day is unclear, so the date stays likely, not confirmed. John's 1937 petition index and Elisa's petition say Castelnuovo Belbo. The 1925 marriage index spells the town Castelimaro Belbo. Both spellings are kept. Beside that date, Nana's estimates still stand: he died in 1969 at 66, and he was about four years older than Elisa, which points to about 1902 or 1903. Those estimates fit this date and do not prove the day. Another Giovanni Saracco, born February 24, 1891, died in Florida in 1986. That man is not used. Nana's father died in 1969, by her account."
+      "note": "The birth act, registered 7 June 1903, says he was born at 1:30 in the morning on the 4th, in town. The extract says 04/06/1903, father Angelo Saracco, mother Palmerina Soave. Elisa's petition had given June 4, 1903, with the day hard to read, so that date was only likely until this act arrived. The 1925 marriage index still spells the town Castelimaro Belbo."
     },
     "death": {
       "date": "1969",
@@ -998,12 +1180,23 @@
       "sourceIds": [
         "src-nana-video"
       ],
-      "note": "He retired at 65. A couple of weeks later he had a stroke, spent about four months in rehabilitation, and walked out with a cane. Doctors had spoken of a nursing home. Almost a year to the day he had a second stroke. He lived five days after that. He was 66. Nana said he died in 1969."
+      "note": "He retired at 65. A couple of weeks later he had a stroke, spent about four months in rehabilitation, and walked out with a cane. Doctors had spoken of a nursing home. Almost a year to the day he had a second stroke. He lived five days after that. He was 66. Nana said he died in 1969.",
+      "alternates": [
+        {
+          "date": "22 July 1969",
+          "detail": "A Daily News obituary index, read on Ancestry, is dated 24 July 1969 and gives the death as 22 July 1969. Nana's account is still only the year 1969, in a New York City hospital she could not name. Elisa's 2010 obituary says he died in 1969 and does not give the day. An Ancestry subscription is needed to view the Daily News image.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "src-ancestry-john-obit",
+            "src-falmouth-elisa-2010"
+          ]
+        }
+      ]
     },
     "facts": [
       {
         "label": "John, from Johnny",
-        "value": "Nana believes that at Ellis Island he said Johnny, because Johnny is short for Giovanni, and that clerks wrote John. She said \"he must\" and \"they must have heard.\" That explanation is her assumption, not a record. No ship list for him has been tied to this family. She does not know the year he arrived. In the 2024 video she thinks he went to Canada first, to a cousin, and then to New York. She marked that as something she thinks, not something she saw. No city and no cousin's name.",
+        "value": "Nana believes that at Ellis Island he said Johnny, because Johnny is short for Giovanni, and that clerks wrote John. She said \"he must\" and \"they must have heard.\" That explanation is her assumption, not a record. She does not know the year he first arrived. In the 2024 video she thinks he went to Canada first, to a cousin, and then to New York. She marked that as something she thinks, not something she saw. No city and no cousin's name.",
         "confidence": "family-story",
         "sourceIds": [
           "src-nana-call",
@@ -1076,6 +1269,71 @@
         "sourceIds": [
           "src-falmouth-elisa-2010"
         ]
+      },
+      {
+        "label": "Birth act, 1903",
+        "imageIds": ["img-act-top", "img-act-bottom", "img-act-extract"],
+        "value": "The act was registered at 10 in the morning on 7 June 1903, in the town hall of Castelnuovo Belbo, before Francesco Beri (the surname is a little uncertain), secretary delegated by the mayor. Angelo Saracco, son of the late Francesco, age 33, a blacksmith, living in town, declared a male child born at 1:30 a.m. on 4 June 1903. The house is written as Via Giovanni Maraldi, number 12. Maraldi is uncertain. The mother is Palmerina Soave, a housewife, his wife, living with him. The child was named Giovanni. Witnesses: Giovanni Delponte, 43, a surveyor, and Menotti Rattazzi (that surname is uncertain), about 37, a shopkeeper. Both lived in town. Angelo, the witnesses, and the officer signed. The multilingual extract says SARACCO Giovanni, male, born 04/06/1903 at Castelnuovo Belbo, father SARACCO Angelo, mother SOAVE Palmerina, with no annotations. The act does not name Palmerina's father.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-birth-act-1903"
+        ]
+      },
+      {
+        "label": "Marriage license and ceremony",
+        "value": "An Ancestry index gives a New York City marriage license on 10 August 1925, number 21687. The city marriage index already on this page gives the ceremony on 30 August 1925, certificate 22020. Both dates stay: the license, then the marriage. An Ancestry subscription is needed to view the license image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-john-license",
+          "src-marriage-1925-saracco"
+        ]
+      },
+      {
+        "label": "Arrival on the Roma",
+        "value": "An Ancestry index of the New York arriving passenger lists says Giovanni Saracco, age 24, arrived in New York on 22 January 1927 on the ship Roma from Genoa. An Ancestry subscription is needed to view the image. No earlier ship list has been tied to him.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-roma-1927"
+        ]
+      },
+      {
+        "label": "Waiter in Astoria, 1940",
+        "value": "The 1940 census index says John Saracco was a waiter in Astoria, and that he was naturalized. His wife Gloria is named. She is living, so her age is not written here. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1940-saracco"
+        ]
+      },
+      {
+        "label": "Draft card, 1942",
+        "value": "A World War II draft index says John Saracco registered on 15 February 1942 in Astoria. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-john-draft"
+        ]
+      },
+      {
+        "label": "Daily News, July 1969",
+        "value": "A Daily News obituary index gives the death as 22 July 1969. The index itself is dated 24 July 1969. A Social Security index gives a last residence in Flushing. Nana's hospital story and Elisa's obituary still say 1969, without this day. All stay. An Ancestry subscription is needed to view the images.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-john-obit",
+          "src-ancestry-john-ssdi",
+          "src-falmouth-elisa-2010",
+          "src-nana-video"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "Brothers and sisters, as Gloria told it on the tree",
+        "value": "Notes on Andrew Borgese's Ancestry tree, attributed to Gloria Borgese, name a brother Pietro, called Pierino, and sisters Pasqualina and Dina, and one more sister whose name was not given. That is a family story. It matches the names already on this tree. The order of the sisters is still told two ways.",
+        "confidence": "family-story",
+        "sourceIds": [
+          "src-gloria-tree-notes",
+          "src-nana-call",
+          "src-nana-video"
+        ],
+        "conflict": true
       }
     ],
     "stories": [
@@ -1185,6 +1443,14 @@
         "imageIds": [
           "img-misilmeri-1884",
           "img-misilmeri-1892"
+        ]
+      },
+      {
+        "label": "Of Misilmeri, on the Sofia index",
+        "value": "The Ancestry index of Paolo's 3 February 1921 arrival says the father, Tommaso Borgese, was of Misilmeri. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-sofia-1921"
         ]
       }
     ],
@@ -1321,6 +1587,14 @@
             "src-census-1940",
             "src-census-1950"
           ]
+        },
+        {
+          "date": "18 December 1895",
+          "detail": "Likely. Andrew Borgese's Ancestry tree says 18 December 1895, in Sicily. The declaration, the petition, the draft card, a 1961 return, and the Social Security index say 15 December 1895. The tree is not a record.",
+          "confidence": "likely",
+          "sourceIds": [
+            "src-andrew-tree"
+          ]
         }
       ]
     },
@@ -1423,6 +1697,40 @@
           "src-nana-call",
           "src-nana-chat"
         ]
+      },
+      {
+        "label": "Ancestry index, ship Sofia",
+        "value": "The Ancestry index of the Ellis Island list says Paolo Borgese arrived on 3 February 1921 on the Sofia from Palermo. He was 25 and single. His last residence was Misilmeri. His father, Tommaso Borgese, is of Misilmeri. A cousin, Carlo Mirto, is named in the United States. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-sofia-1921"
+        ]
+      },
+      {
+        "label": "Declaration, 1926",
+        "value": "An Ancestry index of a declaration of intention, 18 October 1926, number 219061, says he was born 15 December 1895 in Misilmeri. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-paul-decl-1926"
+        ]
+      },
+      {
+        "label": "A day of death in the New Jersey index",
+        "value": "A New Jersey death index says 13 January 1979, Hackensack, age 83. The Social Security Death Index says January 1979 and does not give the day. Both stay. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-paul-death-1979",
+          "src-ssdi-paul"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "A 1961 return",
+        "value": "An Ancestry index of a 1961 flight return gives his birth as 15 December 1895, the same day as the petition and the draft card. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-paul-1961"
+        ]
       }
     ],
     "stories": [
@@ -1444,13 +1752,15 @@
   },
   {
     "id": "rose-farrinella",
-    "displayName": "Rose Farrinella",
+    "displayName": "Rosa Leone",
     "alsoKnownAs": [
-      "Rosa Leone"
+      "Rose Farrinella",
+      "Rosa Farrinella",
+      "Rose Leone"
     ],
     "living": false,
     "confidence": "likely",
-    "summary": "In the 1950 census, Paul Borgese is a son-in-law in her household, so she is likely Josephine's mother. A relative's tree calls Josephine's mother Rosa Leone. That surname is not on the census line we have, and it is not confirmed.",
+    "summary": "Josephine's mother on the 1950 census, where Paul is her son-in-law, and on the birth index and the earlier censuses, where she is Rosa or Rose Leone. The 1940 index says she was a widow.",
     "birth": {
       "date": "About 1880",
       "place": "Italy. The census does not name the town.",
@@ -1476,6 +1786,33 @@
         "confidence": "family-story",
         "sourceIds": [
           "src-brother-tree"
+        ]
+      },
+      {
+        "label": "Pants finisher, and the children in 1910",
+        "value": "The 1910 census index says Rose was 29, a pants finisher, with 5 children born and 4 living. In the household: Providence 10, Josephine 6, Mary 3, Peter 2, and Francisco 35. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1910-farinella"
+        ]
+      },
+      {
+        "label": "Naturalized, then a widow",
+        "value": "An Ancestry index says Rosa was naturalized on 26 April 1926. The 1940 census index says she was a widow, on East 5th Street. Frank is in the 1920 household and is not in that 1940 line. An Ancestry subscription is needed to view the images.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-rosa-nat",
+          "src-ancestry-census-1920-farinella"
+        ]
+      },
+      {
+        "label": "Children named in the census indexes",
+        "value": "1910: Providence, Josephine, Mary, Peter. 1920: Florence, Josephine, Mary, Peter, Tony, Charles, Fanny, Frances. Ages are the census ages, not a claim about who is living now. Nana's names for the sisters and brothers stay on their own cards as a family story. Florence and Providence may be the same child. Fanny and Frances are not treated as Nympha. We do not make a new card where the census and Nana do not clearly name the same person.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1910-farinella",
+          "src-ancestry-census-1920-farinella",
+          "src-nana-call"
         ]
       }
     ],
@@ -1514,7 +1851,15 @@
         }
       ]
     },
-    "death": null,
+    "death": {
+      "date": "20 February 1993",
+      "place": "Hackensack, New Jersey",
+      "confidence": "confirmed",
+      "sourceIds": [
+        "src-ancestry-josephine-death"
+      ],
+      "note": "This is a New Jersey death index read on Ancestry. An Ancestry subscription is needed to view the image. It does not replace the two birth years on this page."
+    },
     "facts": [
       {
         "label": "Two birth years",
@@ -1559,6 +1904,28 @@
         "sourceIds": [
           "src-petition-1938",
           "src-marriage-1927"
+        ]
+      },
+      {
+        "label": "Birth index, Giuseppa Farinella",
+        "value": "A New York City birth index says Giuseppa Farinella was born 18 January 1904 in Manhattan, on Stanton Street, certificate 3027. The father is Francesco. The mother is Rosa Leone. This is the same day as Paul's 1938 petition. The 1927 marriage record still says she was 33, which points to about 1894. Both stay. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-josephine-birth",
+          "src-petition-1938",
+          "src-marriage-1927"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "The Farinella household in the censuses",
+        "value": "The 1910 census index on Stanton Street lists Francisco 35, Rose 29, Providence 10, Josephine 6, Mary 3, and Peter 2. He is a street laborer, an alien, married about 12 years, arrived about 1902. She is a pants finisher. The index says 5 children born and 4 living. A 1915 New York State census index also lists the household. The 1920 index lists Frank 48, a retail grocer; Rose 39; Florence 20; Josephine 16, a dressmaker's helper; Mary 12; Peter 11; Tony 9; Charles 7; Fanny 4; and Frances 2. The 1940 index lists her as a dressmaker at 77 Second Avenue, with Paul 42 and Thomas 11. These are index readings. An Ancestry subscription is needed to view the images. Nana's list of the sisters and brothers is still on this page as a family story. The census names are not silently treated as the same people.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1910-farinella",
+          "src-ancestry-census-1915",
+          "src-ancestry-census-1920-farinella",
+          "src-ancestry-census-1940-borgese"
         ]
       }
     ],
@@ -1862,7 +2229,7 @@
       },
       {
         "label": "School and teaching",
-        "value": "The obituary says he went to Stuyvesant High School, earned a BA in psychology at New York University, an MS and a PhD at Rutgers, and did postdoctoral work at Harvard Medical School. It says he taught at Columbia, received tenure at Lehman College in the City University of New York, and was professor emeritus in 1995.",
+        "value": "The obituary says he went to Peter Stuyvesant High School in Manhattan, earned a BA in psychology at New York University, an MS and a PhD at Rutgers, and did postdoctoral work at Harvard Medical School. It says he taught at Columbia, received tenure at Lehman College in the City University of New York, and was professor emeritus in 1995.",
         "confidence": "confirmed",
         "sourceIds": [
           "src-falmouth-tom-2005"
@@ -1890,6 +2257,26 @@
         "confidence": "confirmed",
         "sourceIds": [
           "src-falmouth-tom-2005"
+        ]
+      },
+      {
+        "label": "Birth day on the tree",
+        "value": "Andrew Borgese's Ancestry tree says 21 January 1929, in New York City. The VA BIRLS record and the Social Security file also contain 11 January 1929. The petition says 21 January 1929. Both days stay. The tree is not a record, so the 21 January date on the tree alone is likely. The petition is a record.",
+        "confidence": "likely",
+        "sourceIds": [
+          "src-andrew-tree",
+          "src-petition-1938",
+          "src-numident-tom"
+        ],
+        "conflict": true
+      },
+      {
+        "label": "Woods Hole Village Cemetery",
+        "value": "An Ancestry index cites Find a Grave for Woods Hole Village Cemetery. We did not open the memorial page. An Ancestry subscription is needed to view the image. Howard Beach remains the place in the Social Security file.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-tom-cemetery",
+          "src-numident-tom"
         ]
       }
     ],
@@ -2007,7 +2394,7 @@
     "displayName": "Rosalia Ocello",
     "alsoKnownAs": [
       "Rosalia Tubiolo",
-      "Rosal\u00eda",
+      "Rosalía",
       "Rosalie"
     ],
     "living": true,
@@ -2064,5 +2451,128 @@
       "src-nana-video"
     ],
     "blurb": "Maybe living. Name only. A cousin on the Mariotti side. Last name not given."
+  },
+  {
+    "id": "frank-farinella",
+    "displayName": "Francesco Farinella",
+    "alsoKnownAs": [
+      "Frank Farinella",
+      "Francisco Farinella"
+    ],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Josephine's father on her birth index and in the 1910 and 1920 census indexes. A retail grocer by 1920. Not in the household on the 1940 line that calls Rosa a widow.",
+    "birth": {
+      "date": "About 1871, or about 1875",
+      "place": "Italy. The census does not name the town.",
+      "confidence": "confirmed",
+      "sourceIds": [
+        "src-ancestry-census-1910-farinella",
+        "src-ancestry-census-1920-farinella"
+      ],
+      "note": "The 1910 index says he was 35, which points to about 1875. The 1920 index says he was 48, which points to about 1871 or 1872. The tree says about 1871. Both census ages stay."
+    },
+    "death": {
+      "date": "Before the 1940 census",
+      "place": "Not named.",
+      "confidence": "likely",
+      "sourceIds": [
+        "src-ancestry-rosa-nat"
+      ],
+      "note": "The 1940 index calls Rosa a widow. It does not give Frank's death day or place. This is likely, not a death certificate."
+    },
+    "facts": [
+      {
+        "label": "Grocer, and the 1910 household",
+        "value": "The 1910 index says he was a street laborer, an alien, married about 12 years, arrived about 1902. The 1920 index says he was a retail grocer, age 48. Children in those indexes are listed on Rosa's page. An Ancestry subscription is needed to view the images.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-census-1910-farinella",
+          "src-ancestry-census-1920-farinella"
+        ]
+      },
+      {
+        "label": "Named on Josephine's birth index",
+        "value": "The birth index for Giuseppa Farinella, 18 January 1904, names the father Francesco and the mother Rosa Leone.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-josephine-birth"
+        ]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "francesco-saracco",
+    "displayName": "Francesco Saracco",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Angelo Saracco's father. The 1903 birth act calls Angelo the son of the late Francesco. No birth day, and no death day beyond 'already dead by 7 June 1903.'",
+    "birth": null,
+    "death": {
+      "date": "Before 7 June 1903",
+      "place": "Not named.",
+      "confidence": "confirmed",
+      "sourceIds": [
+        "src-birth-act-1903"
+      ],
+      "note": "The act says Angelo was 'di fu Francesco,' son of the late Francesco. It does not say where Francesco died or when, except that he was already dead."
+    },
+    "facts": [
+      {
+        "label": "Named on the birth act",
+        "value": "Giovanni Saracco's birth act, 7 June 1903, says Angelo Saracco was the son of the late Francesco. That is all the act gives for him.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-birth-act-1903"
+        ]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "fortunato-mariotti",
+    "displayName": "Fortunato Mariotti",
+    "alsoKnownAs": [],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Named as Enrico Mariotti's father on the New York City death index for 12 May 1939. No birth or death of his own is in the notes.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Named on Enrico's death index",
+        "value": "The Ancestry index of Enrico's death says his parents were Fortunato and Filomena. An Ancestry subscription is needed to view the image. No record in these notes gives Fortunato a date or a town of his own.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-enrico-death"
+        ]
+      }
+    ],
+    "stories": []
+  },
+  {
+    "id": "filomena-mariotti",
+    "displayName": "Filomena Mariotti",
+    "alsoKnownAs": [
+      "Filomena"
+    ],
+    "living": false,
+    "confidence": "confirmed",
+    "summary": "Named as Enrico Mariotti's mother on the New York City death index for 12 May 1939. Her surname at birth is not in the notes. No dates of her own are in the notes.",
+    "birth": null,
+    "death": null,
+    "facts": [
+      {
+        "label": "Named on Enrico's death index",
+        "value": "The same death index names Filomena with Fortunato as Enrico's parents. Her birth surname is not given. An Ancestry subscription is needed to view the image.",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "src-ancestry-enrico-death"
+        ]
+      }
+    ],
+    "stories": []
   }
 ]

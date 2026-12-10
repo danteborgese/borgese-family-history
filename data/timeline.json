@@ -8,20 +8,13 @@
     "text": "A 1921 declaration-of-intention index says Enrico Mariotti was born March 21, 1878, and spells the place Pasaro. He was 43 when he declared, and the index names a spouse Maria. The image was not opened, so this stays likely. A New York City death record that has not been opened lists an Enrico Mariotti born May 21, 1878, who died May 12, 1939, in Queens. The days do not match. That death record is possible, and it may be a different man.",
     "confidence": "likely",
     "conflict": true,
-    "sourceIds": ["src-enrico-declaration-1921", "src-enrico-death-1939"],
-    "personIds": ["enrico-mariotti"],
-    "scanSoon": true
-  },
-  {
-    "id": "tl-elisa-born",
-    "sort": 19070531,
-    "yearLabel": "May 31, 1907",
-    "kind": "family",
-    "title": "Elisa Mariotti is born in Pesaro",
-    "text": "Her naturalization petition, which was read, says she was born May 31, 1907, in Pesaro. The Social Security Death Index gives the same date. John's 1937 petition index and the 1925 marriage index also say Pesaro. The Italian birth act is not in hand. It is held by the Comune di Pesaro, and a request is pending. Family story said Cattolica; no record says so, and Cattolica's 1906 and 1907 birth indexes have no Mariotti.",
-    "confidence": "confirmed",
-    "sourceIds": ["src-elisa-petition-1942", "src-ssdi-elisa", "src-cattolica-1906", "src-cattolica-1907"],
-    "personIds": ["elisa-mariotti"],
+    "sourceIds": [
+      "src-enrico-declaration-1921",
+      "src-enrico-death-1939"
+    ],
+    "personIds": [
+      "enrico-mariotti"
+    ],
     "scanSoon": true
   },
   {
@@ -31,7 +24,9 @@
     "kind": "context",
     "title": "Ellis Island opens as the main door into New York",
     "text": "From 1892 until 1954, Ellis Island, in New York Harbor, was the main place where newcomers were checked before they could stay. Millions of people came through, many of them from Italy. A ship still landed, and inspectors still asked questions, long after Paul's birth and right through the years when he and Elisa arrived.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-paul-born",
@@ -41,9 +36,104 @@
     "title": "Paul Borgese is born in Misilmeri",
     "text": "A petition and a draft card say Paul Borgese was born on December 15, 1895, in Misilmeri, a town in Sicily near Palermo. His marriage record spells the town Miselmeri and gives an age that points to about 1896. Census ages point a little later. The full date on the petition and the draft card is December 15, 1895.",
     "confidence": "confirmed",
-    "sourceIds": ["src-petition-1938", "src-draft-1942"],
-    "imageIds": ["img-petition", "img-draft"],
-    "personIds": ["paul-borgese"]
+    "sourceIds": [
+      "src-petition-1938",
+      "src-draft-1942"
+    ],
+    "imageIds": [
+      "img-petition",
+      "img-draft"
+    ],
+    "personIds": [
+      "paul-borgese"
+    ]
+  },
+  {
+    "id": "tl-giovanni-birth-act",
+    "sort": 19030604,
+    "yearLabel": "4 June 1903",
+    "kind": "family",
+    "title": "Giovanni Saracco's birth act",
+    "text": "The act, registered 7 June 1903 in Castelnuovo Belbo, says Giovanni was born at 1:30 a.m. on 4 June 1903. His father Angelo Saracco was 33, a blacksmith, son of the late Francesco. His mother is Palmerina Soave. The act does not name her father.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-birth-act-1903"
+    ],
+    "personIds": [
+      "giovanni-saracco",
+      "angelo-saracco",
+      "palmarina-soave",
+      "francesco-saracco"
+    ]
+  },
+  {
+    "id": "tl-josephine-birth-index",
+    "sort": 19040118,
+    "yearLabel": "18 January 1904",
+    "kind": "family",
+    "title": "A birth index for Giuseppa Farinella",
+    "text": "The New York City birth index says Giuseppa Farinella was born 18 January 1904 in Manhattan, on Stanton Street. The father is Francesco. The mother is Rosa Leone. Paul's petition says the same day. The 1927 marriage record still points to about 1894. Both stay.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-josephine-birth",
+      "src-petition-1938"
+    ],
+    "personIds": [
+      "josephine-farinella",
+      "frank-farinella",
+      "rose-farrinella"
+    ]
+  },
+  {
+    "id": "tl-elisa-born",
+    "sort": 19070531,
+    "yearLabel": "May 31, 1907",
+    "kind": "family",
+    "title": "Elisa Mariotti is born in Pesaro",
+    "text": "Her naturalization petition, which was read, says she was born May 31, 1907, in Pesaro. The Social Security Death Index gives the same date. John's 1937 petition index and the 1925 marriage index also say Pesaro. The Italian birth act is not in hand. It is held by the Comune di Pesaro, and a request is pending. Family story said Cattolica; no record says so, and Cattolica's 1906 and 1907 birth indexes have no Mariotti.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-elisa-petition-1942",
+      "src-ssdi-elisa",
+      "src-cattolica-1906",
+      "src-cattolica-1907"
+    ],
+    "personIds": [
+      "elisa-mariotti"
+    ],
+    "scanSoon": true
+  },
+  {
+    "id": "tl-farinella-1910",
+    "sort": 19100415,
+    "yearLabel": "1910",
+    "kind": "family",
+    "title": "The Farinella household on Stanton Street",
+    "text": "The 1910 census index lists Francisco, Rose, Providence, Josephine, Mary, and Peter. He is a street laborer. She is a pants finisher. The census day is not copied here, so the card is placed in 1910.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-census-1910-farinella"
+    ],
+    "personIds": [
+      "frank-farinella",
+      "rose-farrinella",
+      "josephine-farinella"
+    ]
+  },
+  {
+    "id": "tl-enrico-1911",
+    "sort": 19110415,
+    "yearLabel": "15 April 1911",
+    "kind": "family",
+    "title": "Enrico arrives from Genoa",
+    "text": "His 1929 declaration index says he arrived 15 April 1911 from Genoa, and that he was born in Pesaro. This is not the 1921 declaration already on the timeline.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-enrico-1911"
+    ],
+    "personIds": [
+      "enrico-mariotti"
+    ]
   },
   {
     "id": "tl-ww1",
@@ -52,7 +142,24 @@
     "kind": "context",
     "title": "The First World War begins",
     "text": "In the summer of 1914 a war began in Europe that people later called the First World War. The United States did not join yet. Italy entered the war in 1915. Young men Paul's age were of an age to be called up. We have no record of military service for him.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
+  },
+  {
+    "id": "tl-enrico-1915",
+    "sort": 19150501,
+    "yearLabel": "May 1915",
+    "kind": "family",
+    "title": "Enrico at Montreal",
+    "text": "A Canada border-crossing index places Enrico Mariotti at Montreal in May 1915. The day and the ship are not in the line we read.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-enrico-1915"
+    ],
+    "personIds": [
+      "enrico-mariotti"
+    ]
   },
   {
     "id": "tl-us-ww1",
@@ -61,7 +168,9 @@
     "kind": "context",
     "title": "The United States enters the war",
     "text": "In April 1917 the United States joined the First World War. American men registered for the draft. Families lost sons, and food and fuel were tighter. The war ended in November 1918.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-flu",
@@ -70,16 +179,26 @@
     "kind": "context",
     "title": "A deadly flu spreads around the world",
     "text": "In 1918 and 1919 a terrible influenza spread across the world. It killed tens of millions of people, many of them young adults, not only the very old. Towns closed schools and churches. It reached both Italy and the United States. We have no family record that names this flu.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
-    "id": "tl-vote",
-    "sort": 19200818,
+    "id": "tl-farinella-1920",
+    "sort": 19200101,
     "yearLabel": "1920",
-    "kind": "context",
-    "title": "Women win the vote",
-    "text": "In August 1920 the United States changed its Constitution. Women could vote in every state. The change is called the 19th Amendment.",
-    "sourceIds": ["src-general-history"]
+    "kind": "family",
+    "title": "Frank is a grocer",
+    "text": "The 1920 census index lists Frank as a retail grocer, Rose, and the children Florence, Josephine, Mary, Peter, Tony, Charles, Fanny, and Frances. Josephine is a dressmaker's helper.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-census-1920-farinella"
+    ],
+    "personIds": [
+      "frank-farinella",
+      "rose-farrinella",
+      "josephine-farinella"
+    ]
   },
   {
     "id": "tl-prohibition",
@@ -88,19 +207,20 @@
     "kind": "context",
     "title": "Prohibition begins",
     "text": "From January 1920 until December 1933, the United States banned the sale of alcoholic drinks. Many people drank anyway, in secret bars called speakeasies. Nana believes her father, Giovanni, worked in places like that in the early years. She said she was passing on talk she overheard. That part is a family story, told on his page. The ban itself is history.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
-    "id": "tl-enrico-declares",
-    "sort": 19210701,
-    "yearLabel": "1921",
-    "kind": "family",
-    "title": "Enrico Mariotti declares his intention",
-    "text": "A New York County naturalization index, certificate 265029, is a declaration of intention for Enrico Mariotti in 1921. The index says he was 43, born March 21, 1878, and that his spouse was Maria. The place is spelled Pasaro. The image was not opened. The day of the declaration was not in the note, so this card is placed in 1921 and not on a made-up day.",
-    "confidence": "likely",
-    "sourceIds": ["src-enrico-declaration-1921"],
-    "personIds": ["enrico-mariotti"],
-    "scanSoon": true
+    "id": "tl-vote",
+    "sort": 19200818,
+    "yearLabel": "1920",
+    "kind": "context",
+    "title": "Women win the vote",
+    "text": "In August 1920 the United States changed its Constitution. Women could vote in every state. The change is called the 19th Amendment.",
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-paul-arrives",
@@ -110,9 +230,16 @@
     "title": "Paolo Borgese lands in New York",
     "text": "He arrived on the ship Sofia, age 25, single, from Misilmeri. He had sailed from Palermo. The list names his father, Tommaso, and a cousin, Carlo Mirto. His naturalization petition gives the same arrival. He came a few months before Congress limited immigration by country.",
     "confidence": "confirmed",
-    "sourceIds": ["src-ellis-1921", "src-petition-1938"],
-    "imageIds": ["img-petition"],
-    "personIds": ["paul-borgese"]
+    "sourceIds": [
+      "src-ellis-1921",
+      "src-petition-1938"
+    ],
+    "imageIds": [
+      "img-petition"
+    ],
+    "personIds": [
+      "paul-borgese"
+    ]
   },
   {
     "id": "tl-quota-1921",
@@ -121,7 +248,25 @@
     "kind": "context",
     "title": "The first immigration quota",
     "text": "In May 1921 Congress limited how many people could come from each country, using a share of who already lived in the United States in 1910. Paul had arrived in February, before this law. People from Italy who came after it had a harder time getting in.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
+  },
+  {
+    "id": "tl-enrico-declares",
+    "sort": 19210701,
+    "yearLabel": "1921",
+    "kind": "family",
+    "title": "Enrico Mariotti declares his intention",
+    "text": "A New York County naturalization index, certificate 265029, is a declaration of intention for Enrico Mariotti in 1921. The index says he was 43, born March 21, 1878, and that his spouse was Maria. The place is spelled Pasaro. The image was not opened. The day of the declaration was not in the note, so this card is placed in 1921 and not on a made-up day.",
+    "confidence": "likely",
+    "sourceIds": [
+      "src-enrico-declaration-1921"
+    ],
+    "personIds": [
+      "enrico-mariotti"
+    ],
+    "scanSoon": true
   },
   {
     "id": "tl-verdi",
@@ -132,8 +277,17 @@
     "text": "Elisa Mariotti arrived in New York on September 8, 1922, on the SS Giuseppe Verdi from Genoa. She was 15. Her last residence was Pesaro. Her naturalization petition says this, and the passenger list, index and image, says the same. The image, partly read, shows her travelling with her mother, Maria Della Costanza. The relative left behind is her grandmother, Lucia Della Costanza of Pesaro. Two further lines were read as Mariotti \"Versilia(?)\" and \"Rafaela(?)\". Those readings are uncertain. From a paper at home, Nana read a departure from Genoa on August 25, 1922, and she guessed the ship arrived two or three days later. That guess does not fit an ocean crossing. September 8 is the arrival on the list and on the petition. August 25 is the sailing date she read. The paper she held has not been photographed.",
     "confidence": "confirmed",
     "conflict": true,
-    "sourceIds": ["src-elisa-petition-1942", "src-verdi-1922", "src-nana-call", "src-ship-verdi"],
-    "personIds": ["elisa-mariotti", "maria-della-costanza", "lucia-cherry"],
+    "sourceIds": [
+      "src-elisa-petition-1942",
+      "src-verdi-1922",
+      "src-nana-call",
+      "src-ship-verdi"
+    ],
+    "personIds": [
+      "elisa-mariotti",
+      "maria-della-costanza",
+      "lucia-cherry"
+    ],
     "scanSoon": true
   },
   {
@@ -143,7 +297,45 @@
     "kind": "context",
     "title": "Immigration from Italy is cut again",
     "text": "In 1924 Congress cut immigration further. The new rules favored countries in northern and western Europe and made it much harder for Italians to enter. Families already here often waited years to bring relatives. People sometimes call these the quota years. Elisa Mariotti had already landed in New York, on September 8, 1922. This law came almost two years after she arrived.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
+  },
+  {
+    "id": "tl-census-1925-henry",
+    "sort": 19250601,
+    "yearLabel": "1925",
+    "kind": "family",
+    "title": "Henry Mariotti's household",
+    "text": "The 1925 state census index lists Henry, Mary, Guido, Elsie, Esther, and Ralph, and 6 boarders. Elsie fits Elisa. Esther is not proven to be Tersilla.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-census-1925-enrico"
+    ],
+    "personIds": [
+      "enrico-mariotti",
+      "maria-della-costanza",
+      "guido-mariotti",
+      "elisa-mariotti",
+      "raphael-mariotti"
+    ]
+  },
+  {
+    "id": "tl-license-1925",
+    "sort": 19250810,
+    "yearLabel": "10 August 1925",
+    "kind": "family",
+    "title": "A marriage license for Giovanni and Elisa",
+    "text": "The license index is 10 August 1925, number 21687. The ceremony on the city index is 30 August 1925. Both dates stay.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-john-license",
+      "src-marriage-1925-saracco"
+    ],
+    "personIds": [
+      "giovanni-saracco",
+      "elisa-mariotti"
+    ]
   },
   {
     "id": "tl-marriage-1925",
@@ -153,9 +345,61 @@
     "title": "Elisa Mariotti marries Giovanni Saracco",
     "text": "They married in Manhattan on August 30, 1925. The city marriage index, certificate 22020, says Elisa was 18 and Giovanni was 22. The certificate image was not available. Her naturalization petition gives the same marriage. The index names her parents as Enrico Mariotti and Maria Costanzra, and his parents as Angelo Saracco and Palmarina Soave. Costanzra and the town spelling Castelimaro Belbo are the index's words. Nana had said her mother was married in 1925 and was already in this country. The day comes from the index and the petition.",
     "confidence": "confirmed",
-    "sourceIds": ["src-marriage-1925-saracco", "src-elisa-petition-1942", "src-nana-call"],
-    "personIds": ["elisa-mariotti", "giovanni-saracco"],
+    "sourceIds": [
+      "src-marriage-1925-saracco",
+      "src-elisa-petition-1942",
+      "src-nana-call"
+    ],
+    "personIds": [
+      "elisa-mariotti",
+      "giovanni-saracco"
+    ],
     "scanSoon": true
+  },
+  {
+    "id": "tl-rosa-nat",
+    "sort": 19260426,
+    "yearLabel": "26 April 1926",
+    "kind": "family",
+    "title": "Rosa is naturalized",
+    "text": "An index says Rosa Leone was naturalized on 26 April 1926.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-rosa-nat"
+    ],
+    "personIds": [
+      "rose-farrinella"
+    ]
+  },
+  {
+    "id": "tl-paul-decl-1926",
+    "sort": 19261018,
+    "yearLabel": "18 October 1926",
+    "kind": "family",
+    "title": "Paolo's declaration of intention",
+    "text": "Declaration number 219061, 18 October 1926, says he was born 15 December 1895 in Misilmeri.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-paul-decl-1926"
+    ],
+    "personIds": [
+      "paul-borgese"
+    ]
+  },
+  {
+    "id": "tl-roma-1927",
+    "sort": 19270122,
+    "yearLabel": "22 January 1927",
+    "kind": "family",
+    "title": "Giovanni arrives on the Roma",
+    "text": "The Ellis Island index says Giovanni Saracco, age 24, arrived 22 January 1927 on the Roma from Genoa.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-roma-1927"
+    ],
+    "personIds": [
+      "giovanni-saracco"
+    ]
   },
   {
     "id": "tl-marriage-1927",
@@ -165,9 +409,17 @@
     "title": "Paul Borgese marries Josephine Farinella",
     "text": "They married in Manhattan. The certificate index says Paolo was 31, of Miselmeri, son of Tommaso Borgese and Angela Portanova, and Giuseppina was 33, born in New York City. The naturalization petition says the same wedding day and says Josephine was born January 18, 1904. Her age on the marriage record points to about 1894. Both are kept.",
     "confidence": "confirmed",
-    "sourceIds": ["src-marriage-1927", "src-petition-1938"],
-    "imageIds": ["img-petition"],
-    "personIds": ["paul-borgese", "josephine-farinella"]
+    "sourceIds": [
+      "src-marriage-1927",
+      "src-petition-1938"
+    ],
+    "imageIds": [
+      "img-petition"
+    ],
+    "personIds": [
+      "paul-borgese",
+      "josephine-farinella"
+    ]
   },
   {
     "id": "tl-tom-born",
@@ -177,10 +429,33 @@
     "title": "Thomas Borgese is born in New York City",
     "text": "The day is in conflict. The 1938 petition says January 21, 1929. A Social Security record says January 11, 1929. A transcription of that file shows both days. He was the son of Paul Borgese and Josephine Farinella. The 1940 census lists him as 11, and the 1950 census as 21.",
     "confidence": "confirmed",
-    "sourceIds": ["src-petition-1938", "src-numident-tom", "src-numident-tom-sorted"],
-    "imageIds": ["img-petition"],
-    "personIds": ["thomas-borgese"],
+    "sourceIds": [
+      "src-petition-1938",
+      "src-numident-tom",
+      "src-numident-tom-sorted"
+    ],
+    "imageIds": [
+      "img-petition"
+    ],
+    "personIds": [
+      "thomas-borgese"
+    ],
     "conflict": true
+  },
+  {
+    "id": "tl-enrico-decl-1929",
+    "sort": 19290320,
+    "yearLabel": "20 March 1929",
+    "kind": "family",
+    "title": "Another declaration for Enrico",
+    "text": "A declaration index of 20 March 1929 says he was born in Pesaro and arrived from Genoa on 15 April 1911. The 1921 declaration stays on the timeline as well.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-enrico-1911"
+    ],
+    "personIds": [
+      "enrico-mariotti"
+    ]
   },
   {
     "id": "tl-crash",
@@ -189,7 +464,35 @@
     "kind": "context",
     "title": "The stock market crashes",
     "text": "In late October 1929 the stock market crashed. Banks failed, factories closed, and many families lost their savings. The years that followed are called the Great Depression. They lasted through the 1930s. Work was hard to find. Soup kitchens and long lines were ordinary sights.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
+  },
+  {
+    "id": "tl-enrico-cook",
+    "sort": 19300401,
+    "yearLabel": "1930",
+    "kind": "family",
+    "title": "Enrico, a hotel cook",
+    "text": "The 1930 census index says he was a hotel cook in Manhattan.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-census-1930-enrico-cook"
+    ],
+    "personIds": [
+      "enrico-mariotti"
+    ]
+  },
+  {
+    "id": "tl-new-deal",
+    "sort": 19330304,
+    "yearLabel": "1933",
+    "kind": "context",
+    "title": "A new president, and the end of Prohibition",
+    "text": "Franklin Roosevelt became president in March 1933, in the depth of the Depression. His New Deal put people to work building roads, parks, and public buildings. In December 1933 Prohibition ended, and selling drinks was legal again.",
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-italy-stay",
@@ -200,18 +503,15 @@
     "title": "A long stay in Castelnuovo Belbo, and Angelo dies",
     "text": "Nana does not give the year. She places a family stay of about 10 or 11 months in Castelnuovo Belbo during the Depression. Angelo Saracco, who owned the cafe across from the house by the church, died while they were there. There was a funeral. Palmarina wanted a child dressed in black. Elisa refused, and Nana says the warmth in that family never really came back. The year is a story, not a date from a record. It is placed here, among the Depression years, only because that is how Nana described the time.",
     "confidence": "family-story",
-    "sourceIds": ["src-nana-video"],
-    "personIds": ["angelo-saracco", "palmarina-soave", "elisa-mariotti"],
+    "sourceIds": [
+      "src-nana-video"
+    ],
+    "personIds": [
+      "angelo-saracco",
+      "palmarina-soave",
+      "elisa-mariotti"
+    ],
     "scanSoon": true
-  },
-  {
-    "id": "tl-new-deal",
-    "sort": 19330304,
-    "yearLabel": "1933",
-    "kind": "context",
-    "title": "A new president, and the end of Prohibition",
-    "text": "Franklin Roosevelt became president in March 1933, in the depth of the Depression. His New Deal put people to work building roads, parks, and public buildings. In December 1933 Prohibition ended, and selling drinks was legal again.",
-    "sourceIds": ["src-general-history"]
   },
   {
     "id": "tl-elisa-trips-1934",
@@ -221,9 +521,30 @@
     "title": "Indexes name Elisa on two ships",
     "text": "Two 1934 passenger-list indexes name Elisa Saracco Mariotti, age 27. One is the Rex. The other is the Conte di Savoia. The images were not opened, so the trips stay likely. The notes do not give the days of the sailings.",
     "confidence": "likely",
-    "sourceIds": ["src-elisa-rex-1934", "src-elisa-savoia-1934"],
-    "personIds": ["elisa-mariotti"],
+    "sourceIds": [
+      "src-elisa-rex-1934",
+      "src-elisa-savoia-1934"
+    ],
+    "personIds": [
+      "elisa-mariotti"
+    ],
     "scanSoon": true
+  },
+  {
+    "id": "tl-savoia-1934",
+    "sort": 19341121,
+    "yearLabel": "21 November 1934",
+    "kind": "family",
+    "title": "Elisa returns on the Conte di Savoia",
+    "text": "She was already in New York. This index says she arrived 21 November 1934, married, age 27, born Pesaro. The person left behind is her father-in-law, Angelo Saracco. The departure port is not in the line we read. Her first arrival remains 8 September 1922.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-savoia-1934"
+    ],
+    "personIds": [
+      "elisa-mariotti",
+      "angelo-saracco"
+    ]
   },
   {
     "id": "tl-social-security",
@@ -232,7 +553,9 @@
     "kind": "context",
     "title": "Social Security begins",
     "text": "In 1935 the United States created Social Security, a program that later paid many older people a monthly benefit. Paul Borgese's and Tom Borgese's deaths are known in part through Social Security records. Those records are family evidence. The law itself is the history around them.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-john-petition",
@@ -242,9 +565,31 @@
     "title": "John Saracco's naturalization petition",
     "text": "An index dated September 27, 1937, is John Saracco's naturalization petition, with Elisa as his spouse. The petition image was not opened. The index is one of the records that names Castelnuovo Belbo as his birthplace.",
     "confidence": "likely",
-    "sourceIds": ["src-john-petition-1937"],
-    "personIds": ["giovanni-saracco", "elisa-mariotti"],
+    "sourceIds": [
+      "src-john-petition-1937"
+    ],
+    "personIds": [
+      "giovanni-saracco",
+      "elisa-mariotti"
+    ],
     "scanSoon": true
+  },
+  {
+    "id": "tl-enrico-dies",
+    "sort": 19390512,
+    "yearLabel": "12 May 1939",
+    "kind": "family",
+    "title": "Enrico dies of burns",
+    "text": "The death index says 12 May 1939, St. John's Hospital, Queens, extensive burns in an accident. Parents Fortunato and Filomena. Spouse Marie. Buried 15 May 1939 at St. Charles Cemetery, Pinelawn. An older unopened index had the same day and a different birth day. Both notes stay.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-enrico-death"
+    ],
+    "personIds": [
+      "enrico-mariotti",
+      "fortunato-mariotti",
+      "filomena-mariotti"
+    ]
   },
   {
     "id": "tl-ww2-europe",
@@ -253,7 +598,9 @@
     "kind": "context",
     "title": "War begins in Europe",
     "text": "In September 1939 Germany invaded Poland, and the Second World War began in Europe. The United States did not enter yet. Italy, led by Mussolini, joined the war on Germany's side in 1940.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-census-1940",
@@ -263,9 +610,30 @@
     "title": "The census finds Paul, Josephine, and Thomas in Manhattan",
     "text": "Paul is 42, Josephine is 36, and Thomas is 11. They are in the same house they had lived in since 1935. Josephine's age fits a 1904 birth better than 1894. Paul's age fits a birth a little after 1895. The dated records for him still say December 15, 1895.",
     "confidence": "confirmed",
-    "sourceIds": ["src-census-1940"],
-    "personIds": ["paul-borgese", "josephine-farinella", "thomas-borgese"],
+    "sourceIds": [
+      "src-census-1940"
+    ],
+    "personIds": [
+      "paul-borgese",
+      "josephine-farinella",
+      "thomas-borgese"
+    ],
     "scanSoon": true
+  },
+  {
+    "id": "tl-saracco-1940",
+    "sort": 19400401,
+    "yearLabel": "1940",
+    "kind": "family",
+    "title": "John Saracco, waiter in Astoria",
+    "text": "The 1940 census index says he was a waiter in Astoria, and naturalized. Gloria is named. She is living, so her age is not written here.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-census-1940-saracco"
+    ],
+    "personIds": [
+      "giovanni-saracco"
+    ]
   },
   {
     "id": "tl-pearl",
@@ -274,7 +642,24 @@
     "kind": "context",
     "title": "The United States enters the Second World War",
     "text": "On December 7, 1941, Japan attacked the American fleet at Pearl Harbor in Hawaii. The United States entered the war. Millions of men and women served. At home, people rationed meat, sugar, gasoline, and shoes, and factories ran day and night.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
+  },
+  {
+    "id": "tl-john-draft",
+    "sort": 19420215,
+    "yearLabel": "15 February 1942",
+    "kind": "family",
+    "title": "John Saracco's draft card",
+    "text": "A World War II draft index places John Saracco in Astoria on 15 February 1942.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-john-draft"
+    ],
+    "personIds": [
+      "giovanni-saracco"
+    ]
   },
   {
     "id": "tl-draft",
@@ -284,9 +669,16 @@
     "title": "Paul Borgese registers for the draft at age 46",
     "text": "On April 27, 1942, men born from April 28, 1877 through February 16, 1897 had to register. This was called the Fourth Registration, sometimes the \"old man's draft.\" It was a list of older men. It was not the same as sending young soldiers overseas. Paul's card says he was 46, born December 15, 1895, in Italy, living at 77 East Second Avenue, with Josie Borgese as his contact and Thomas Borgese of Newark as his employer. The card itself is on his page.",
     "confidence": "confirmed",
-    "sourceIds": ["src-draft-1942", "src-general-history"],
-    "imageIds": ["img-draft"],
-    "personIds": ["paul-borgese"]
+    "sourceIds": [
+      "src-draft-1942",
+      "src-general-history"
+    ],
+    "imageIds": [
+      "img-draft"
+    ],
+    "personIds": [
+      "paul-borgese"
+    ]
   },
   {
     "id": "tl-elisa-petition",
@@ -297,9 +689,29 @@
     "title": "Elisa petitions for naturalization",
     "text": "Naturalization petition 350284, in the U.S. District Court for the Eastern District of New York, in Brooklyn, is Elisa's. It is dated about 1942, and it says she was 35. The image was read. It is the sworn statement for her birthday, her arrival on the Giuseppe Verdi, her marriage, and her work as a dressmaker at 25-38 Astoria Avenue, Long Island City. The exact day of the petition was not in the note, so this card says about 1942.",
     "confidence": "confirmed",
-    "sourceIds": ["src-elisa-petition-1942"],
-    "personIds": ["elisa-mariotti"],
+    "sourceIds": [
+      "src-elisa-petition-1942"
+    ],
+    "personIds": [
+      "elisa-mariotti"
+    ],
     "scanSoon": true
+  },
+  {
+    "id": "tl-elisa-nat-1944",
+    "sort": 19440228,
+    "yearLabel": "28 February 1944",
+    "kind": "family",
+    "title": "Elisa is naturalized",
+    "text": "An index says she was naturalized on 28 February 1944 in the Eastern District of New York. Her petition is about 1942. Both stay.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-elisa-nat-1944",
+      "src-elisa-petition-1942"
+    ],
+    "personIds": [
+      "elisa-mariotti"
+    ]
   },
   {
     "id": "tl-dday",
@@ -308,7 +720,9 @@
     "kind": "context",
     "title": "D-Day",
     "text": "On June 6, 1944, Allied troops crossed the English Channel and landed on the beaches of Normandy in France. It was a turning point in the war in Europe. Many families remember where they were when they heard the news.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-war-end",
@@ -317,7 +731,9 @@
     "kind": "context",
     "title": "The Second World War ends",
     "text": "The war in Europe ended in May 1945. In August the United States dropped atomic bombs on Hiroshima and Nagasaki. Japan surrendered in September. Soldiers came home, and cities in Europe and Asia had to be rebuilt.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-census-1950",
@@ -327,8 +743,15 @@
     "title": "The census finds the family in Rose Farrinella's household",
     "text": "In Queens, Rose Farrinella is 70, born in Italy. Paul Borgese, 53, is her son-in-law. Josephine is 46, and Thomas Jr. is 21. This is why Rose is likely Josephine's mother.",
     "confidence": "confirmed",
-    "sourceIds": ["src-census-1950"],
-    "personIds": ["rose-farrinella", "paul-borgese", "josephine-farinella", "thomas-borgese"],
+    "sourceIds": [
+      "src-census-1950"
+    ],
+    "personIds": [
+      "rose-farrinella",
+      "paul-borgese",
+      "josephine-farinella",
+      "thomas-borgese"
+    ],
     "scanSoon": true
   },
   {
@@ -338,7 +761,9 @@
     "kind": "context",
     "title": "The Korean War begins",
     "text": "In June 1950 war began in Korea. The United States sent troops. Many young men were drafted or enlisted. An armistice stopped the fighting in July 1953. The country stayed divided.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-army",
@@ -348,8 +773,12 @@
     "title": "Tom Borgese serves in the Army",
     "text": "His Social Security record says he entered the U.S. Army on April 25, 1951, and was released on February 2, 1952, during the Korean War. The record does not say where he served.",
     "confidence": "confirmed",
-    "sourceIds": ["src-numident-tom-sorted"],
-    "personIds": ["thomas-borgese"],
+    "sourceIds": [
+      "src-numident-tom-sorted"
+    ],
+    "personIds": [
+      "thomas-borgese"
+    ],
     "scanSoon": true
   },
   {
@@ -360,8 +789,12 @@
     "title": "A Queens marriage license for Thomas Borgese",
     "text": "The New York City license index lists Thomas Borgese and Gloria Babacco, license 5106, Queens, 1958. Babacco is read as a slip for Saracco. The certificate image has not been seen, so this stays likely. Gloria is living, so this line is kept short.",
     "confidence": "likely",
-    "sourceIds": ["src-marriage-1958"],
-    "personIds": ["thomas-borgese"],
+    "sourceIds": [
+      "src-marriage-1958"
+    ],
+    "personIds": [
+      "thomas-borgese"
+    ],
     "scanSoon": true
   },
   {
@@ -372,8 +805,12 @@
     "title": "Nana says her grandmother Maria dies",
     "text": "Nana said Maria died in 1959. She first said Maria was 78, then corrected herself: 76. Both numbers are kept. There is no death certificate in these notes.",
     "confidence": "family-story",
-    "sourceIds": ["src-nana-call"],
-    "personIds": ["maria-della-costanza"],
+    "sourceIds": [
+      "src-nana-call"
+    ],
+    "personIds": [
+      "maria-della-costanza"
+    ],
     "scanSoon": true
   },
   {
@@ -383,7 +820,9 @@
     "kind": "context",
     "title": "Alaska and Hawaii become states",
     "text": "In 1959 Alaska and Hawaii became the 49th and 50th states. It was the same year Nana says her grandmother Maria died. The statehood is history. Maria's death is a family story. They share a year and nothing else.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-giovanni-dies",
@@ -393,8 +832,12 @@
     "title": "Nana says her father dies at 66",
     "text": "In the 2024 video Nana said Giovanni retired at 65, had a stroke a couple of weeks later, and about a year later had a second stroke. He lived five days. He was 66. She said he died in 1969. This is family story. It also sets aside a different Giovanni Saracco who died in Florida in 1986. That man is not her father.",
     "confidence": "family-story",
-    "sourceIds": ["src-nana-video"],
-    "personIds": ["giovanni-saracco"],
+    "sourceIds": [
+      "src-nana-video"
+    ],
+    "personIds": [
+      "giovanni-saracco"
+    ],
     "scanSoon": true
   },
   {
@@ -404,7 +847,25 @@
     "kind": "context",
     "title": "People land on the moon",
     "text": "On July 20, 1969, NASA set a spacecraft down on the moon, and people watched on television. It was the same year Nana says her father died. The landing is history. His death is her story. They are side by side here so the year is easier to picture.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
+  },
+  {
+    "id": "tl-john-daily-news",
+    "sort": 19690722,
+    "yearLabel": "22 July 1969",
+    "kind": "family",
+    "title": "A Daily News line for John Saracco",
+    "text": "The obituary index is dated 24 July 1969 and gives the death as 22 July 1969. Nana's account and Elisa's 2010 obituary say 1969, without this day.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-john-obit",
+      "src-falmouth-elisa-2010"
+    ],
+    "personIds": [
+      "giovanni-saracco"
+    ]
   },
   {
     "id": "tl-paul-dies",
@@ -414,9 +875,45 @@
     "title": "A Paul Borgese born the same day dies",
     "text": "The Social Security Death Index lists Paul Borgese, born December 15, 1895, died January 1979, last residence Hackensack, New Jersey. The day of death is not given. The index does not name a wife or son. Because the birth day matches the petition and the draft card, this is likely our Paul. It is not a death certificate that names the family.",
     "confidence": "likely",
-    "sourceIds": ["src-ssdi-paul", "src-ssdi-paul-sorted"],
-    "personIds": ["paul-borgese"],
+    "sourceIds": [
+      "src-ssdi-paul",
+      "src-ssdi-paul-sorted"
+    ],
+    "personIds": [
+      "paul-borgese"
+    ],
     "scanSoon": true
+  },
+  {
+    "id": "tl-paul-nj-death",
+    "sort": 19790113,
+    "yearLabel": "13 January 1979",
+    "kind": "family",
+    "title": "A New Jersey index for Paul",
+    "text": "The New Jersey death index says 13 January 1979, Hackensack, age 83. Social Security says January 1979 and does not give the day.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-paul-death-1979",
+      "src-ssdi-paul"
+    ],
+    "personIds": [
+      "paul-borgese"
+    ]
+  },
+  {
+    "id": "tl-josephine-dies",
+    "sort": 19930220,
+    "yearLabel": "20 February 1993",
+    "kind": "family",
+    "title": "Josephine dies in Hackensack",
+    "text": "The New Jersey death index says 20 February 1993, Hackensack.",
+    "confidence": "confirmed",
+    "sourceIds": [
+      "src-ancestry-josephine-death"
+    ],
+    "personIds": [
+      "josephine-farinella"
+    ]
   },
   {
     "id": "tl-sept11",
@@ -425,7 +922,9 @@
     "kind": "context",
     "title": "Attacks in New York and at the Pentagon",
     "text": "On September 11, 2001, hijacked planes destroyed the World Trade Center in New York and damaged the Pentagon. The city where this family had lived for decades was changed. Tom Borgese died four years later.",
-    "sourceIds": ["src-general-history"]
+    "sourceIds": [
+      "src-general-history"
+    ]
   },
   {
     "id": "tl-tom-dies",
@@ -435,8 +934,16 @@
     "title": "Tom Borgese dies",
     "text": "The Falmouth Enterprise of June 10, 2005, page 2, says Thomas A. Borgese died on June 8, 2005, of leukemia, of New York City and Woods Hole. June 10 is the day the paper was published. Social Security and the physiology society's list also say June 8. The Chapman Funeral Home page title still says June 6, and that funeral-home text was not opened. Howard Beach remains the place in the Social Security file. All of these stay.",
     "confidence": "confirmed",
-    "sourceIds": ["src-falmouth-tom-2005", "src-numident-tom-sorted", "src-aps-obit", "src-chapman", "src-findagrave-tom"],
-    "personIds": ["thomas-borgese"],
+    "sourceIds": [
+      "src-falmouth-tom-2005",
+      "src-numident-tom-sorted",
+      "src-aps-obit",
+      "src-chapman",
+      "src-findagrave-tom"
+    ],
+    "personIds": [
+      "thomas-borgese"
+    ],
     "conflict": true,
     "scanSoon": true
   },
@@ -449,8 +956,14 @@
     "text": "The Falmouth Enterprise of August 31, 2010, page 2, says Elisa (Mariotti) Saracco died on August 28, 2010, at Heritage at Falmouth, at the age of 103. August 31 is the day the paper was published, which is why the old index line used that day. The Social Security Death Index also says August 28, 2010, under the spelling Elise Saracco, with a last residence in Barnstable County, Massachusetts, ZIP 02543.",
     "confidence": "confirmed",
     "conflict": true,
-    "sourceIds": ["src-falmouth-elisa-2010", "src-ssdi-elisa", "src-falmouth-elisa"],
-    "personIds": ["elisa-mariotti"],
+    "sourceIds": [
+      "src-falmouth-elisa-2010",
+      "src-ssdi-elisa",
+      "src-falmouth-elisa"
+    ],
+    "personIds": [
+      "elisa-mariotti"
+    ],
     "scanSoon": true
   },
   {
@@ -462,8 +975,13 @@
     "title": "Enrico comes to America in three trips",
     "text": "Nana said her Mariotti grandfather came alone, then returned for his oldest son Guido, then came again for the rest of the family. His parents and his sister stayed in Italy. She did not give the years. A word that sounded like Persia on one call is not used as a place.",
     "confidence": "family-story",
-    "sourceIds": ["src-nana-call", "src-nana-video"],
-    "personIds": ["enrico-mariotti"],
+    "sourceIds": [
+      "src-nana-call",
+      "src-nana-video"
+    ],
+    "personIds": [
+      "enrico-mariotti"
+    ],
     "scanSoon": true
   },
   {
@@ -473,10 +991,15 @@
     "yearLabel": "Year not remembered",
     "kind": "family",
     "title": "Nana thinks Giovanni came by way of Canada",
-    "text": "She thinks he went first to a cousin in Canada, then to New York. She said this is what she thinks, not something she saw. She also has a separate guess that clerks at Ellis Island wrote John because he said Johnny. No ship list for him has been tied to the family. The year is unknown.",
+    "text": "She thinks he went first to a cousin in Canada, then to New York. She said this is what she thinks, not something she saw. She also has a separate guess that clerks at Ellis Island wrote John because he said Johnny. She does not know the year he first arrived.",
     "confidence": "family-story",
-    "sourceIds": ["src-nana-video", "src-nana-call"],
-    "personIds": ["giovanni-saracco"],
+    "sourceIds": [
+      "src-nana-video",
+      "src-nana-call"
+    ],
+    "personIds": [
+      "giovanni-saracco"
+    ],
     "scanSoon": true
   },
   {
@@ -488,8 +1011,13 @@
     "title": "Pierino Saracco goes to Argentina",
     "text": "Nana said Giovanni's older brother went to Buenos Aires, not to the United States, and owned a factory that made cardboard boxes. He married and had two children. Their names were not given. The year was not given.",
     "confidence": "family-story",
-    "sourceIds": ["src-nana-call", "src-nana-video"],
-    "personIds": ["pierino-saracco"],
+    "sourceIds": [
+      "src-nana-call",
+      "src-nana-video"
+    ],
+    "personIds": [
+      "pierino-saracco"
+    ],
     "scanSoon": true
   }
 ]
