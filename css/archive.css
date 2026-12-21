@@ -201,7 +201,9 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 .eyebrow { display: none; }
 .lede { font-size: 1.15rem; }
 .person-top { display: grid; gap: 1rem; }
-@media (min-width: 40rem) { .person-top { grid-template-columns: auto 1fr; align-items: end; } }
+.nee { font-size: 0.55em; color: var(--muted); font-family: var(--sans); letter-spacing: 0; }
+.person-top .portrait { max-width: 12rem; min-height: 10rem; }
+@media (min-width: 40rem) { .person-top { grid-template-columns: 12rem minmax(0, 1fr); align-items: start; } }
 
 .site-footer, footer.site-footer {
   border-top: 1px solid var(--line);

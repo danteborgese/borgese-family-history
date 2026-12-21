@@ -398,9 +398,9 @@ function renderClaim(claim) {
   block.className = "map-claim";
   const top = document.createElement("p");
   top.appendChild(pill(claim.confidence));
-  const person = family.peopleById[claim.personId];
+  const person = family.peopleById[claim.personId === "paul-borgese" ? "paul-borgese-1895" : claim.personId] || family.peopleById[claim.personId];
   const link = document.createElement("a");
-  link.href = `person.html?id=${encodeURIComponent(claim.personId)}`;
+  link.href = `person.html?id=${encodeURIComponent(person ? person.id : claim.personId)}`;
   link.textContent = person ? person.displayName : claim.personId;
   top.append(" ");
   top.appendChild(link);
@@ -429,9 +429,9 @@ function renderClaim(claim) {
     also.append("Also named: ");
     claim.also.forEach((item, index) => {
       if (index) also.append(", ");
-      const who = family.peopleById[item.personId];
+      const who = family.peopleById[item.personId === "paul-borgese" ? "paul-borgese-1895" : item.personId] || family.peopleById[item.personId];
       const a = document.createElement("a");
-      a.href = `person.html?id=${encodeURIComponent(item.personId)}`;
+      a.href = `person.html?id=${encodeURIComponent(who ? who.id : item.personId)}`;
       a.textContent = who ? who.displayName : item.personId;
       also.appendChild(a);
     });

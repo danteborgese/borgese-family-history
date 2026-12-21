@@ -155,6 +155,7 @@ h3 { font-size: 1.35rem; margin: 1.2rem 0 0.4rem; }
   border-radius: 0 16px 16px 0;
 }
 .quote p { margin: 0.3rem 0; font-size: 1.3rem; }
+.quote a, .lede a, .fact a, .source-card p a { text-decoration: underline; }
 .quote footer { color: var(--ink-soft); font-size: 1rem; }
 
 .pill {

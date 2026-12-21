@@ -60,8 +60,20 @@ function openSearch() {
   input.focus();
   let people = [];
   let sources = [];
-  fetch("data/people.json").then((r) => r.json()).then((rows) => { people = rows; draw(); });
-  fetch("data/sources.json").then((r) => r.json()).then((rows) => { sources = rows; draw(); });
+  fetch("data/public-index.json").then((r) => r.json()).then((index) => {
+    people = (index.people || []).map((person) => ({
+      id: person.id,
+      living: person.living,
+      displayName: person.name,
+      alsoKnownAs: [...(person.also_known_as || []), person.birth_name].filter(Boolean)
+    }));
+    sources = (index.sources || []).map((source) => ({
+      id: source.id,
+      title: source.title,
+      covers: source.summary || ""
+    }));
+    draw();
+  });
   function draw() {
     const q = input.value.trim().toLowerCase();
     list.textContent = "";

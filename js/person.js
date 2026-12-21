@@ -1,4 +1,4 @@
-import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLines, showError, fillQuoted, podcastQuoteUrl } from "./common.js";
+import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLines, showError, fillQuoted, podcastQuoteUrl, appendMarkdown } from "./common.js";
 
 const params = new URLSearchParams(location.search);
 const id = params.get("id");
@@ -33,7 +33,18 @@ function renderPerson(person, data, mapData) {
   eye.className = "eyebrow";
   eye.textContent = person.living ? "Living person" : "A person in the family";
   const h = document.createElement("h1");
-  h.textContent = person.displayName;
+  h.textContent = person.name || person.displayName;
+  const married = (person.marriedNames || [])[0];
+  const birth = person.birthName || "";
+  if (married && birth && married !== birth) {
+    const maiden = birth.trim().split(/\s+/).pop();
+    if (maiden) {
+      const nee = document.createElement("span");
+      nee.className = "nee";
+      nee.textContent = ` (née ${maiden})`;
+      h.appendChild(nee);
+    }
+  }
   intro.append(eye, h);
   if (person.alsoKnownAs && person.alsoKnownAs.length) {
     const aka = document.createElement("p");
@@ -59,7 +70,7 @@ function renderPerson(person, data, mapData) {
   if (person.summary) {
     const p = document.createElement("p");
     p.className = "lede";
-    p.textContent = person.summary;
+    appendMarkdown(p, person.summary);
     wrap.appendChild(p);
   }
 
@@ -209,7 +220,7 @@ function storyBlock(person) {
       link.textContent = story.quote;
       p.appendChild(link);
     } else {
-      p.append(story.quote);
+      appendMarkdown(p, story.quote);
     }
     p.append("”");
     if (quotedUrl && story.speakerVerified === false) {

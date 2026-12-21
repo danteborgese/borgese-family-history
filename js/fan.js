@@ -16,7 +16,7 @@ loadFamily().then((data) => {
   }
   const params = new URLSearchParams(location.search);
   const start = params.get("id") || "dante-borgese";
-  select.value = data.peopleById[start] ? start : "paul-borgese";
+  select.value = data.peopleById[start] ? start : "paul-borgese-1895";
   const viewport = fanNode("view");
   const content = viewport.querySelector(".pan-content");
   const pan = mountPanzoom(viewport);
@@ -156,8 +156,10 @@ function wedgeClass(person, confidence) {
 
 function shortName(person) {
   const parts = person.displayName.split(" ");
-  if (person.displayName.length <= 18) return person.displayName;
-  return parts[0] + " " + parts[parts.length - 1];
+  const label = String(person.name || person.displayName || "").replace(/\s*\([^)]*\)\s*$/, "").trim();
+  if (label.length <= 18) return label;
+  const bits = label.split(" ");
+  return bits[0] + " " + bits[bits.length - 1];
 }
 
 function shortYears(person) {

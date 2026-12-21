@@ -14,7 +14,7 @@ loadFamily().then((data) => {
   }
   const more = document.createElement("p");
   const a = document.createElement("a");
-  a.href = "person.html?id=paul-borgese";
+  a.href = "person.html?id=paul-borgese-1895";
   a.textContent = "Open Paul Borgese's page";
   more.appendChild(a);
   host.appendChild(more);

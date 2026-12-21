@@ -103,10 +103,10 @@ function build(data, expanded) {
     return card;
   }
 
-  const taSibs = expanded ? others(data, "union-tommaso-angela", ["paul-borgese"]) : [];
-  const roseSibs = expanded ? others(data, "union-rose", ["josephine-farinella"]) : [];
-  const elisaSibs = expanded ? others(data, "union-maria-enrico", ["elisa-mariotti"]) : [];
-  const giovanniSibs = expanded ? others(data, "union-angelo-palmarina", ["giovanni-saracco"]) : [];
+  const taSibs = expanded ? others(data, "union-tommaso-angela", ["paul-borgese-1895"]) : [];
+  const roseSibs = expanded ? others(data, "union-rose", ["josephine-farinella-1904"]) : [];
+  const elisaSibs = expanded ? others(data, "union-maria-enrico", ["elisa-mariotti-1907"]) : [];
+  const giovanniSibs = expanded ? others(data, "union-angelo-palmarina", ["giovanni-saracco-1903"]) : [];
   const tomSibs = expanded ? others(data, "union-tom-gloria", ["andrew-borgese"]) : [];
 
   const leftExtra = (taSibs.length + tomSibs.length) * (CARD_W + 12);
@@ -119,8 +119,8 @@ function build(data, expanded) {
   const paulX = leftPad;
   const josephineX = paulX + CARD_W + SPOUSE;
 
-  const paul = add("paul-borgese", paulX, y(3));
-  const josephine = add("josephine-farinella", josephineX, y(3));
+  const paul = add("paul-borgese-1895", paulX, y(3));
+  const josephine = add("josephine-farinella-1904", josephineX, y(3));
 
   const paulC = center(paul);
   const josephineC = center(josephine);
@@ -129,10 +129,10 @@ function build(data, expanded) {
   let roseX = josephineC - CARD_W / 2;
   if (taX + taW + GAP > roseX) roseX = taX + taW + GAP;
 
-  const tommaso = add("tommaso-borgese", taX, y(4));
+  const tommaso = add("tommaso-borgese-misilmeri", taX, y(4));
   const angela = add("angela-portanova", taX + CARD_W + SPOUSE, y(4));
-  const frank = add("frank-farinella", roseX, y(4));
-  const rose = add("rose-farrinella", roseX + CARD_W + SPOUSE, y(4));
+  const frank = add("francesco-farinella", roseX, y(4));
+  const rose = add("rosa-leone", roseX + CARD_W + SPOUSE, y(4));
 
   // Angelo's parents' block is wider than Giovanni and Elisa and is centered
   // on them, so it sticks out to the left. Keep that block clear of Rosa.
@@ -146,8 +146,8 @@ function build(data, expanded) {
     roseSibRight + GAP + giovanniSibs.length * sibPitch
   );
   const elisaX = giovanniX + CARD_W + SPOUSE;
-  const giovanni = add("giovanni-saracco", giovanniX, y(3));
-  const elisa = add("elisa-mariotti", elisaX, y(3));
+  const giovanni = add("giovanni-saracco-1903", giovanniX, y(3));
+  const elisa = add("elisa-mariotti-1907", elisaX, y(3));
 
   const geLeft = giovanniX;
   const geRight = elisaX + CARD_W;
@@ -156,8 +156,8 @@ function build(data, expanded) {
   const angeloX = geCenter - nanaParentsW / 2;
   const enricoX = angeloX + taW + 28;
   const angelo = add("angelo-saracco", angeloX, y(4));
-  const palmarina = add("palmarina-soave", angeloX + CARD_W + SPOUSE, y(4));
-  const enrico = add("enrico-mariotti", enricoX, y(4));
+  const palmarina = add("palmerina-soave", angeloX + CARD_W + SPOUSE, y(4));
+  const enrico = add("enrico-mariotti-1878", enricoX, y(4));
   const maria = add("maria-della-costanza", enricoX + CARD_W + SPOUSE, y(4));
 
   const mariaC = center(maria);
@@ -174,7 +174,7 @@ function build(data, expanded) {
   const meet = (pjMid + geMid) / 2;
   const tomX = meet - SPOUSE / 2 - CARD_W;
   const gloriaX = meet + SPOUSE / 2;
-  const tom = add("thomas-borgese", tomX, y(2));
+  const tom = add("thomas-borgese-1929", tomX, y(2));
   const gloria = add("gloria-borgese", gloriaX, y(2));
 
   const tgMid = marriageMid(tom, gloria);
@@ -197,14 +197,14 @@ function build(data, expanded) {
   marry(wires, data, "union-tom-gloria", tom, gloria);
   marry(wires, data, "union-andrew-jeanne", andrew, jeanne);
 
-  descend(wires, buttons, data, "union-tommaso-angela", [tommaso, angela], [paul], "paul-borgese", taSibsPlace);
-  descend(wires, buttons, data, "union-rose", [frank, rose], [josephine], "josephine-farinella");
+  descend(wires, buttons, data, "union-tommaso-angela", [tommaso, angela], [paul], "paul-borgese-1895", taSibsPlace);
+  descend(wires, buttons, data, "union-rose", [frank, rose], [josephine], "josephine-farinella-1904");
   descend(wires, buttons, data, "union-francesco-saracco", [francesco], [angelo], "angelo-saracco");
-  descend(wires, buttons, data, "union-fortunato-filomena", [fortunato, filomena], [enrico], "enrico-mariotti");
-  descend(wires, buttons, data, "union-angelo-palmarina", [angelo, palmarina], [giovanni], "giovanni-saracco");
-  descend(wires, buttons, data, "union-maria-enrico", [enrico, maria], [elisa], "elisa-mariotti");
+  descend(wires, buttons, data, "union-fortunato-filomena", [fortunato, filomena], [enrico], "enrico-mariotti-1878");
+  descend(wires, buttons, data, "union-angelo-palmarina", [angelo, palmarina], [giovanni], "giovanni-saracco-1903");
+  descend(wires, buttons, data, "union-maria-enrico", [enrico, maria], [elisa], "elisa-mariotti-1907");
   descend(wires, buttons, data, "union-lucia", [lucia, husband], [maria], "maria-della-costanza");
-  descend(wires, buttons, data, "union-paul-josephine", [paul, josephine], [tom], "thomas-borgese");
+  descend(wires, buttons, data, "union-paul-josephine", [paul, josephine], [tom], "thomas-borgese-1929");
   descend(wires, buttons, data, "union-giovanni-elisa", [giovanni, elisa], [gloria], "gloria-borgese");
   descend(wires, buttons, data, "union-tom-gloria", [tom, gloria], [andrew], "andrew-borgese");
   descend(wires, buttons, data, "union-andrew-jeanne", [andrew, jeanne], [dante, gio], null);
@@ -423,7 +423,7 @@ function marriagePoint(left, right) {
 }
 
 function marry(wires, data, unionId, left, right) {
-  const union = data.unions.find((item) => item.id === unionId);
+  const union = data.unions.find((item) => item.id === unionId) || { confidence: "likely", children: [] };
   wires.push({
     kind: "h",
     x1: left.x + left.w,
@@ -444,7 +444,7 @@ function marryPair(wires, data, union, left, right) {
 }
 
 function descend(wires, buttons, data, unionId, parents, children, directId) {
-  const union = data.unions.find((item) => item.id === unionId);
+  const union = data.unions.find((item) => item.id === unionId) || { confidence: "likely", children: [] };
   const link = directId ? union.children.find((child) => child.id === directId) : union.children[0];
   const dashed = !link || link.confidence !== "confirmed";
   const origin = parents.length === 1 ? { x: center(parents[0]), y: parents[0].y + parents[0].h } : marriagePoint(parents[0], parents[1]);

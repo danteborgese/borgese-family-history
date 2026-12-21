@@ -521,6 +521,24 @@ import { buildTree } from "./js/tree.js";
 import { treeDateLine } from "./js/cards.js";
 const unions = JSON.parse(readFileSync("data/unions.json", "utf8"));
 const people = JSON.parse(readFileSync("data/people.json", "utf8"));
+const idMap = {
+  "paul-borgese": "paul-borgese-1895",
+  "josephine-farinella": "josephine-farinella-1904",
+  "tommaso-borgese": "tommaso-borgese-misilmeri",
+  "frank-farinella": "francesco-farinella",
+  "rose-farrinella": "rosa-leone",
+  "giovanni-saracco": "giovanni-saracco-1903",
+  "elisa-mariotti": "elisa-mariotti-1907",
+  "palmarina-soave": "palmerina-soave",
+  "enrico-mariotti": "enrico-mariotti-1878",
+  "thomas-borgese": "thomas-borgese-1929",
+  "paul-borgese-son": "paul-borgese"
+};
+const mapId = (id) => idMap[id] || id;
+for (const union of unions) {
+  union.partners = union.partners.map(mapId);
+  for (const child of union.children) child.id = mapId(child.id);
+}
 const marriagesOf = {};
 for (const union of unions) {
   for (const id of union.partners) (marriagesOf[id] ||= []).push(union);

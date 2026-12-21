@@ -1,4 +1,4 @@
-import { loadFamily, pill, showError } from "./common.js";
+import { loadFamily, pill, showError, appendMarkdown } from "./common.js";
 import "./shell.js";
 
 const filters = { kind: "all", decade: "any", person: "any", place: "any" };
@@ -108,7 +108,7 @@ function draw(data) {
     article.appendChild(h);
     if (source.covers) {
       const p = document.createElement("p");
-      p.textContent = source.covers;
+      appendMarkdown(p, source.covers);
       article.appendChild(p);
     }
     if (source.url) {
