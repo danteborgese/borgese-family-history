@@ -1,300 +1,293 @@
-import { loadFamily, pill, sourceList, portraitSlot, scanSoon, figureFor, lifeLines, showError, fillQuoted, podcastQuoteUrl } from "./common.js";
+import { appendMarkdown, openLightbox, setLightboxData } from "./common.js";
+import {
+  branchLabel,
+  branchOf,
+  encyclopediaName,
+  familyOf,
+  formatDate,
+  photosFor,
+  pillEl,
+  shortName,
+  sourcesFor,
+  storiesFor,
+  verbatimFrom
+} from "./archive.js";
 
 const params = new URLSearchParams(location.search);
 const id = params.get("id");
 
 Promise.all([
-  loadFamily(),
-  fetch("data/map.json").then((response) => (response.ok ? response.json() : null)).catch(() => null)
-]).then(([data, mapData]) => {
-  const person = data.peopleById[id];
+  fetch("data/public-index.json").then((r) => {
+    if (!r.ok) throw new Error("Could not load public-index");
+    return r.json();
+  })
+]).then(([index]) => {
+  const peopleById = Object.fromEntries((index.people || []).map((person) => [person.id, person]));
+  const person = peopleById[id];
   const root = document.querySelector("#person");
   if (!person) {
     root.textContent = "";
     const p = document.createElement("p");
-    p.textContent = "That person is not in this book yet.";
+    p.textContent = "That person is not in this archive yet.";
     const a = document.createElement("a");
     a.href = "people.html";
     a.textContent = "See everyone.";
     root.append(p, a);
     return;
   }
-  document.title = `${person.displayName} · Borgese family`;
-  root.appendChild(renderPerson(person, data, mapData));
-}).catch(showError);
+  document.title = `${encyclopediaName(person)} · Borgese Family Archive`;
+  root.appendChild(renderPerson(person, index, peopleById));
+}).catch((err) => {
+  const main = document.querySelector("main");
+  const p = document.createElement("p");
+  p.className = "callout";
+  p.textContent = "The family pages did not load. Start a small web server in this folder and try again. " + err.message;
+  main?.prepend(p);
+});
 
-function renderPerson(person, data, mapData) {
-  const wrap = document.createElement("article");
-  const top = document.createElement("div");
-  top.className = "person-top";
-  top.appendChild(portraitSlot(person.living));
-  const intro = document.createElement("div");
-  const eye = document.createElement("p");
-  eye.className = "eyebrow";
-  eye.textContent = person.living ? "Living person" : "A person in the family";
-  const h = document.createElement("h1");
-  h.textContent = person.displayName;
-  intro.append(eye, h);
-  if (person.alsoKnownAs && person.alsoKnownAs.length) {
+function renderPerson(person, index, peopleById) {
+  const wrap = document.createElement("div");
+  wrap.className = "person-layout";
+  const main = document.createElement("div");
+  const side = document.createElement("aside");
+
+  const crumb = document.createElement("p");
+  crumb.className = "breadcrumb";
+  crumb.innerHTML = `<a href="index.html">Archive</a> / <a href="people.html">People</a> / ${branchLabel(branchOf(person))}`;
+  const head = document.createElement("div");
+  head.className = "person-head";
+  const titles = document.createElement("div");
+  const h1 = document.createElement("h1");
+  h1.textContent = encyclopediaName(person);
+  titles.appendChild(h1);
+  if ((person.also_known_as || []).length) {
     const aka = document.createElement("p");
     aka.className = "quiet";
-    aka.textContent = "Also known as " + person.alsoKnownAs.join(", ") + ".";
-    intro.appendChild(aka);
+    aka.textContent = "Also known as " + person.also_known_as.join(", ") + ".";
+    titles.appendChild(aka);
   }
-  intro.appendChild(pill(person.living ? "living" : person.confidence));
-  top.appendChild(intro);
-  wrap.appendChild(top);
-
   if (person.living) {
-    const p = document.createElement("p");
-    p.className = "lede";
-    p.textContent = person.blurb || "Living. Name only.";
-    const why = document.createElement("p");
-    why.className = "quiet";
-    why.textContent = "Birth dates, ages, addresses, and stories stay off this page while someone may be living. Dante can add more later if the family wants that.";
-    wrap.append(p, why, familyBlock(person, data, true));
-    return wrap;
+    const lede = document.createElement("p");
+    lede.className = "lede";
+    lede.textContent = "Living relative. This page shows a name and family links only.";
+    titles.appendChild(lede);
+  } else if (person.summary) {
+    const lede = document.createElement("p");
+    lede.className = "lede";
+    appendMarkdown(lede, person.summary);
+    titles.appendChild(lede);
+  }
+  head.append(titles, pillEl(person.living ? "living" : person.confidence));
+  main.append(crumb, head);
+
+  if (!person.living) {
+    main.appendChild(sourceCards(person, index));
+    main.appendChild(storyCards(person, index));
+    main.appendChild(mediaGallery(person, index));
   }
 
-  if (person.summary) {
-    const p = document.createElement("p");
-    p.className = "lede";
-    p.textContent = person.summary;
-    wrap.appendChild(p);
-  }
+  side.appendChild(vitalCard(person));
+  side.appendChild(familyCard(person, peopleById));
+  const tree = document.createElement("a");
+  tree.className = "btn";
+  tree.href = `tree.html?id=${encodeURIComponent(person.id)}`;
+  tree.textContent = `View ${shortName(person)} in the family tree`;
+  side.appendChild(tree);
 
-  const onMap = mapLinks(person, mapData);
-  if (onMap) wrap.appendChild(onMap);
-  wrap.appendChild(factBlocks(person, data));
-  wrap.appendChild(lifeBlock(person, data));
-  if (person.stories && person.stories.length) wrap.appendChild(storyBlock(person));
-  wrap.appendChild(familyBlock(person, data, false));
+  wrap.append(main, side);
   return wrap;
 }
 
-function mapLinks(person, mapData) {
-  if (!mapData || person.living) return null;
-  const places = (mapData.places || []).filter((place) => (place.claims || []).some((claim) => (
-    claim.personId === person.id || (claim.also || []).some((item) => item.personId === person.id)
-  )));
-  if (!places.length) return null;
-  const p = document.createElement("p");
-  p.className = "map-links";
-  p.append("On the map: ");
-  places.forEach((place, index) => {
-    if (index) p.append(", ");
-    const link = document.createElement("a");
-    link.href = `map.html#${encodeURIComponent(place.id)}`;
-    link.textContent = place.name;
-    p.appendChild(link);
-  });
-  p.append(".");
-  return p;
-}
-
-function lifeBlock(person, data) {
-  const section = document.createElement("section");
+function vitalCard(person) {
+  const card = document.createElement("section");
+  card.className = "vital-card";
   const h = document.createElement("h2");
-  h.textContent = "Years";
-  section.appendChild(h);
-  for (const line of lifeLines(person)) {
-    const div = document.createElement("div");
-    div.className = "fact";
+  h.textContent = person.living ? "Living relative" : "Recorded facts";
+  card.appendChild(h);
+  if (person.living) {
     const p = document.createElement("p");
-    p.textContent = line.text;
-    div.appendChild(p);
-    if (line.confidence) div.appendChild(pill(line.confidence));
-    if (line.block) {
-      if (line.block.note) {
-        const note = document.createElement("p");
-        note.className = "note";
-        note.textContent = line.block.note;
-        div.appendChild(note);
-      }
-      if (line.block.alternates) {
-        for (const alt of line.block.alternates) {
-          const box = document.createElement("div");
-          box.className = "conflict";
-          const strong = document.createElement("strong");
-          strong.textContent = alt.date + ". ";
-          box.appendChild(strong);
-          box.append(alt.detail || "");
-          box.appendChild(document.createElement("div")).appendChild(pill(alt.confidence));
-          box.appendChild(sourceList(alt.sourceIds, data));
-          div.appendChild(box);
-        }
-      }
-      div.appendChild(sourceList(line.block.sourceIds, data));
-    }
-    section.appendChild(div);
+    p.className = "quiet";
+    p.textContent = "Birth dates, years, ages, addresses, and contact details stay off this public page.";
+    card.appendChild(p);
+    return card;
   }
-  return section;
+  const rows = [
+    ["Birth", [formatDate(person.birth_date), person.birth_place].filter(Boolean).join(" · ")],
+    ["Death", [formatDate(person.death_date), person.death_place].filter(Boolean).join(" · ")],
+    ["Places", (person.places || []).join(", ")]
+  ];
+  for (const [label, value] of rows) {
+    if (!value) continue;
+    const row = document.createElement("div");
+    row.className = "vital-row";
+    const left = document.createElement("span");
+    left.textContent = label;
+    const right = document.createElement("strong");
+    right.textContent = value;
+    row.append(left, right);
+    card.appendChild(row);
+  }
+  return card;
 }
 
-function factBlocks(person, data) {
-  const section = document.createElement("section");
+function familyCard(person, peopleById) {
+  const card = document.createElement("section");
+  card.className = "family-card";
   const h = document.createElement("h2");
-  h.textContent = "How we know";
-  section.appendChild(h);
-  const facts = person.facts || [];
-  const used = new Set();
-  const imageIds = [];
-  for (const fact of facts) {
-    for (const imageId of fact.imageIds || []) {
-      if (!imageIds.includes(imageId)) imageIds.push(imageId);
+  h.textContent = "Immediate family";
+  card.appendChild(h);
+  const family = familyOf(person, peopleById);
+  const groups = [
+    ["Parent", family.parents],
+    ["Spouse", family.spouses],
+    ["Child", family.children],
+    ["Brother or sister", family.siblings]
+  ];
+  let any = false;
+  for (const [role, people] of groups) {
+    for (const item of people) {
+      any = true;
+      const a = document.createElement("a");
+      a.className = "family-link";
+      a.href = `person.html?id=${encodeURIComponent(item.id)}`;
+      const label = document.createElement("span");
+      label.className = "role";
+      label.textContent = item.living ? `${role} · living, name only` : `${role} · ${item.confidence}`;
+      const name = document.createElement("strong");
+      name.textContent = encyclopediaName(item);
+      a.append(label, name);
+      card.appendChild(a);
     }
   }
-  if (!imageIds.length) {
-    section.appendChild(scanSoon("No record photo is attached to this page yet. A scan can be dropped in later."));
+  if (!any) {
+    const p = document.createElement("p");
+    p.className = "quiet";
+    p.textContent = "No parent, spouse, or child link is stored for this person yet.";
+    card.appendChild(p);
   }
-  for (const imageId of imageIds) {
-    const image = data.imageById[imageId];
-    const group = facts.filter((fact) => (fact.imageIds || []).includes(imageId));
-    group.forEach((fact) => used.add(fact));
-    if (image) section.appendChild(figureFor(image, data));
-    const block = document.createElement("div");
-    block.className = "fact-block";
-    for (const fact of group) block.appendChild(renderFact(fact, data));
-    section.appendChild(block);
-  }
-  const rest = facts.filter((fact) => !used.has(fact));
-  if (rest.length) {
-    section.appendChild(scanSoon("These facts do not have a scan on this site yet."));
-    const block = document.createElement("div");
-    for (const fact of rest) block.appendChild(renderFact(fact, data));
-    section.appendChild(block);
+  return card;
+}
+
+function sourceCards(person, index) {
+  const section = document.createElement("section");
+  const rank = { obituary: 0, newspaper: 1, gravestone: 2, "civil-record": 3, census: 4, manifest: 5 };
+  const sources = sourcesFor(person, index.sources)
+    .filter((source) => ["obituary", "newspaper", "gravestone", "civil-record", "census", "manifest"].includes(source.type))
+    .sort((a, b) => (rank[a.type] ?? 9) - (rank[b.type] ?? 9));
+  if (!sources.length) return section;
+  const h = document.createElement("h2");
+  h.textContent = "Primary sources";
+  section.appendChild(h);
+  for (const source of sources) {
+    const frame = document.createElement("article");
+    frame.className = "archive-frame";
+    const top = document.createElement("div");
+    top.className = "frame-top";
+    const title = document.createElement("h3");
+    title.textContent = source.title;
+    top.append(title, pillEl(source.confidence));
+    frame.appendChild(top);
+    const cite = document.createElement("p");
+    cite.className = "citation";
+    cite.textContent = [source.date_covered, source.type].filter(Boolean).join(" · ");
+    frame.appendChild(cite);
+    const quote = verbatimFrom(source.summary);
+    if (quote) {
+      const block = document.createElement("blockquote");
+      block.className = "verbatim";
+      block.textContent = `“${quote}”`;
+      frame.appendChild(block);
+    }
+    const summary = document.createElement("p");
+    appendMarkdown(summary, source.summary || "");
+    frame.appendChild(summary);
+    if (source.url) {
+      const a = document.createElement("a");
+      a.className = "btn secondary";
+      a.href = source.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = "Inspect original scan";
+      frame.appendChild(a);
+    }
+    section.appendChild(frame);
   }
   return section;
 }
 
-function renderFact(fact, data) {
-  const div = document.createElement("div");
-  div.className = "fact";
-  const label = document.createElement("p");
-  label.className = "label";
-  label.textContent = fact.label;
-  const value = document.createElement("p");
-  fillQuoted(value, fact.value, fact.quotes);
-  div.append(label, value, pill(fact.confidence));
-  if (fact.conflict) {
-    const flag = document.createElement("p");
-    flag.className = "conflict";
-    flag.textContent = "The records or the stories do not agree. Both versions are written above. We do not pick a winner.";
-    div.appendChild(flag);
-  }
-  div.appendChild(sourceList(fact.sourceIds, data));
-  return div;
-}
-
-function storyBlock(person) {
+function storyCards(person, index) {
   const section = document.createElement("section");
+  const stories = storiesFor(person, index.stories);
+  if (!stories.length) return section;
   const h = document.createElement("h2");
   h.textContent = "In Nana's words";
   const intro = document.createElement("p");
   intro.className = "quiet";
-  intro.textContent = "These are family stories. A story can be treasured and still be unproved. Where a line comes from auto-captions, a word may be off.";
+  intro.textContent = "Family stories stay labeled as oral history. Markdown links in the notes stay clickable.";
   section.append(h, intro);
-  for (const story of person.stories) {
+  for (const story of stories) {
     const q = document.createElement("blockquote");
     q.className = "quote";
     const p = document.createElement("p");
-    const podcastId = story.quoteSourceId || (story.sourceIds || []).find((id) => podcastQuoteUrl(id, story.at));
-    const quotedUrl = podcastQuoteUrl(podcastId, story.at);
-    p.append("“");
-    if (quotedUrl) {
-      const link = document.createElement("a");
-      link.href = quotedUrl;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = story.quote;
-      p.appendChild(link);
-    } else {
-      p.append(story.quote);
-    }
-    p.append("”");
-    if (quotedUrl && story.speakerVerified === false) {
-      const note = document.createElement("span");
-      note.className = "speaker-note";
-      note.textContent = " speaker not yet verified";
-      p.appendChild(note);
-    }
+    appendMarkdown(p, story.body || "");
     const foot = document.createElement("footer");
-    foot.textContent = story.context + (story.when ? " " + story.when + "." : "");
+    foot.append(pillEl(story.confidence), document.createTextNode(" " + story.title));
     q.append(p, foot);
-    if (story.captionNote) {
-      const note = document.createElement("p");
-      note.className = "note";
-      note.textContent = story.captionNote;
-      q.appendChild(note);
-    }
-    if (story.url && !quotedUrl) {
-      const a = document.createElement("a");
-      a.href = story.url;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.textContent = "Watch this moment.";
-      q.appendChild(a);
-    }
     section.appendChild(q);
   }
   return section;
 }
 
-function familyBlock(person, data, livingPage) {
+function mediaGallery(person, index) {
   const section = document.createElement("section");
+  const photos = photosFor(person, index.photos);
   const h = document.createElement("h2");
-  h.textContent = "Family";
+  h.textContent = "Gravestone and archival media";
   section.appendChild(h);
-  const list = document.createElement("div");
-  list.className = "family-links";
-  const parent = data.parentOf[person.id];
-  if (parent) {
-    for (const id of parent.union.partners) addLink(list, data, "Parent", id, livingPage, parent.link.confidence);
-    for (const child of parent.union.children) {
-      if (child.id !== person.id) addLink(list, data, "Brother or sister", child.id, livingPage, child.confidence);
-    }
-  }
-  for (const union of data.marriagesOf[person.id] || []) {
-    for (const id of union.partners) {
-      if (id !== person.id) addLink(list, data, "Spouse", id, livingPage, union.confidence);
-    }
-    for (const child of union.children) addLink(list, data, "Child", child.id, livingPage, child.confidence);
-    if (!livingPage && union.orderNote) {
-      const note = document.createElement("p");
-      note.className = "note";
-      note.textContent = union.orderNote;
-      section.appendChild(note);
-    }
-  }
-  if (!list.childElementCount) {
+  if (!photos.length) {
     const p = document.createElement("p");
-    p.textContent = "No parent or child link is stored for this person yet.";
+    p.className = "quiet";
+    p.textContent = "No scan is attached to this person yet.";
     section.appendChild(p);
+    return section;
   }
-  section.appendChild(list);
+  const grid = document.createElement("div");
+  grid.className = "media-grid";
+  const lightboxData = {
+    sourceById: Object.fromEntries((index.sources || []).map((source) => [source.id, {
+      id: source.id,
+      title: source.title,
+      url: source.url || ""
+    }]))
+  };
+  setLightboxData(lightboxData);
+  for (const photo of photos) {
+    const card = document.createElement("figure");
+    card.className = "media-card";
+    if (photo.file) {
+      const img = document.createElement("img");
+      img.src = photo.file;
+      img.alt = photo.caption || photo.id;
+      img.addEventListener("click", () => openLightbox({
+        file: photo.file,
+        alt: photo.caption,
+        title: photo.caption,
+        date: photo.date_approx || "",
+        caption: photo.caption || "",
+        sourceId: (photo.sources || [])[0] || ""
+      }));
+      card.appendChild(img);
+    }
+    const cap = document.createElement("figcaption");
+    const strong = document.createElement("strong");
+    strong.textContent = photo.caption || photo.id;
+    const meta = document.createElement("p");
+    meta.className = "citation";
+    meta.textContent = photo.date_approx || "";
+    cap.append(strong, meta, pillEl(photo.confidence));
+    card.appendChild(cap);
+    grid.appendChild(card);
+  }
+  section.appendChild(grid);
   return section;
-}
-
-function addLink(list, data, role, id, livingPage, confidence) {
-  const person = data.peopleById[id];
-  if (!person) return;
-  const a = document.createElement("a");
-  a.href = `person.html?id=${encodeURIComponent(id)}`;
-  const left = document.createElement("span");
-  const who = document.createElement("span");
-  who.className = "who";
-  who.textContent = role + " · ";
-  left.appendChild(who);
-  left.append(person.displayName);
-  if (!livingPage && !person.living) {
-    const years = document.createElement("span");
-    years.className = "quiet";
-    const born = person.birth ? person.birth.date : "birth not recorded";
-    const died = person.death ? person.death.date : "death not recorded";
-    years.textContent = ` — ${born}; ${died}`;
-    left.appendChild(years);
-  }
-  a.appendChild(left);
-  if (confidence) a.appendChild(pill(confidence));
-  list.appendChild(a);
 }

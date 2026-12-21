@@ -1,11 +1,16 @@
 /** Text and fields for a person card. Living people get a name and nothing else. */
 
+function treeName(person) {
+  const raw = person.name || person.displayName || "";
+  return raw.replace(/\s*\([^)]*\)\s*$/, "").trim() || raw;
+}
+
 export function cardModel(person) {
   const aka = (person.alsoKnownAs || []).filter(Boolean);
   if (person.living) {
     return {
       living: true,
-      name: person.displayName,
+      name: treeName(person),
       aka,
       lines: [],
       marker: "living",
@@ -31,7 +36,7 @@ export function cardModel(person) {
   }
   return {
     living: false,
-    name: person.displayName,
+    name: person.name || person.displayName,
     aka,
     lines,
     marker: person.confidence || "",

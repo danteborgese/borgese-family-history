@@ -4,47 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#fbf9f6">
-  <title>Family tree · Borgese family</title>
+  <meta name="theme-color" content="#FAF8F4">
+  <title>Family tree · Borgese Family Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
-  <link rel="stylesheet" href="css/archive.css">
-  <script type="speculationrules">
-  {"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
-  </script>
 </head>
-<body>
+<body data-page="tree">
   <a class="skip" href="#content">Skip to the tree</a>
-  <header class="top">
-    <a class="wordmark" href="index.html">Borgese family</a>
-    <nav aria-label="Sections">
-      <a href="people.html">People</a>
-      <a href="tree.html" aria-current="page">Family tree</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="timeline.html">Timeline</a>
-      <a href="sources.html">Sources</a>
-    </nav>
-    <div class="tools">
-      <button type="button" id="open-search">Search</button>
-      <button type="button" id="text-size">Aa</button>
-    </div>
-  </header>
-  <main id="content" class="page">
-    <div class="find-row">
-      <h1>Family tree</h1>
-      <a href="people.html">People directory</a>
-    </div>
-    <div class="find-row">
-      <div class="tabs">
-        <button type="button" data-panel="fan">Fan chart</button>
-        <button type="button" data-panel="full" aria-pressed="true">Full tree</button>
-        <button type="button" data-panel="list">List</button>
+  <main id="content">
+    <p class="eyebrow">Interactive family tree</p>
+    <h1>Two branches, one archive</h1>
+    <p class="lede">Tap a person to open the preview. Living relatives stay names only. The full ancestry chart and fan chart remain available.</p>
+    <div class="toolbar-row">
+      <button type="button" class="chip" data-branch="all" aria-pressed="true">All branches</button>
+      <button type="button" class="chip borgese" data-branch="borgese" aria-pressed="false">Borgese</button>
+      <button type="button" class="chip saracco" data-branch="saracco" aria-pressed="false">Saracco-Mariotti</button>
+      <div class="view-toggle">
+        <button type="button" class="chip" data-view="generations" aria-pressed="true">Interactive tree</button>
+        <button type="button" class="chip" data-view="fan" aria-pressed="false">Fan chart</button>
+        <button type="button" class="chip" data-view="full" aria-pressed="false">Full tree</button>
       </div>
-      <label>Find a person
-        <select id="find-person"><option value="">Choose</option></select>
-      </label>
     </div>
+    <section id="panel-generations" class="tree-layout">
+      <div class="tree-board" id="generation-tree"></div>
+      <aside class="drawer" id="person-drawer" aria-live="polite"></aside>
+    </section>
     <section id="panel-fan" hidden>
-      <p class="quiet">Parents sit in the first ring. An empty slice is someone we do not know yet.</p>
       <p>
         <label>Start from <select id="fan-who"></select></label>
         <button type="button" id="fan-zoom-in">+</button>
@@ -54,28 +42,30 @@
       <div class="viewport" id="fan-view" tabindex="0"><div class="pan-content"></div></div>
       <div id="fan-list"></div>
     </section>
-    <section id="panel-full">
-      <p class="quiet">Borgese on the left, Nana’s line on the right. A dashed line is not fully proved. + on a couple opens brothers and sisters.</p>
+    <section id="panel-full" hidden>
       <p>
         <button type="button" id="zoom-in">+</button>
         <button type="button" id="zoom-out">−</button>
         <button type="button" id="zoom-fit">Fit</button>
         <button type="button" id="zoom-sibs">Show brothers and sisters</button>
       </p>
-      <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move. Pinch to zoom.">
+      <div class="viewport" id="tree-view" tabindex="0">
         <div class="pan-content" id="chart"></div>
       </div>
     </section>
-    <section id="panel-list" hidden>
-      <div id="tree-list"></div>
-    </section>
+    <div class="jump-bar">
+      <span>Quick-jump generations</span>
+      <button type="button" class="chip" data-jump="all" aria-pressed="true">All</button>
+      <button type="button" class="chip" data-jump="early" aria-pressed="false">Earliest records</button>
+      <button type="button" class="chip" data-jump="mid" aria-pressed="false">1903–1914</button>
+      <button type="button" class="chip" data-jump="later" aria-pressed="false">1915–1972 obituaries</button>
+      <button type="button" class="chip" data-jump="living" aria-pressed="false">Living family</button>
+    </div>
   </main>
-  <footer class="site-footer">
-    <a href="map.html">Map</a>
-    <a href="fan.html">Fan on its own page</a>
+  <footer class="site-footer"><a href="people.html">People directory</a><a href="fan.html">Fan chart on its own page</a>  <a href="map.html">Map</a>
   </footer>
   <script type="module" src="js/shell.js"></script>
-  <script type="module" src="js/tree-page.js"></script>
+  <script type="module" src="js/home.js"></script>
   <script type="module" src="js/tree.js"></script>
   <script type="module" src="js/fan.js"></script>
 </body>

@@ -1,123 +1,126 @@
-import { loadFamily, pill, showError } from "./common.js";
-import "./shell.js";
+import { appendMarkdown } from "./common.js";
+import { branchOf, pillEl } from "./archive.js";
 
-const filters = { kind: "all", decade: "any", person: "any", place: "any" };
+const filters = { kind: "all", q: "" };
 
-loadFamily().then((data) => {
-  const places = [
-    "Misilmeri", "Palermo", "Castelnuovo Belbo", "Pesaro", "Genoa", "New York",
-    "Queens", "Astoria", "Hackensack", "Manhattan", "Woods Hole", "Greenwich",
-    "Montreal", "Flushing", "Pinelawn", "Cattolica"
-  ];
-  const personSelect = document.querySelector("#filter-person");
-  const placeSelect = document.querySelector("#filter-place");
-  for (const person of data.people.slice().sort((a, b) => a.displayName.localeCompare(b.displayName))) {
-    const opt = document.createElement("option");
-    opt.value = person.id;
-    opt.textContent = person.displayName;
-    personSelect.appendChild(opt);
-  }
-  for (const place of places) {
-    const opt = document.createElement("option");
-    opt.value = place;
-    opt.textContent = place;
-    placeSelect.appendChild(opt);
-  }
-  const decades = new Set();
-  for (const source of data.sources) {
-    for (const year of yearsIn(source)) decades.add(year.slice(0, 3) + "0");
-  }
-  const decadeSelect = document.querySelector("#filter-decade");
-  for (const decade of [...decades].sort()) {
-    const opt = document.createElement("option");
-    opt.value = decade;
-    opt.textContent = decade + "s";
-    decadeSelect.appendChild(opt);
-  }
+Promise.all([
+  fetch("data/public-index.json").then((r) => {
+    if (!r.ok) throw new Error("Could not load public-index");
+    return r.json();
+  }),
+  fetch("data/timeline.json").then((r) => (r.ok ? r.json() : [])).catch(() => [])
+]).then(([index, timeline]) => {
+  const peopleById = Object.fromEntries((index.people || []).map((person) => [person.id, person]));
   document.querySelectorAll("[data-kind]").forEach((button) => {
     button.addEventListener("click", () => {
-      document.querySelectorAll("[data-kind]").forEach((other) => other.setAttribute("aria-pressed", "false"));
-      button.setAttribute("aria-pressed", "true");
       filters.kind = button.dataset.kind;
+      document.querySelectorAll("[data-kind]").forEach((other) => {
+        other.setAttribute("aria-pressed", other === button ? "true" : "false");
+      });
+      draw(index, peopleById);
     });
   });
-  document.querySelector("#apply-filters").addEventListener("click", () => {
-    filters.decade = decadeSelect.value;
-    filters.person = personSelect.value;
-    filters.place = placeSelect.value;
-    document.querySelector("#filter-sheet").hidden = true;
-    document.querySelector("#filter-back").hidden = true;
-    const theme = document.querySelector('meta[name="theme-color"]');
-    if (theme) theme.setAttribute("content", "#fbf9f6");
-    draw(data);
+  const local = document.querySelector("#source-filter");
+  local?.addEventListener("input", () => {
+    filters.q = local.value.trim().toLowerCase();
+    draw(index, peopleById);
   });
-  draw(data);
+  draw(index, peopleById);
+  drawChronology(index, timeline, peopleById);
   const hash = location.hash.slice(1);
   if (hash) document.getElementById(hash)?.scrollIntoView();
-}).catch(showError);
-
-function yearsIn(source) {
-  return `${source.title} ${source.covers || ""}`.match(/\d{4}/g) || [];
-}
+}).catch((err) => {
+  const main = document.querySelector("main");
+  const p = document.createElement("p");
+  p.className = "callout";
+  p.textContent = "The sources did not load. " + err.message;
+  main?.prepend(p);
+});
 
 function bucket(source) {
-  const text = `${source.title} ${source.covers || ""}`.toLowerCase();
-  if (source.kind === "podcast") return "podcast";
-  if (source.kind === "story") return "story";
-  if (source.kind === "history") return "history";
-  if (/obituar|newspaper|enterprise|daily news/.test(text)) return "newspaper";
-  if (/passenger|ship|arrival|ellis/.test(text)) return "ship";
-  if (/census/.test(text)) return "census";
-  if (/birth|marriage|draft|naturalization|petition|death|cemetery|grave/.test(text)) return "vital";
-  return "record";
+  if (source.type === "obituary" || source.type === "newspaper") return "obituaries";
+  if (source.type === "gravestone") return "gravestones";
+  if (["civil-record", "census", "manifest"].includes(source.type)) return "civil";
+  if (source.type === "podcast" || source.type === "interview") return "oral";
+  return "other";
 }
 
-function draw(data) {
+function draw(index, peopleById) {
   const list = document.querySelector("#source-list");
   list.textContent = "";
   let shown = 0;
-  for (const source of data.sources) {
-    if (filters.kind !== "all" && bucket(source) !== filters.kind && source.kind !== filters.kind) continue;
-    const years = yearsIn(source);
-    if (filters.decade !== "any" && !years.some((year) => year.startsWith(filters.decade.slice(0, 3)))) continue;
-    if (filters.place !== "any") {
-      const hay = `${source.title} ${source.covers || ""}`;
-      if (!hay.toLowerCase().includes(filters.place.toLowerCase())) continue;
-    }
-    if (filters.person !== "any") {
-      const person = data.peopleById[filters.person];
-      const names = [person.displayName, ...(person.alsoKnownAs || [])];
-      const hay = `${source.title} ${source.covers || ""}`.toLowerCase();
-      if (!names.some((name) => hay.includes(name.toLowerCase()))) continue;
-    }
+  const rank = (source) => {
+    if (source.id === "src-general-history-context") return 9;
+    if (source.confidence === "confirmed" && source.type === "obituary") return 0;
+    if (source.confidence === "confirmed") return 1;
+    if (source.type === "obituary" || source.type === "gravestone") return 2;
+    return 3;
+  };
+  const sources = (index.sources || []).slice().sort((a, b) => {
+    const diff = rank(a) - rank(b);
+    if (diff) return diff;
+    return String(b.date_covered || "").localeCompare(String(a.date_covered || ""));
+  });
+  for (const source of sources) {
+    if (filters.kind === "confirmed" && source.confidence !== "confirmed") continue;
+    if (filters.kind !== "all" && filters.kind !== "confirmed" && bucket(source) !== filters.kind) continue;
+    const hay = `${source.title} ${source.summary || ""} ${source.date_covered || ""}`.toLowerCase();
+    if (filters.q && !hay.includes(filters.q)) continue;
     shown += 1;
     const article = document.createElement("article");
-    article.className = "source-card";
+    article.className = "source-card" + ((source.people || []).some((id) => peopleById[id] && branchOf(peopleById[id]) === "saracco") ? " olive" : "");
     article.id = source.id;
-    const year = years[0] || "";
-    if (year) {
-      const when = document.createElement("p");
-      when.className = "quiet";
-      when.textContent = year;
-      article.appendChild(when);
-    }
-    const mark = source.kind === "story" ? "family-story" : source.kind === "history" ? "history" : source.kind === "podcast" ? "podcast" : "confirmed";
-    article.appendChild(pill(mark));
+    const bar = document.createElement("div");
+    bar.className = "bar";
+    const body = document.createElement("div");
+    body.className = "body";
+    const cite = document.createElement("p");
+    cite.className = "citation";
+    cite.textContent = [source.date_covered, source.type].filter(Boolean).join(" · ");
     const h = document.createElement("h3");
     h.textContent = source.title;
-    article.appendChild(h);
-    if (source.covers) {
-      const p = document.createElement("p");
-      p.textContent = source.covers;
-      article.appendChild(p);
-    }
+    const p = document.createElement("p");
+    appendMarkdown(p, source.summary || "");
+    body.append(cite, h, p);
+    const side = document.createElement("div");
+    side.className = "side";
+    side.appendChild(pillEl(source.confidence));
     if (source.url) {
       const a = document.createElement("a");
       a.href = source.url;
-      a.textContent = "Open the record";
-      article.appendChild(a);
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = "Open scan";
+      side.appendChild(document.createElement("br"));
+      side.appendChild(a);
     }
+    article.append(bar, body, side);
     list.appendChild(article);
   }
-  document.querySelector("#source-count").textContent = `${shown} sources`;
+  const count = document.querySelector("#source-count");
+  if (count) count.textContent = `${shown} records · ${(index.sources || []).filter((s) => s.confidence === "confirmed").length} confirmed`;
+}
+
+function drawChronology(index, timeline, peopleById) {
+  const host = document.querySelector("#confirmed-chrono");
+  if (!host) return;
+  host.textContent = "";
+  const items = (timeline || [])
+    .filter((item) => item.kind === "family" && item.confidence === "confirmed" && !item.undated)
+    .slice()
+    .sort((a, b) => a.sort - b.sort)
+    .slice(0, 8);
+  for (const item of items) {
+    const a = document.createElement("a");
+    a.href = "timeline.html";
+    const year = (String(item.yearLabel).match(/\d{4}/) || ["—"])[0];
+    const person = (item.personIds || []).map((id) => peopleById[id] || peopleById[id.replace("giovanni-saracco", "giovanni-saracco-1903")]).find(Boolean);
+    if (person && branchOf(person) === "borgese") a.classList.add("borgese");
+    const strong = document.createElement("strong");
+    strong.textContent = year;
+    const span = document.createElement("span");
+    span.textContent = item.title;
+    a.append(strong, document.createElement("br"), span);
+    host.appendChild(a);
+  }
 }

@@ -4,88 +4,98 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#fbf9f6">
-  <title>Borgese family</title>
+  <meta name="theme-color" content="#FAF8F4">
+  <title>Borgese Family Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
-  <link rel="stylesheet" href="css/archive.css">
-  <script type="speculationrules">
-  {"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
-  </script>
 </head>
-<body>
-  <a class="skip" href="#content">Skip to the letter</a>
-  <header class="top">
-    <a class="wordmark" href="index.html">Borgese family</a>
-    <nav aria-label="Sections">
-      <a href="people.html">People</a>
-      <a href="tree.html">Family tree</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="timeline.html">Timeline</a>
-      <a href="sources.html">Sources</a>
-    </nav>
-    <div class="tools">
-      <button type="button" id="open-search">Search</button>
-      <button type="button" id="text-size" aria-label="Text size">Aa</button>
-    </div>
-  </header>
-  <main id="content" class="page">
-    <div class="letter-grid">
-      <article class="letter">
-        <p><span class="draft">Draft for Dante to edit</span></p>
-        <h1>Dear family,</h1>
-        <p>Some of us came from Sicily. The petition and the draft card say Paul Borgese was born in Misilmeri on 15 December 1895. A passenger list says he arrived in New York on the Sofia on 3 February 1921.</p>
-        <p>Some of us came from northern Italy. Giovanni Saracco’s birth act says he was born in Castelnuovo Belbo on 4 June 1903. Elisa Mariotti’s petition says she was born in Pesaro. They married in Manhattan on 30 August 1925.</p>
-        <p>Nana told Dante on 5 December 2026 that her husband’s side was Sicilian and hers was northern Italy. That sentence is her memory, not a record. The <a href="tree.html">family tree</a> and the <a href="timeline.html">timeline</a> keep each fact with its source. People who are living are names only.</p>
-        <p>With love,<br>a draft</p>
-      </article>
-      <div class="polaroid-wrap">
-        <div class="stack" id="stack"></div>
-        <div class="pager">
-          <button type="button" id="polaroid-prev" aria-label="Previous picture">‹</button>
-          <span id="polaroid-count"></span>
-          <button type="button" id="polaroid-next" aria-label="Next picture">›</button>
-        </div>
+<body data-page="home">
+  <a class="skip" href="#content">Skip to the archive</a>
+  <main id="content">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Primary-source family encyclopedia · Private preview</p>
+        <h1>The Borgese &amp; Saracco-Mariotti Family History</h1>
+        <p class="lede">Two Italian-American branches, traced through obituaries, gravestones, civil records, and recorded family stories. Every fact cites a source already in this archive. Living relatives appear as names and family links only.</p>
+        <p class="citation" id="archive-count"></p>
       </div>
+      <div class="branch-cards">
+        <article class="branch-card borgese">
+          <div class="kicker">Borgese branch</div>
+          <strong>Misilmeri → New York / New Jersey</strong>
+          <span>Paul Borgese’s petition and draft card name Misilmeri. A later Hackensack notice names St. Joseph’s Cemetery.</span>
+        </article>
+        <article class="branch-card saracco">
+          <div class="kicker">Saracco-Mariotti branch</div>
+          <strong>Castelnuovo Belbo &amp; Pesaro → Queens</strong>
+          <span>Giovanni Saracco’s 1903 birth act and Elisa Mariotti’s records. John’s 1969 notice names St. Charles Cemetery.</span>
+        </article>
+      </div>
+    </section>
+
+    <div class="toolbar-row">
+      <button type="button" class="chip" data-branch="all" aria-pressed="true">All branches</button>
+      <button type="button" class="chip borgese" data-branch="borgese" aria-pressed="false">Borgese</button>
+      <button type="button" class="chip saracco" data-branch="saracco" aria-pressed="false">Saracco-Mariotti</button>
+      <div class="view-toggle">
+        <button type="button" class="chip" data-view="generations" aria-pressed="true">Interactive tree</button>
+        <button type="button" class="chip" data-view="fan" aria-pressed="false">Fan chart</button>
+        <button type="button" class="chip" data-view="full" aria-pressed="false">Full tree</button>
+      </div>
+    </div>
+
+    <section id="panel-generations" class="tree-layout">
+      <div class="tree-board" id="generation-tree" aria-label="Family generations"></div>
+      <aside class="drawer" id="person-drawer" aria-live="polite"></aside>
+    </section>
+
+    <section id="panel-fan" hidden>
+      <p class="quiet">Parents sit in the first ring. An empty slice is someone we do not know yet.</p>
+      <p>
+        <label>Start from <select id="fan-who"></select></label>
+        <button type="button" id="fan-zoom-in">+</button>
+        <button type="button" id="fan-zoom-out">−</button>
+        <button type="button" id="fan-zoom-fit">See the whole fan</button>
+      </p>
+      <div class="viewport" id="fan-view" tabindex="0"><div class="pan-content"></div></div>
+      <div id="fan-list"></div>
+    </section>
+
+    <section id="panel-full" hidden>
+      <p class="quiet">The full ancestry chart. A dashed line is not fully proved. Living people are names only.</p>
+      <p>
+        <button type="button" id="zoom-in">+</button>
+        <button type="button" id="zoom-out">−</button>
+        <button type="button" id="zoom-fit">Fit</button>
+        <button type="button" id="zoom-sibs">Show brothers and sisters</button>
+      </p>
+      <div class="viewport" id="tree-view" tabindex="0" aria-label="Family tree. Drag to move. Pinch to zoom.">
+        <div class="pan-content" id="chart"></div>
+      </div>
+    </section>
+
+    <div class="jump-bar">
+      <span>Quick-jump generations</span>
+      <button type="button" class="chip" data-jump="all" aria-pressed="true">All</button>
+      <button type="button" class="chip" data-jump="early" aria-pressed="false">Earliest records</button>
+      <button type="button" class="chip" data-jump="mid" aria-pressed="false">1903–1914</button>
+      <button type="button" class="chip" data-jump="later" aria-pressed="false">1915–1972 obituaries</button>
+      <button type="button" class="chip" data-jump="living" aria-pressed="false">Living family</button>
     </div>
   </main>
   <footer class="site-footer">
     <a href="map.html">Map</a>
     <a href="voyages.html">Voyages</a>
     <a href="how.html">How we know</a>
-    <a href="PHOTOS.md">Photo restoration</a>
     <a href="crest.html">Crest</a>
-    <span>Hidden from search engines. No tracking.</span>
+    <span>Hidden from search engines. No tracking. Living people are names only.</span>
   </footer>
-  <script type="module">
-    import "./js/shell.js";
-    const shots = [
-      ["assets/records/birth-act/extract.jpg", "Giovanni’s birth extract, 1903"],
-      ["assets/photos/ships/giuseppe-verdi.jpg", "The Giuseppe Verdi, 1922"],
-      ["assets/photos/places/misilmeri-duomo.jpg", "The church at Misilmeri"],
-      ["assets/photos/places/castelnuovo-belbo-town-hall.jpg", "Castelnuovo Belbo"],
-      ["assets/photos/ships/conte-di-savoia.jpg", "The Conte di Savoia"]
-    ];
-    const stack = document.querySelector("#stack");
-    let index = 0;
-    function paint() {
-      stack.textContent = "";
-      for (let offset = 2; offset >= 0; offset--) {
-        const [src, caption] = shots[(index + offset) % shots.length];
-        const figure = document.createElement("figure");
-        figure.className = "polaroid " + ["front", "mid", "back"][offset];
-        const img = document.createElement("img");
-        img.src = src;
-        img.alt = caption;
-        const cap = document.createElement("figcaption");
-        cap.textContent = caption;
-        figure.append(img, cap);
-        stack.appendChild(figure);
-      }
-      document.querySelector("#polaroid-count").textContent = `${index + 1} / ${shots.length}`;
-    }
-    document.querySelector("#polaroid-prev").addEventListener("click", () => { index = (index + shots.length - 1) % shots.length; paint(); });
-    document.querySelector("#polaroid-next").addEventListener("click", () => { index = (index + 1) % shots.length; paint(); });
-    paint();
-  </script>
+  <script type="module" src="js/shell.js"></script>
+  <script type="module" src="js/home.js"></script>
+  <script type="module" src="js/tree.js"></script>
+  <script type="module" src="js/fan.js"></script>
 </body>
 </html>

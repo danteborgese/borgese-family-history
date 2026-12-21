@@ -1,25 +1,298 @@
-const FILES = ["people", "unions", "sources", "images", "timeline", "groups"];
+const LEGACY_PERSON_IDS = {
+  "paul-borgese-son": "paul-borgese",
+  "thomas-borgese": "thomas-borgese-1929",
+  "elisa-mariotti": "elisa-mariotti-1907",
+  "giovanni-saracco": "giovanni-saracco-1903",
+  "enrico-mariotti": "enrico-mariotti-1878",
+  "josephine-farinella": "josephine-farinella-1904",
+  "tommaso-borgese": "tommaso-borgese-misilmeri",
+  "palmarina-soave": "palmerina-soave",
+  "frank-farinella": "francesco-farinella",
+  "rose-farrinella": "rosa-leone",
+  "giovanni-borgese-misilmeri": "giovanni-borgese-1886",
+  "guido-mariotti": "guido-mariotti-1904",
+  "raphael-mariotti": "raphael-mariotti-1911"
+};
 
-export async function loadFamily() {
-  const parts = await Promise.all(
-    FILES.map((name) => fetch(`data/${name}.json`).then((r) => {
-      if (!r.ok) throw new Error(`Could not load ${name}`);
-      return r.json();
-    }))
-  );
-  const [people, unions, sources, images, timeline, groups] = parts;
-  const peopleById = Object.fromEntries(people.map((p) => [p.id, p]));
-  const sourceById = Object.fromEntries(sources.map((s) => [s.id, s]));
+const LEGACY_SOURCE_IDS = {
+  "src-draft-1942": "src-1942-draft-paul-borgese",
+  "src-petition-1938": "src-1938-paul-borgese-naturalization",
+  "src-petition-transcript": "src-1938-paul-borgese-naturalization",
+  "src-marriage-1927": "src-1927-paul-josephine-marriage",
+  "src-ellis-1921": "src-1921-sofia-paolo-borgese",
+  "src-census-1940": "src-1940-census-borgese",
+  "src-census-1950": "src-1950-census-borgese",
+  "src-ssdi-paul": "src-ssdi-paul-borgese",
+  "src-ssdi-paul-sorted": "src-ssdi-paul-borgese",
+  "src-numident-tom": "src-numident-thomas-borgese",
+  "src-numident-tom-sorted": "src-numident-thomas-borgese",
+  "src-marriage-1958": "src-1958-thomas-gloria-marriage-index",
+  "src-mbl": "src-mbl-thomas-borgese",
+  "src-aps-obit": "src-aps-thomas-borgese-obit",
+  "src-chapman": "src-chapman-thomas-borgese",
+  "src-findagrave-tom": "src-findagrave-thomas-borgese-2005",
+  "src-falmouth-tom-2005": "src-2005-thomas-borgese-obit",
+  "src-falmouth-elisa": "src-2010-elisa-saracco-obit",
+  "src-falmouth-elisa-2010": "src-2010-elisa-saracco-obit",
+  "src-birth-act-1903": "src-1903-giovanni-saracco-birth",
+  "src-nana-call": "src-nana-call-2026-12-05",
+  "src-nana-chat": "src-nana-chat-2026-12-05",
+  "src-nana-video": "src-bwn-ep1-nana",
+  "src-elisa-petition-1942": "src-1942-elisa-naturalization",
+  "src-john-petition-1937": "src-1937-john-saracco-naturalization-index",
+  "src-verdi-1922": "src-1922-verdi-mariotti",
+  "src-marriage-1925-saracco": "src-1925-saracco-mariotti-marriage",
+  "src-enrico-declaration-1921": "src-1921-enrico-declaration",
+  "src-census-1930-enrico": "src-1930-census-enrico-mariotti",
+  "src-census-1940-saracco": "src-1940-census-saracco",
+  "src-census-1950-saracco": "src-1950-census-saracco",
+  "src-ssdi-elisa": "src-ssdi-elisa-saracco",
+  "src-elisa-rex-1934": "src-1934-elisa-return-trips",
+  "src-elisa-savoia-1934": "src-1934-elisa-return-trips",
+  "src-cattolica-1906": "src-cattolica-birth-indexes-1906-1907",
+  "src-cattolica-1907": "src-cattolica-birth-indexes-1906-1907",
+  "src-podcast-ep2": "src-bwn-ep2-nana",
+  "src-podcast-ep3": "src-bwn-ep3-nana",
+  "src-podcast-ep4": "src-bwn-ep4-nana",
+  "src-podcast-ep5": "src-bwn-ep5-nana",
+  "src-podcast-live": "src-bwn-live-nana",
+  "src-podcast-holiday": "src-bwn-holiday-nana",
+  "src-ship-verdi": "src-giuseppe-verdi-ship-history",
+  "src-general-history": "src-general-history-context",
+  "src-brother-tree": "src-myheritage-brother-tree",
+  "src-andrew-tree": "src-dad-ancestry-tree",
+  "src-gio-graves": "src-gio-castelnuovo-graves",
+  "src-dante-dec6": "src-dante-noni-name"
+};
+
+export function canonicalPersonId(id) {
+  return LEGACY_PERSON_IDS[id] || id;
+}
+
+export function canonicalSourceId(id) {
+  if (LEGACY_SOURCE_IDS[id]) return LEGACY_SOURCE_IDS[id];
+  if (id && id.startsWith("src-ancestry-")) return "src-dad-ancestry-tree";
+  if (id === "src-enrico-death-1939") return "src-dad-ancestry-tree";
+  return id;
+}
+
+function maidenSurname(birthName) {
+  const parts = String(birthName || "").trim().split(/\s+/);
+  return parts.length ? parts[parts.length - 1] : "";
+}
+
+function displayName(person) {
+  const raw = String(person.name || "");
+  const base = raw.replace(/\s*\([^)]*\)\s*$/, "").trim() || raw;
+  const married = (person.married_names || [])[0];
+  const birth = person.birth_name || "";
+  let name = base;
+  if (married && birth && married !== birth) {
+    const maiden = maidenSurname(birth);
+    if (maiden && !name.includes(`née ${maiden}`)) {
+      name = `${name} (née ${maiden})`;
+    }
+  }
+  if (person.living) return name;
+  const years = raw.match(/\(([^)]*\d{4}[^)]*)\)\s*$/);
+  return years ? `${name} (${years[1]})` : name;
+}
+
+function lifeBlock(date, place, confidence, sourceIds) {
+  if (!date && !place) return null;
+  return {
+    date: date || "date not recorded",
+    place: place || "",
+    confidence: confidence || "likely",
+    sourceIds: sourceIds || []
+  };
+}
+
+function adaptPerson(person, stories, photos) {
+  const related = (stories || []).filter((story) => (story.people || []).includes(person.id));
+  const imageIds = person.living ? [] : (photos || [])
+    .filter((photo) => (photo.people || []).includes(person.id))
+    .map((photo) => photo.id);
+  return {
+    id: person.id,
+    displayName: displayName(person),
+    name: person.name,
+    birthName: person.birth_name || "",
+    marriedNames: person.married_names || [],
+    alsoKnownAs: person.also_known_as || [],
+    living: person.living,
+    confidence: person.confidence,
+    summary: person.living ? "" : (person.summary || ""),
+    blurb: person.living ? "Living. Name and family links only." : "",
+    birth: person.living ? null : lifeBlock(person.birth_date, person.birth_place, person.confidence, person.sources),
+    death: person.living ? null : lifeBlock(person.death_date, person.death_place, person.confidence, person.sources),
+    facts: person.living ? [] : [{
+      label: "What the notes say",
+      value: person.summary || "",
+      confidence: person.confidence,
+      sourceIds: person.sources || [],
+      imageIds
+    }],
+    stories: person.living ? [] : related.map((story) => ({
+      context: story.title,
+      quote: story.body,
+      sourceIds: story.sources || [],
+      confidence: story.confidence
+    })),
+    parents: person.parents || [],
+    spouses: person.spouses || [],
+    children: person.children || [],
+    sources: person.sources || [],
+    places: person.places || []
+  };
+}
+
+function adaptSource(source) {
+  const kind = source.type === "podcast" ? "podcast"
+    : source.type === "interview" || source.type === "family-tree" || source.type === "facebook" ? "story"
+    : "record";
+  return {
+    id: source.id,
+    title: source.title,
+    url: source.url || "",
+    covers: source.summary || source.date_covered || "",
+    kind,
+    type: source.type,
+    confidence: source.confidence,
+    people: source.people || [],
+    date_covered: source.date_covered
+  };
+}
+
+function adaptPhoto(photo) {
+  return {
+    id: photo.id,
+    file: photo.file,
+    alt: photo.caption || photo.id,
+    title: photo.caption || photo.id,
+    date: photo.date_approx || "",
+    caption: photo.caption || "",
+    sourceId: (photo.sources || [])[0] || "",
+    people: photo.people || [],
+    confidence: photo.confidence
+  };
+}
+
+function buildUnions(people) {
+  const byId = Object.fromEntries(people.map((person) => [person.id, person]));
+  const unions = [];
+  const seen = new Set();
+  for (const person of people) {
+    const partners = [person.id, ...(person.spouses || [])].filter((id, index, all) => all.indexOf(id) === index);
+    const key = partners.slice().sort().join("|") || person.id;
+    if ((person.spouses || []).length && seen.has(key)) continue;
+    if ((person.spouses || []).length) seen.add(key);
+    const children = [];
+    const childIds = new Set(person.children || []);
+    for (const spouseId of person.spouses || []) {
+      for (const childId of (byId[spouseId] && byId[spouseId].children) || []) childIds.add(childId);
+    }
+    if (!(person.spouses || []).length && !(person.children || []).length) continue;
+    for (const childId of childIds) {
+      const child = byId[childId];
+      if (!child) continue;
+      const parents = child.parents || [];
+      if (parents.length && !parents.every((id) => partners.includes(id) || !(person.spouses || []).length)) {
+        if ((person.spouses || []).length && !parents.some((id) => partners.includes(id))) continue;
+      }
+      children.push({
+        id: childId,
+        confidence: child.confidence,
+        sourceIds: child.sources || []
+      });
+    }
+    if (!(person.spouses || []).length && !children.length) continue;
+    unions.push({
+      id: `union-${partners.slice().sort().join("-")}`,
+      partners: (person.spouses || []).length ? partners : [person.id],
+      children,
+      confidence: person.confidence,
+      sourceIds: person.sources || []
+    });
+  }
+  const treeUnions = {
+    "della-costanza-husband|lucia-cherry": "union-lucia",
+    "enrico-mariotti-1878|maria-della-costanza": "union-maria-enrico",
+    "angelo-saracco|palmerina-soave": "union-angelo-palmarina",
+    "elisa-mariotti-1907|giovanni-saracco-1903": "union-giovanni-elisa",
+    "angela-portanova|tommaso-borgese-misilmeri": "union-tommaso-angela",
+    "francesco-farinella|rosa-leone": "union-rose",
+    "josephine-farinella-1904|paul-borgese-1895": "union-paul-josephine",
+    "gloria-borgese|thomas-borgese-1929": "union-tom-gloria",
+    "andrew-borgese|jeanne-collins": "union-andrew-jeanne",
+    "francesco-saracco": "union-francesco-saracco",
+    "filomena-mariotti|fortunato-mariotti": "union-fortunato-filomena"
+  };
+  for (const union of unions) {
+    const key = union.partners.slice().sort().join("|");
+    if (treeUnions[key]) union.id = treeUnions[key];
+  }
+  return unions;
+}
+
+function indexFamily(index, timeline, groups) {
+  const stories = index.stories || [];
+  const photos = index.photos || [];
+  const people = (index.people || []).map((person) => adaptPerson(person, stories, photos));
+  const unions = buildUnions(index.people || []);
+  const sources = (index.sources || []).map(adaptSource);
+  const images = (index.photos || []).map(adaptPhoto);
+  const peopleById = {};
+  for (const person of people) peopleById[person.id] = person;
+  for (const [legacy, canonical] of Object.entries(LEGACY_PERSON_IDS)) {
+    if (peopleById[canonical]) peopleById[legacy] = peopleById[canonical];
+  }
+  const sourceById = {};
+  for (const source of sources) sourceById[source.id] = source;
+  for (const [legacy, canonical] of Object.entries(LEGACY_SOURCE_IDS)) {
+    if (sourceById[canonical]) sourceById[legacy] = sourceById[canonical];
+  }
+  for (const source of sources) {
+    if (source.id.startsWith("src-")) sourceById[source.id] = source;
+  }
   const imageById = Object.fromEntries(images.map((img) => [img.id, img]));
   const parentOf = {};
   const marriagesOf = {};
   for (const union of unions) {
     for (const child of union.children) parentOf[child.id] = { union, link: child };
-    for (const id of union.partners) {
-      (marriagesOf[id] ||= []).push(union);
-    }
+    for (const id of union.partners) (marriagesOf[id] ||= []).push(union);
   }
-  return { people, unions, sources, images, timeline, groups, peopleById, sourceById, imageById, parentOf, marriagesOf };
+  const remappedTimeline = (timeline || []).map((item) => ({
+    ...item,
+    personIds: (item.personIds || []).map((id) => (id === "paul-borgese" ? "paul-borgese-1895" : canonicalPersonId(id))),
+    sourceIds: (item.sourceIds || []).map(canonicalSourceId)
+  }));
+  return {
+    people,
+    unions,
+    sources,
+    images,
+    timeline: remappedTimeline,
+    groups: groups || { unplaced: [] },
+    stories,
+    peopleById,
+    sourceById,
+    imageById,
+    parentOf,
+    marriagesOf
+  };
+}
+
+export async function loadFamily() {
+  const [index, timeline, groups] = await Promise.all([
+    fetch("data/public-index.json").then((r) => {
+      if (!r.ok) throw new Error("Could not load public-index");
+      return r.json();
+    }),
+    fetch("data/timeline.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
+    fetch("data/groups.json").then((r) => (r.ok ? r.json() : { unplaced: [] })).catch(() => ({ unplaced: [] }))
+  ]);
+  return indexFamily(index, timeline, groups);
 }
 
 /** The six Breakfast with Nana episodes. Seconds are caption-cue starts. */
@@ -39,12 +312,48 @@ export function podcastQuoteUrl(sourceId, at) {
   return `https://youtu.be/${id}?t=${Math.floor(seconds)}`;
 }
 
+const MARKDOWN_LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+
+function safeHttpUrl(url) {
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") return parsed.href;
+  } catch {
+    return "";
+  }
+  return "";
+}
+
+/** Turn Markdown links such as [Italy stay](https://youtu.be/...) into HTML anchors. */
+export function appendMarkdown(parent, text) {
+  const source = text || "";
+  MARKDOWN_LINK_RE.lastIndex = 0;
+  let cursor = 0;
+  let match;
+  while ((match = MARKDOWN_LINK_RE.exec(source))) {
+    if (match.index > cursor) parent.append(document.createTextNode(source.slice(cursor, match.index)));
+    const href = safeHttpUrl(match[2]);
+    if (href) {
+      const link = document.createElement("a");
+      link.href = href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = match[1];
+      parent.appendChild(link);
+    } else {
+      parent.append(document.createTextNode(match[0]));
+    }
+    cursor = match.index + match[0].length;
+  }
+  if (cursor < source.length) parent.append(document.createTextNode(source.slice(cursor)));
+}
+
 /** Put quote strings inside text into links. quotes: [{text, at, sourceId}]. Longer phrases win. */
 export function fillQuoted(parent, text, quotes) {
   const source = text || "";
   const marks = (quotes || []).filter((item) => item && item.text && podcastQuoteUrl(item.sourceId, item.at));
   if (!marks.length) {
-    parent.append(document.createTextNode(source));
+    appendMarkdown(parent, source);
     return;
   }
   const found = [];
@@ -59,7 +368,7 @@ export function fillQuoted(parent, text, quotes) {
   found.sort((a, b) => a.start - b.start);
   let cursor = 0;
   for (const hit of found) {
-    if (hit.start > cursor) parent.append(document.createTextNode(source.slice(cursor, hit.start)));
+    if (hit.start > cursor) appendMarkdown(parent, source.slice(cursor, hit.start));
     const link = document.createElement("a");
     link.href = podcastQuoteUrl(hit.sourceId, hit.at);
     link.target = "_blank";
@@ -77,7 +386,7 @@ export function fillQuoted(parent, text, quotes) {
     }
     cursor = after;
   }
-  if (cursor < source.length) parent.append(document.createTextNode(source.slice(cursor)));
+  if (cursor < source.length) appendMarkdown(parent, source.slice(cursor));
 }
 
 export function pill(confidence) {
@@ -123,11 +432,17 @@ export function sourceList(ids, data) {
       li.appendChild(a);
       if (src.covers) {
         const span = document.createElement("span");
-        span.textContent = ` Covers ${src.covers}.`;
+        span.append(" Covers ");
+        appendMarkdown(span, src.covers);
+        span.append(".");
         li.appendChild(span);
       }
     } else {
-      li.textContent = src.covers ? `${src.title}. Covers ${src.covers}.` : src.title;
+      li.append(src.covers ? `${src.title}. Covers ` : src.title);
+      if (src.covers) {
+        appendMarkdown(li, src.covers);
+        li.append(".");
+      }
     }
     ul.appendChild(li);
   }
@@ -216,6 +531,8 @@ function buildLightbox() {
   document.body.appendChild(root);
   const stage = root.querySelector(".lightbox-stage");
   const img = document.createElement("img");
+  img.alt = "";
+  img.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==";
   stage.appendChild(img);
   const cap = root.querySelector(".lightbox-cap");
   const link = document.createElement("a");

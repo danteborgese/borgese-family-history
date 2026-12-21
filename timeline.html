@@ -4,42 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#fbf9f6">
-  <title>Timeline · Borgese family</title>
+  <meta name="theme-color" content="#FAF8F4">
+  <title>Timeline · Borgese Family Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
-  <link rel="stylesheet" href="css/archive.css">
-  <script type="speculationrules">
-  {"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
-  </script>
 </head>
-<body>
+<body data-page="timeline">
   <a class="skip" href="#timeline">Skip to the timeline</a>
-  <header class="top">
-    <a class="wordmark" href="index.html">Borgese family</a>
-    <nav aria-label="Sections">
-      <a href="people.html">People</a>
-      <a href="tree.html">Family tree</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="timeline.html" aria-current="page">Timeline</a>
-      <a href="sources.html">Sources</a>
-    </nav>
-    <div class="tools">
-      <button type="button" id="open-search">Search</button>
-      <button type="button" id="text-size">Aa</button>
-    </div>
-  </header>
-  <main class="page narrow">
-    <h1>Timeline</h1>
-    <p class="quiet">Each family line cites the record it comes from. History cards are the world around those years, not a fact about a relative.</p>
+  <main>
+    <p class="eyebrow">Confirmed and cited events</p>
+    <h1>Family timeline</h1>
+    <p class="quiet">Each family line cites the record it comes from. History cards are the world around those years, not a fact about a relative. Living people stay names only.</p>
     <div class="chips">
       <button type="button" data-filter="all" aria-pressed="true">Everything</button>
-      <button type="button" data-filter="family">Our family</button>
-      <button type="button" data-filter="context">The world then</button>
+      <button type="button" data-filter="family" aria-pressed="false">Our family</button>
+      <button type="button" data-filter="confirmed" aria-pressed="false">Confirmed</button>
+      <button type="button" data-filter="context" aria-pressed="false">The world then</button>
     </div>
-    <div class="year-tick" id="year-tick"></div>
     <ol class="timeline" id="timeline"></ol>
   </main>
-  <footer class="site-footer"><a href="map.html">Map</a></footer>
+  <footer class="site-footer"><a href="sources.html">Sources</a><a href="map.html">Map</a></footer>
   <script type="module" src="js/shell.js"></script>
   <script type="module" src="js/timeline.js"></script>
 </body>

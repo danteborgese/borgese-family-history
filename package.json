@@ -1,0 +1,9 @@
+{
+  "name": "borgese-family-history",
+  "private": true,
+  "description": "Borgese family encyclopedia data layer and static family book",
+  "scripts": {
+    "validate": "python3 scripts/validate-and-build.py",
+    "build": "python3 scripts/validate-and-build.py"
+  }
+}

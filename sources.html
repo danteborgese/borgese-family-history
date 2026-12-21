@@ -4,59 +4,70 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#fbf9f6">
-  <title>Sources · Borgese family</title>
+  <meta name="theme-color" content="#FAF8F4">
+  <title>Sources · Borgese Family Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
-  <link rel="stylesheet" href="css/archive.css">
-  <script type="speculationrules">
-  {"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
-  </script>
 </head>
-<body>
+<body data-page="sources">
   <a class="skip" href="#source-list">Skip to the sources</a>
-  <header class="top">
-    <a class="wordmark" href="index.html">Borgese family</a>
-    <nav aria-label="Sections">
-      <a href="people.html">People</a>
-      <a href="tree.html">Family tree</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="timeline.html">Timeline</a>
-      <a href="sources.html" aria-current="page">Sources</a>
-    </nav>
-    <div class="tools">
-      <button type="button" id="open-search">Search</button>
-      <button type="button" id="text-size">Aa</button>
+  <main>
+    <div class="sources-layout">
+      <div>
+        <p class="eyebrow">Verified primary sources</p>
+        <h1>Sources &amp; archival records</h1>
+        <p class="citation" id="source-count"></p>
+        <p><input id="source-filter" type="search" placeholder="Filter citations…" aria-label="Filter citations"></p>
+        <div class="chips">
+          <button type="button" class="chip" data-kind="all" aria-pressed="true">All sources</button>
+          <button type="button" class="chip" data-kind="confirmed" aria-pressed="false">Confirmed</button>
+          <button type="button" class="chip" data-kind="obituaries" aria-pressed="false">Obituaries</button>
+          <button type="button" class="chip" data-kind="gravestones" aria-pressed="false">Gravestones</button>
+          <button type="button" class="chip" data-kind="civil" aria-pressed="false">Civil records</button>
+          <button type="button" class="chip" data-kind="oral" aria-pressed="false">Oral history</button>
+        </div>
+        <div id="source-list"></div>
+        <section class="card" style="padding:18px;margin-top:24px">
+          <div class="find-row">
+            <h2>Confirmed chronology</h2>
+            <a href="timeline.html">View full timeline</a>
+          </div>
+          <div class="chrono" id="confirmed-chrono"></div>
+        </section>
+      </div>
+      <aside>
+        <section class="crest-panel">
+          <p class="eyebrow">Heraldry &amp; provenance</p>
+          <h2>Borgese Family Crest</h2>
+          <p>Tracing whether a documented Sicilian coat of arms belongs to this Borgese line in Misilmeri, without relying on commercial surname-mill crests.</p>
+          <div class="crest-plate">
+            <svg class="crest-shield" viewBox="0 0 120 140" aria-hidden="true">
+              <path d="M20 12h80v62c0 28-22 46-40 54-18-8-40-26-40-54z" fill="none" stroke="#9A3412" stroke-width="3"/>
+              <circle cx="60" cy="62" r="12" fill="none" stroke="#9A3412" stroke-width="3"/>
+            </svg>
+            <p><span class="crest-status">Researching Sicilian &amp; Misilmeri archives</span></p>
+            <p class="quiet">No crest has been tied to this family yet.</p>
+          </div>
+          <div class="card" style="padding:14px;margin-top:12px">
+            <h3>Evidence standard</h3>
+            <p>A historical crest will be adopted only if linked by primary civil, church, or armorial records to the exact family town and line.</p>
+          </div>
+          <div class="card" style="padding:14px;margin-top:12px">
+            <h3>Custom design fallback</h3>
+            <p>If no verifiable crest turns up, Dante will design an original Borgese family emblem honoring Misilmeri, Sicily. That drawing is not presented here as a historical coat of arms.</p>
+          </div>
+          <p class="citation">Provenance log · updated 21 December 2026</p>
+          <p><a href="crest.html">Open the crest page</a></p>
+        </section>
+      </aside>
     </div>
-  </header>
-  <main class="page narrow">
-    <h1>Sources</h1>
-    <p class="quiet" id="source-count"></p>
-    <p><button type="button" data-open-filters>Filters</button></p>
-    <div id="source-list"></div>
   </main>
-  <div id="filter-back" class="sheet-back" hidden></div>
-  <div id="filter-sheet" class="sheet" hidden>
-    <h2>Filters</h2>
-    <div class="chips">
-      <button type="button" data-kind="all" aria-pressed="true">Everything</button>
-      <button type="button" data-kind="vital">Births and deaths</button>
-      <button type="button" data-kind="census">Censuses</button>
-      <button type="button" data-kind="ship">Ships</button>
-      <button type="button" data-kind="newspaper">Newspapers</button>
-      <button type="button" data-kind="podcast">Oral history (podcast)</button>
-      <button type="button" data-kind="story">Family stories</button>
-      <button type="button" data-kind="history">History</button>
-    </div>
-    <p><label>Decade <select id="filter-decade"><option value="any">Any decade</option></select></label></p>
-    <p><label>Person <select id="filter-person"><option value="any">Any person</option></select></label></p>
-    <p><label>Place <select id="filter-place"><option value="any">Any place</option></select></label></p>
-    <button type="button" class="apply" id="apply-filters">Apply</button>
-  </div>
-  <footer class="site-footer">
-    <a href="map.html">Map</a>
-    <a href="voyages.html">Voyages</a>
-    <a href="how.html">How we know</a>
+  <footer class="site-footer"><a href="timeline.html">Timeline</a><a href="how.html">How we know</a>  <a href="map.html">Map</a>
   </footer>
+  <script type="module" src="js/shell.js"></script>
   <script type="module" src="js/sources.js"></script>
 </body>
 </html>

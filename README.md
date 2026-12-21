@@ -85,6 +85,16 @@ Family events and world events both live in `data/timeline.json`.
 
 `map.html` is the places already named on a person page, and the paths between them when the same note names both ends. A pin sits on the town, county, or region. It is not a street. Family stories are hollow and dashed. Do not add a place that is not already in `data/people.json` with a source. Living people stay off the map. After a change to `data/map.json`, run the check below.
 
+## Encyclopedia data layer
+
+Structured Markdown files for people, sources, stories, and photos live under `data/people/`, `data/sources/`, `data/stories/`, and `data/photos/`. Tagging rules are in `data/SCHEMA.md`. Living people stay names and family links only.
+
+```bash
+python3 scripts/validate-and-build.py
+```
+
+That check writes `data/public-index.json`. The preview pages read people, relationships, sources, stories, and photos from that index.
+
 ## Check
 
 ```bash

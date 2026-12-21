@@ -1,4 +1,4 @@
-import { loadFamily, pill, sourceList, figureFor, scanSoon, showError, fillQuoted } from "./common.js";
+import { loadFamily, pill, sourceList, figureFor, showError, fillQuoted } from "./common.js";
 
 loadFamily().then((data) => {
   const list = document.querySelector("#timeline");
@@ -11,6 +11,7 @@ loadFamily().then((data) => {
     for (const item of items) {
       if (mode === "family" && item.kind !== "family") continue;
       if (mode === "context" && item.kind !== "context") continue;
+      if (mode === "confirmed" && item.confidence !== "confirmed") continue;
       if (item.undated && !openedUndated) {
         openedUndated = true;
         const h = document.createElement("h2");
@@ -30,53 +31,6 @@ loadFamily().then((data) => {
       draw();
     });
   }
-  const tick = document.querySelector("#year-tick");
-  let fromYear = 0;
-  if (tick) {
-    const years = [...new Set(items.map((item) => (String(item.yearLabel).match(/\d{4}/) || [])[0]).filter(Boolean))].sort();
-    const all = document.createElement("button");
-    all.type = "button";
-    all.textContent = "All";
-    all.setAttribute("aria-pressed", "true");
-    all.addEventListener("click", () => {
-      fromYear = 0;
-      for (const button of tick.querySelectorAll("button")) button.setAttribute("aria-pressed", "false");
-      all.setAttribute("aria-pressed", "true");
-      draw();
-    });
-    tick.appendChild(all);
-    for (const year of years) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = year;
-      button.addEventListener("click", () => {
-        fromYear = Number(year);
-        for (const other of tick.querySelectorAll("button")) other.setAttribute("aria-pressed", "false");
-        button.setAttribute("aria-pressed", "true");
-        draw();
-      });
-      tick.appendChild(button);
-    }
-  }
-  const original = draw;
-  draw = function drawFiltered() {
-    list.textContent = "";
-    let openedUndated = false;
-    for (const item of items) {
-      if (mode === "family" && item.kind !== "family") continue;
-      if (mode === "context" && item.kind !== "context") continue;
-      const year = Number((String(item.yearLabel).match(/\d{4}/) || [])[0] || 0);
-      if (fromYear && year && year < fromYear) continue;
-      if (item.undated && !openedUndated) {
-        openedUndated = true;
-        const h = document.createElement("h2");
-        h.textContent = "Told without a year";
-        list.appendChild(h);
-      }
-      list.appendChild(renderEvent(item, data));
-    }
-  };
-  void original;
   draw();
 }).catch(showError);
 
@@ -105,6 +59,14 @@ function renderEvent(item, data) {
     item.personIds.forEach((id, index) => {
       const person = data.peopleById[id];
       if (!person) return;
+      if (person.living) {
+        if (index) links.append(document.createTextNode(" · "));
+        const a = document.createElement("a");
+        a.href = `person.html?id=${encodeURIComponent(person.id)}`;
+        a.textContent = person.displayName;
+        links.appendChild(a);
+        return;
+      }
       if (index) links.append(document.createTextNode(" · "));
       const a = document.createElement("a");
       a.href = `person.html?id=${encodeURIComponent(id)}`;
@@ -118,8 +80,6 @@ function renderEvent(item, data) {
       const image = data.imageById[imageId];
       if (image) body.appendChild(figureFor(image, data));
     }
-  } else if (item.scanSoon) {
-    body.appendChild(scanSoon("No photo for this event yet. A scan or a family picture can be added later."));
   }
   if (item.kind === "family") body.appendChild(sourceList(item.sourceIds, data));
   else {
